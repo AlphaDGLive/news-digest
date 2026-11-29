@@ -2,21 +2,13 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-11-28T04:33:38.117128+00:00",
- "generated_local": "2026-11-28_0833",
+ "generated": "2026-11-29T03:41:26.305598+00:00",
+ "generated_local": "2026-11-29_0741",
  "timezone": "Asia/Dubai",
  "count": 40,
- "new_count": 9,
+ "new_count": 3,
  "errors": [],
  "items": [
-  {
-   "title": "Fifty years after Gerald Ford's visit, the Qatar-donated 747-8 was the first presidential aircraft to land at this Kansas airport, but the plush jumbo had to be parked outside on the tarmac as its 224-foot wingspan was twice the width of the hangar doors",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1V0x2ZjVSLTFXX0FzN0w4Yy1Lc1hGWlJZR3RoSzByZHBzMWt1eVctQTlRUWpIdV9heDRjNnZ0S3dQdHJ3al80SjdScmNULVBtaFUzX1VYNGcyZ000S2ZBaXpNcmpUOTh2Sk00ZVRhUmc1YlVVVEtYWTFoTQ?oc=5",
-   "source": "Luxurylaunches",
-   "published": "2026-11-06T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": false
-  },
   {
    "title": "Iran Air's last Boeing 747 enters D check with first-of-their-kind inspections in Iran",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZlk3NnZ0RmRvV0xjTFJtbDBCVFVhVllNelFTaThLdVFKYWs3WE8tNnhHMC1qVzJOOUg5RENsNmJuNzRmcnZNZkJ3Zy0wTHBnWmNweFpLd3ZYSnRFTzMweHFqT2lDbEtlV1J4LV8tTTFXbGZVYVRyRXFual9Sd2c2Wk9fZ0M2M2dTV0pYb1Fyb2xxZUtZUHRESUVWZFJwdHg2dzRQeWxiTzcwa0pqek80QU0td1RpOE0zUEY2ODZNaDhmSV9CVFl4dmNhbUR1UzJkdDZIc1dkYThERjZkcWRVTUw4ZmRRN0FlZEdKX0lFVExibDdHb1I3SGt3Y1NRYjg1N1BYZE9rd2RrLVd4NkE?oc=5",
@@ -74,6 +66,14 @@
    "new": false
   },
   {
+   "title": "GMF AeroAsia completes heavy maintenance on One Air 747",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGwyWm5jYWFKVjFkNWRmYUNPV3FhUHIyRm45S3QxTE5vM2dIVmcxVXVkOUdlZS1zRWQ2LWpValM3LU84S0pTOG5KNFBzdERORlpCV1RzM2V1bjBPSHdpZ0JzTVFMQVVmU2c5TjAycjRJdTQ0ckRFb2VTRXA0SFZKSXhEZ21VbFUwLWRyWEhoLXZ6Q2t3eHhuS3VVVEl2VkhORlJuM2Vvc19rTGJOMkprZ2xB?oc=5",
+   "source": "Aviation Business News",
+   "published": "2026-09-07T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Boeing 747-400SF Inflight Electrical Issues Prompt Maintenance Advice",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjl1aENYWmZGOHNTbm0zWWxZYTRMVUlrQ0NOSzBVVkJEOGpfMzV0MzhSWkZ3RUozVUpMY0tuV2x4b2t3b0Y4US1SUWhrcEd3N21NYU1DYzV1cXBCWnJ5U2pTZXZPb3ljdVliR1RLSTQxeDJUNHlzQU9BTDhfMEIxR1FFR0FUTkZEWGYzUUJjYktYcFFHWTRkbjU0bTE1VVZGLVhMaTllbFJzZTlmNnNYWnlMS3R3U3gxeldUeENtMzM?oc=5",
    "source": "Aviation Week",
@@ -90,11 +90,11 @@
    "new": false
   },
   {
-   "title": "The $400 million luxury 747 donated by Qatar, already wearing bold American colors, will fly from its high-tech hangar at Joint Base Andrews to make its grand presidential debut at Mount Rushmore amid a lavish $700,000 fireworks display for America’s 250th",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEFyMFBRbGZIVG82djJudGUxTVVoSDBrODdYd01NSmVDOGtRbmZlQkFrbVBsNmhTM09fNWJqR0tZN2lSb3N6SlhYS2k3Q3U3T19rM2VPN1VIV2dYdHVURXkwcGEzTlhFd18xRVM5XzZaY1h2azlueEQtRWc1QXRmWF9MdTBXTFpXcHhXUEpyWDAxamRfRlpiRlNTMDBFdnhQZUpz?oc=5",
-   "source": "Luxurylaunches",
-   "published": "2026-06-15T07:00:00+00:00",
-   "edition": "US:en",
+   "title": "Trump unveils new Air Force One, a converted Qatari 747",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5waWMtUmRoSjEteUpHaUFDWm9WZTBLSXluNmFGX3d3MHFOZW5GazBYdlhkRUR2TmwyVjVGcUxMWHU4U0hTMU82QWNxWmg3b1phMUlmcUFXbGFrWVlta0EyOW1EV1ZLWjNraDItaTVoSEs3cmU4N1RWMTRXcy1nZw?oc=5",
+   "source": "The Guardian",
+   "published": "2026-06-19T07:00:00+00:00",
+   "edition": "GB:en",
    "new": true
   },
   {
@@ -143,14 +143,6 @@
    "source": "The Loadstar",
    "published": "2026-01-08T08:00:00+00:00",
    "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "Why the Emirates ‎747 incident in Hong Kong puts a spotlight on wet-leasing",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHMtN2Q5YVRfTzN3MjRHbmUxNXVyZ3dUU0o5SVVOWW0wRWVSV3F6aWlsUkctUVg1eFBSWmVKbWc5R2J0eGdxRktNN2ZkUmdLTW4tUWROMUY1M2l4cU90Z0NFbHJoWnJYTzFrNjJLUHdDU0JfcXpSZjVFUWVFZk1CQkVnZUI3YnpMcmFvWTZqS2VpT1drVU5pMmJETGVfWmFfYjJ6ZlRPcGNkMkRBVHotTUtvYUVFNEppTGQtQzNLa1V5UWfSAdYBQVVfeXFMT2JDVXNiNDhGeDA0aG5IOXd5eFRTWUVfaGllWWdMcWJqSzFrbW1UbjRmVmtiWFhkSU5OUTdYS0FVT1JXN29vdHg2X0pGUnI2ZWRpQlpaUEE1YVZBNDhERmVpXzJLelBiRkEzTUxXZFFjUXNiRzlpN0U1ZENWWG1SUVRLNFRzNDVJTGoyYTZFbS1rNUhidDdiZ25KMDlyT0hfU0ZHLUNjWERYUkNZYmZ1anF2VnRrWjQwRDZESWZRZGlySGFNWHZRb1luWUswb1llWE1GbW92dw?oc=5",
-   "source": "Gulf News",
-   "published": "2025-10-20T07:00:00+00:00",
-   "edition": "GB:en",
    "new": false
   },
   {
@@ -271,7 +263,7 @@
    "source": "Simple Flying",
    "published": "2020-11-12T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Rare Boeing 747SP Suffers Major Damage In Hangar Collision",
@@ -279,7 +271,7 @@
    "source": "Simple Flying",
    "published": "2020-10-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air Force B747-200 Badly Damaged After 6 Years in D Check",
@@ -287,7 +279,7 @@
    "source": "SamChui.com",
    "published": "2020-08-21T07:00:00+00:00",
    "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "AMAC Takes On VIP 747-8 Refurbishment, New Mx Projects",
@@ -295,6 +287,14 @@
    "source": "Aviation International News",
    "published": "2020-04-01T07:00:00+00:00",
    "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "Traveling the World Was Never the Same Once the Boeing 747 Debuted",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0NkaDhaNURrU3I1Tmh3cjNGRkp0bkU4MUJOZXNUN2wzZjR3WTkyTVJBdlNGYkNMV0Jzck9ra3ZkUEJNakc1NmUyM0hva0oxQzB2TVZGYWhMMnJGbGhqb2UxOFFIOTdRVGhERHkybm0tWGx4UGpWLTBlaEg4RDQ1Y2s1WTdpR1JrNU5sU2lMb0ozbFQzeDhfQUVWckNWenQzVlV6dEV3?oc=5",
+   "source": "Smithsonian Magazine",
+   "published": "2018-09-18T15:43:47+00:00",
+   "edition": "GB:en",
    "new": true
   },
   {
@@ -303,7 +303,7 @@
    "source": "Reliable Plant",
    "published": "2018-05-31T05:40:45+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Resting in the hangar a Boeing 747-400 undergoes a C-check.",
@@ -311,7 +311,7 @@
    "source": "AirlineReporter",
    "published": "2018-03-09T16:18:31+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Qantas 747 maintenance to move offshore",
@@ -319,7 +319,7 @@
    "source": "Australian Aviation",
    "published": "2014-01-22T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "First Boeing 747-8 Freighter Leaves Paint Hangar",
@@ -327,7 +327,7 @@
    "source": "Boeing Newsroom",
    "published": "2009-11-18T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   }
  ]
 }
