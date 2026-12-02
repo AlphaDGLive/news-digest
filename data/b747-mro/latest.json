@@ -2,8 +2,8 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-01T05:19:59.452111+00:00",
- "generated_local": "2026-12-01_0919",
+ "generated": "2026-12-02T05:23:35.297757+00:00",
+ "generated_local": "2026-12-02_0923",
  "timezone": "Asia/Dubai",
  "count": 60,
  "new_count": 3,
@@ -119,14 +119,6 @@
    "source": "Simple Flying",
    "published": "2026-07-29T07:00:00+00:00",
    "edition": "GB:en",
-   "new": true
-  },
-  {
-   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
-   "source": "Luxurylaunches",
-   "published": "2026-07-21T07:00:00+00:00",
-   "edition": "AE:en",
    "new": false
   },
   {
@@ -175,7 +167,7 @@
    "source": "ch-aviation",
    "published": "2026-02-20T07:53:47+00:00",
    "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Here’s How Many Boeing 747 Freighters Will Need To Be Replaced Over The Next 5-10 years",
@@ -199,7 +191,7 @@
    "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "AE:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
@@ -272,6 +264,22 @@
    "published": "2025-09-30T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeURfTEtiNzh4T0dZcTg3WFlySnp0RlRlbzNJZzZmRlBPWkFhV3RRWGVaUDQyWXMxSHhLcURoU05WVVR5aXl4ZTBVX2k3NXVlX3pBWXBWVi16ZGQtY2VObVhGalhzNHZ1bEZuTW5QM09aLUNsby01MmxqVzZUSFlnRWp0dVRrUlZwMEwxQ0h3U0prNjExd3Q0b21qcmhDQ3lUWnd3UnE0VDkySzY3c0YybHR0S2JfeE53Ulctdy00b0lBRkFHZkduUndWaWl2Ri03RFN4ekxWSDA1WHl4MmQxZlJ3M0ZJSi0ydVE?oc=5",
+   "source": "PYOK",
+   "published": "2025-09-28T07:00:00+00:00",
+   "edition": "AE:en",
+   "new": true
+  },
+  {
+   "title": "Boeing 747-200",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpb210LVI0UU1LN2tiQmRqdmItWGJJaDljM0haY2VhLVRxNUg5UXFTeXROazV3VU9NVE1RRHlaUHFiZG94dU5lZG9YR3YxeXhDcUM2OXBTREpfUkZia3ROd21ETk5jTTltaTZSQkJ3ajV4ZXNoT2FvRmd6Wlg?oc=5",
+   "source": "Federal Aviation Administration (.gov)",
+   "published": "2025-07-22T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
@@ -394,6 +402,14 @@
    "new": false
   },
   {
+   "title": "Boeing 747 and Dreamliner for MSFS to Receive Major Avionics Overhaul",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTBQamZRX2NaRVFhazhaY3JhQWs0QTRKUm9lOFJKbG1vUHpPWVlKelRUZnN0WWc3UXpLT2NyZmFKREVWOVlpWE5wX2s2eWFfZjhRZWZRbVlfMzJVdDB5WjlsWmZJRnFZUXFkSlg2cXZOMWRmZ0tnRlhZSkZMMXRSeFdpb1Rtak52aDZOSGRnWXNLQVRLdDlzOC1KVDNhMWM?oc=5",
+   "source": "FSElite",
+   "published": "2023-05-03T07:00:00+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
    "title": "Sanction-hit Rossiya Airlines' battle to unground its 747 fleet",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0VmNllSZDFiOUloRWpDcTdadFhtYW03Nk55TXM4d0IyREc1V3k3cXlyN1pKaTlBLWExV0hLc0VaZ2x2eXNWTVVhTEVsT1JXNGpEcXljdnh5VjVNNjQxRTFRdTF3RFFscFA4cEJIWVRJcEVSb3dyY2tHU2h6SUZHUWt2aHQ5R3paMlNfNk5YOEVMdw?oc=5",
    "source": "Key Aero",
@@ -414,14 +430,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0akNRYnMzSkJjSVY2b3E3ZWplODd5Sm9ReHB2TjNUb1lTNWF0Qnh1bWc4YTUydjJaelR3SjJiTC0wSk9yY2VmX2VZSUpubjNYcFk2eW1faEJwZ1pPU19BQ2hHZUc0ZzNnVVJQcURDaUN5Ri13QXdfTGd3?oc=5",
    "source": "Key Aero",
    "published": "2023-01-26T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "Data Tool: The Future Of The Boeing 747 Fleet",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdkhJMm1YM3NsWHNLZV83ZzZkekdud0o4bHdJSTQ5bHZvSlpIOW1zTk1KRUc5WlpwVTZjdmtLLXlFZ29ObzBMN2JxNm9aMmJxZDF2OUdFS0xJcHpzZzN0N3VWaUtvUmJOYlBzeFJrUQ?oc=5",
-   "source": "Aviation Week",
-   "published": "2022-12-13T08:00:00+00:00",
    "edition": "GB:en",
    "new": false
   },
@@ -479,14 +487,6 @@
    "source": "Columbia Basin Herald",
    "published": "2021-01-28T08:00:00+00:00",
    "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "What Happened To Las Vegas Sands Corporation's Damaged 747?",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUWV0UzkxenVjTThKeWFyaVRCR2tFenZkMnh5TExGdkZWWnNuWlp0blljeGRlOVU1TDdObDlCejRXUW9GZXpEcDdyZTF1bDlxOVJ4WTlTR1REQ2Fjb2xQSk5EaS0?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-01-25T08:00:00+00:00",
-   "edition": "US:en",
    "new": false
   }
  ]
