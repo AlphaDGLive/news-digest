@@ -2,11 +2,11 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-02T05:23:35.297757+00:00",
- "generated_local": "2026-12-02_0923",
+ "generated": "2026-12-03T04:09:29.589755+00:00",
+ "generated_local": "2026-12-03_0809",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 3,
+ "new_count": 2,
  "errors": [],
  "items": [
   {
@@ -16,6 +16,14 @@
    "published": "2026-11-27T08:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "HAECO extends maintenance contracts for Nippon Cargo Airlines’ Boeing 747-8Fs",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2hLVmdQV3JFZlQ0ci04Mkp2NGhWbkM1YUdIN3VkYkc4ZjdTODM3SENELVlCNGVIeDd6amxMeUlncUhDdzVlLUlTdnIxbVhiOG8xRHcwdkJVRzc2NHFGUG1zNkRMSk9fUHBJWV84V2VqZGhYQ2kzVnhSUU5yRXZhMkxMdmh2RjBVN3dvTm1B0gGTAUFVX3lxTE1oUkxYUzRzbUpnWFNnZWw3bjJCem1jX2F0TFRENU00V2EwY1Z5Z3RuUlI5eHhxaG5CMVp1NU9BQ1lVZFIyUUZmYjZmNUtCXzZ6MU81M2J3czVQMWFoOUtYQ1hPeHJXa0lHcGpLLUJvRVlLUm1nOFNqMWlZOFRWYnl2dUJ2X2M5QUp6SHNFUmpxb3lrTQ?oc=5",
+   "source": "AeroTime",
+   "published": "2026-11-25T14:28:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "Fifty years after Gerald Ford's visit, the Qatar-donated 747-8 was the first presidential aircraft to land at this Kansas airport, but the plush jumbo had to be parked outside on the tarmac as its 224-foot wingspan was twice the width of the hangar doors",
@@ -30,7 +38,7 @@
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZlk3NnZ0RmRvV0xjTFJtbDBCVFVhVllNelFTaThLdVFKYWs3WE8tNnhHMC1qVzJOOUg5RENsNmJuNzRmcnZNZkJ3Zy0wTHBnWmNweFpLd3ZYSnRFTzMweHFqT2lDbEtlV1J4LV8tTTFXbGZVYVRyRXFual9Sd2c2Wk9fZ0M2M2dTV0pYb1Fyb2xxZUtZUHRESUVWZFJwdHg2dzRQeWxiTzcwa0pqek80QU0td1RpOE0zUEY2ODZNaDhmSV9CVFl4dmNhbUR1UzJkdDZIc1dkYThERjZkcWRVTUw4ZmRRN0FlZEdKX0lFVExibDdHb1I3SGt3Y1NRYjg1N1BYZE9rd2RrLVd4NkE?oc=5",
    "source": "Aviacionline",
    "published": "2026-10-31T07:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -180,17 +188,9 @@
   {
    "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
-   "source": "STAT Times",
+   "source": "The STAT Trade Times",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "Aerotranscargo FZE, GMF, and AIR ONE Technics forge strategic MRO alliance for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdllqMkprMklnTEVmQ0VxS0M0TGlPRTR6M1ZEMFdMNmt5QkRBN19UUFkzUGp0RFhyTjY2cmNzaGhZTW9NUk00MFBmQlhoZTlXVzFxM045QWRlNWxjRzlFLWFoOXp1Yy1ia21kQm1RV2o0Z0tZdE9vb3RZM3E5ZjJ3SmtaTnJlVlpkTHJzSGN4SmJvc2RJeWxYMlYzUnRmMnNGVU9EVF9EalNzbm44NFNKV1VHdFpTSzhz?oc=5",
-   "source": "Cargo Airports & Airline Services",
-   "published": "2026-02-06T08:00:00+00:00",
-   "edition": "AE:en",
    "new": false
   },
   {
@@ -266,20 +266,12 @@
    "new": false
   },
   {
-   "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeURfTEtiNzh4T0dZcTg3WFlySnp0RlRlbzNJZzZmRlBPWkFhV3RRWGVaUDQyWXMxSHhLcURoU05WVVR5aXl4ZTBVX2k3NXVlX3pBWXBWVi16ZGQtY2VObVhGalhzNHZ1bEZuTW5QM09aLUNsby01MmxqVzZUSFlnRWp0dVRrUlZwMEwxQ0h3U0prNjExd3Q0b21qcmhDQ3lUWnd3UnE0VDkySzY3c0YybHR0S2JfeE53Ulctdy00b0lBRkFHZkduUndWaWl2Ri03RFN4ekxWSDA1WHl4MmQxZlJ3M0ZJSi0ydVE?oc=5",
-   "source": "PYOK",
-   "published": "2025-09-28T07:00:00+00:00",
-   "edition": "AE:en",
-   "new": true
-  },
-  {
    "title": "Boeing 747-200",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpb210LVI0UU1LN2tiQmRqdmItWGJJaDljM0haY2VhLVRxNUg5UXFTeXROazV3VU9NVE1RRHlaUHFiZG94dU5lZG9YR3YxeXhDcUM2OXBTREpfUkZia3ROd21ETk5jTTltaTZSQkJ3ajV4ZXNoT2FvRmd6Wlg?oc=5",
    "source": "Federal Aviation Administration (.gov)",
    "published": "2025-07-22T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
@@ -407,7 +399,7 @@
    "source": "FSElite",
    "published": "2023-05-03T07:00:00+00:00",
    "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Sanction-hit Rossiya Airlines' battle to unground its 747 fleet",
@@ -488,6 +480,14 @@
    "published": "2021-01-28T08:00:00+00:00",
    "edition": "GB:en",
    "new": false
+  },
+  {
+   "title": "What Happened To Las Vegas Sands Corporation's Damaged 747?",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUWV0UzkxenVjTThKeWFyaVRCR2tFenZkMnh5TExGdkZWWnNuWlp0blljeGRlOVU1TDdObDlCejRXUW9GZXpEcDdyZTF1bDlxOVJ4WTlTR1REQ2Fjb2xQSk5EaS0?oc=5",
+   "source": "Simple Flying",
+   "published": "2021-01-25T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   }
  ]
 }
