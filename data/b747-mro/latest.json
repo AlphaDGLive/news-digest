@@ -2,12 +2,14 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-03T04:09:29.589755+00:00",
- "generated_local": "2026-12-03_0809",
+ "generated": "2026-12-04T04:13:50.758873+00:00",
+ "generated_local": "2026-12-04_0813",
  "timezone": "Asia/Dubai",
  "count": 60,
  "new_count": 2,
- "errors": [],
+ "errors": [
+  "AE:en: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
    "title": "Boeing 747 D-check",
@@ -23,7 +25,7 @@
    "source": "AeroTime",
    "published": "2026-11-25T14:28:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Fifty years after Gerald Ford's visit, the Qatar-donated 747-8 was the first presidential aircraft to land at this Kansas airport, but the plush jumbo had to be parked outside on the tarmac as its 224-foot wingspan was twice the width of the hangar doors",
@@ -40,6 +42,14 @@
    "published": "2026-10-31T07:00:00+00:00",
    "edition": "GB:en",
    "new": false
+  },
+  {
+   "title": "How Much Does A Boeing 747 Engine Cost?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QWE43dW41VjFoMURoZUY5SVpXbnVZN050S0JxWTE3VFo2ZVJqN0RhV0FnakxlZ0tnQTZWMWV6ZTdEOHBNQWZzS01zSl92NEdxYkRmdElmVjE5WlVyRXZxbmNJMlFmdVZ5ZEdKRVNFOTUzdw?oc=5",
+   "source": "Simple Flying",
+   "published": "2026-10-29T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "Iran Air Performs First In‑House 747 D Check",
@@ -110,7 +120,7 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGwyWm5jYWFKVjFkNWRmYUNPV3FhUHIyRm45S3QxTE5vM2dIVmcxVXVkOUdlZS1zRWQ2LWpValM3LU84S0pTOG5KNFBzdERORlpCV1RzM2V1bjBPSHdpZ0JzTVFMQVVmU2c5TjAycjRJdTQ0ckRFb2VTRXA0SFZKSXhEZ21VbFUwLWRyWEhoLXZ6Q2t3eHhuS3VVVEl2VkhORlJuM2Vvc19rTGJOMkprZ2xB?oc=5",
    "source": "Aviation Business News",
    "published": "2026-09-07T07:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -173,7 +183,7 @@
    "title": "AIR ONE holding to start B747 freighters MRO partnership",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0d1ZGZuRUVOaUdkbEdYaWNxRGg1T0RxOV9rcWZVQVA2LXZQWEgyNnk2Q1NlTDBoTzV5MEh4b0dXSENDN2k2cXlNRWMxTG9OMGlvMFFfREVxN1dWVmdBa1NmdWRwSXFPVTBFZjFXRnZ1UVR5QkZQaU4wMS01eXlWWklITThXaU9DU1FwMk1EX1dPQV9waE5lXzN3eF8?oc=5",
    "source": "ch-aviation",
-   "published": "2026-02-20T07:53:47+00:00",
+   "published": "2026-02-20T08:00:00+00:00",
    "edition": "GB:en",
    "new": false
   },
@@ -426,6 +436,14 @@
    "new": false
   },
   {
+   "title": "Data Tool: The Future Of The Boeing 747 Fleet",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdkhJMm1YM3NsWHNLZV83ZzZkekdud0o4bHdJSTQ5bHZvSlpIOW1zTk1KRUc5WlpwVTZjdmtLLXlFZ29ObzBMN2JxNm9aMmJxZDF2OUdFS0xJcHpzZzN0N3VWaUtvUmJOYlBzeFJrUQ?oc=5",
+   "source": "Aviation Week",
+   "published": "2022-12-13T08:00:00+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
    "title": "The mammoth task of keeping Boeing 747s flying",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QUWZQajBaTkVQV1pZQm1SNlNTYW5aU01YaWRCQUFjYlZ1Vnp6REV0RG9RbzlPZGF5NzdLcjZhQkZTZklQYW1IeUpXZkV2RmZlbmlQZXphVEE2X0Z3MW1uc3NFTXVfWC00MlhzalNEVGIwcGlLNUlZ?oc=5",
    "source": "Key Aero",
@@ -472,22 +490,6 @@
    "published": "2021-02-01T08:00:00+00:00",
    "edition": "GB:en",
    "new": false
-  },
-  {
-   "title": "New hangar expands prospects for AeroTEC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUd3YXhfbWlHanRzNDFDT0tDdzdQRWZJbzNuQVQ4TzZNa0QyRURreDZFcTNFU0pHOERkdjZGaDlMeXBoQ2RuSHYyT285ejJROTRFcGs2NHpUTllnM25ZUjdGdXNaMlNtamNRbzFRbUE3SlZEZndSNE9VNnhibFdHc1hMdXphWG5vUW5qaVM3WQ?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-01-28T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "What Happened To Las Vegas Sands Corporation's Damaged 747?",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUWV0UzkxenVjTThKeWFyaVRCR2tFenZkMnh5TExGdkZWWnNuWlp0blljeGRlOVU1TDdObDlCejRXUW9GZXpEcDdyZTF1bDlxOVJ4WTlTR1REQ2Fjb2xQSk5EaS0?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-01-25T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
   }
  ]
 }
