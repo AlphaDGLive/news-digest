@@ -2,20 +2,28 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-05T03:56:49.814983+00:00",
- "generated_local": "2026-12-05_0756",
+ "generated": "2026-12-06T03:41:02.034106+00:00",
+ "generated_local": "2026-12-06_0741",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 3,
+ "new_count": 2,
  "errors": [],
  "items": [
+  {
+   "title": "Nippon Cargo Airlines 747-8F Maintenance Deals Renewed",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXpURFQzTDd2WERKQWlGNVN3UlFzMkRnWVM1cGtEN1BqaWpDOURpUW9CYkxnZGNNSFhmTzBoTklya01FaTJlcUlISzNRMUUtVDE5RWx2VG5lYkg4bzZKN1NfTjY1bk5rODRyUTNnWEtiQ09jZGlQYldWYW5RZzNhbGloZnVTR2UtM2F2ckpObWgyY1JvOW5NZnlB?oc=5",
+   "source": "The Aviation Hub",
+   "published": "2026-12-06T03:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
   {
    "title": "Parking a Boeing 747 at Mojave for a Year Costs About $91,000–$120,000 in Rent and Care, Far Below Arizona's Top Active-Storage Rate",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ZXFZNThJNzM0SXhPczlzVmhEdWx5aUtkQ2FGc3lCSW9sWm1ldVp1VkY0RDVjLWNhM0NRU1Q5SldXSjN3VWg0bnFtcG80TzlmMGJyaEtXWXV1ZlA4QlIyRUR4V29jc0JWZDN0b0t5T3pQUnM?oc=5",
    "source": "Avi-Go",
    "published": "2026-12-03T20:17:27+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747 D-check",
@@ -90,14 +98,6 @@
    "new": false
   },
   {
-   "title": "Ontic’s CargoCare set to support 747 freight flights",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRGR3dEVPTWZjQVNUTnF3U1NfOHR5OUxUdVRURXVwNTRDT21panBTVGlPOWNKYk9lV25CeVl3NXlXXzlhUk1sU2MxbkRvQnppRGtoX21zckpQeHMwT2NLX2JKYXJSUC0wanhLUTlBWERZVzRaWnR2UGJxTm9EX0k?oc=5",
-   "source": "ADS Advance",
-   "published": "2026-10-20T07:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
    "title": "Ontic launches CargoCare to cut Boeing 747 freighter downtime",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFJtV0ZHMmxQMU5qQzEtSmNpeGJrSGR4WUJtLXlrbmFpSWo0RzNZUTM1MDQyc0dCeEMwOGdtQnhodWhZeFpwOWE2VWp4QkctMHdHTTRhYVZYeDFTM29nVFRPWEMzVXpPR3laRm0wU0t6dFBlZEVpLWpnUDdDWF8xQXVDMkJrZw?oc=5",
    "source": "Aviation Business Middle East",
@@ -144,6 +144,14 @@
    "published": "2026-07-29T07:00:00+00:00",
    "edition": "GB:en",
    "new": false
+  },
+  {
+   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-07-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
@@ -215,14 +223,6 @@
    "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXc1ZWhMbVJCVUhPck9ERDdaZE9OeFBPRXdWUnY3NkViYWtUSEU3Mm1VS2FIUGZsVGVIRnJKVTNnbk9EZng5SXdoWlZIZ2VoMDZOR3lVVTdYQ1NlajNXUjhXakgydmd1N0NrSDFkUlh6WV9yeXBHQ3lDX3ZzSURlbUFWVW9wTXVFTmlIbVowc05EblRwcGJreQ?oc=5",
-   "source": "Cargo Facts",
-   "published": "2026-02-05T08:00:00+00:00",
-   "edition": "US:en",
    "new": false
   },
   {
@@ -231,6 +231,14 @@
    "source": "Air Cargo Week",
    "published": "2026-02-05T08:00:00+00:00",
    "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXc1ZWhMbVJCVUhPck9ERDdaZE9OeFBPRXdWUnY3NkViYWtUSEU3Mm1VS2FIUGZsVGVIRnJKVTNnbk9EZng5SXdoWlZIZ2VoMDZOR3lVVTdYQ1NlajNXUjhXakgydmd1N0NrSDFkUlh6WV9yeXBHQ3lDX3ZzSURlbUFWVW9wTXVFTmlIbVowc05EblRwcGJreQ?oc=5",
+   "source": "Cargo Facts",
+   "published": "2026-02-05T08:00:00+00:00",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -478,14 +486,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
    "source": "airlive",
    "published": "2021-04-29T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-02-04T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   }
