@@ -1,0 +1,17 @@
+{
+ "id": "sharjah",
+ "name": "All mentions of Sharjah",
+ "query": "(Sharjah OR الشارقة)",
+ "generated": "2026-12-08T04:36:59.434029+00:00",
+ "generated_local": "2026-12-08_0836",
+ "timezone": "Asia/Dubai",
+ "count": 0,
+ "new_count": 0,
+ "errors": [
+  "US:en: HTTP Error 503: Service Unavailable",
+  "GB:en: HTTP Error 503: Service Unavailable",
+  "AE:en: HTTP Error 503: Service Unavailable",
+  "AE:ar: HTTP Error 503: Service Unavailable"
+ ],
+ "items": []
+}
