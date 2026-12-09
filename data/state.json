@@ -1,21 +1,12 @@
 {
  "b747-mro": {
-  "last_run": "2026-12-08T04:36:59.434029+00:00",
-  "count": 0,
-  "errors": [
-   "US:en: HTTP Error 503: Service Unavailable",
-   "GB:en: HTTP Error 503: Service Unavailable",
-   "AE:en: HTTP Error 503: Service Unavailable"
-  ]
+  "last_run": "2026-12-09T03:34:17.671800+00:00",
+  "count": 60,
+  "errors": []
  },
  "sharjah": {
-  "last_run": "2026-12-08T04:36:59.434029+00:00",
-  "count": 0,
-  "errors": [
-   "US:en: HTTP Error 503: Service Unavailable",
-   "GB:en: HTTP Error 503: Service Unavailable",
-   "AE:en: HTTP Error 503: Service Unavailable",
-   "AE:ar: HTTP Error 503: Service Unavailable"
-  ]
+  "last_run": "2026-12-09T03:34:17.671800+00:00",
+  "count": 100,
+  "errors": []
  }
 }
