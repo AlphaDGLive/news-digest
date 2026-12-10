@@ -2,20 +2,28 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-09T03:34:17.671800+00:00",
- "generated_local": "2026-12-09_0734",
+ "generated": "2026-12-10T04:12:23.100383+00:00",
+ "generated_local": "2026-12-10_0812",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 60,
+ "new_count": 3,
  "errors": [],
  "items": [
+  {
+   "title": "Boeing 747 D-check",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUUxzeUNnVVV5YjZ6R3hUTEM4eUZJb0MtQ3pON2JrVUVBUm5RX3U3TFFPWDZfekFHUWtkQjg3UU5reHhfNjdDNk8wSmR5eFJ0cDlBVlV5QnRQc1RDM3pCOFNBbEQ2VGFFQnJMc1lsX09zb1F3TzBFcWRFVTRsdw?oc=5",
+   "source": "Britannica",
+   "published": "2026-12-07T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
   {
    "title": "HAECO Renews Maintenance Deals for Nippon Cargo Airlines 747-8Fs",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXpURFQzTDd2WERKQWlGNVN3UlFzMkRnWVM1cGtEN1BqaWpDOURpUW9CYkxnZGNNSFhmTzBoTklya01FaTJlcUlISzNRMUUtVDE5RWx2VG5lYkg4bzZKN1NfTjY1bk5rODRyUTNnWEtiQ09jZGlQYldWYW5RZzNhbGloZnVTR2UtM2F2ckpObWgyY1JvOW5NZnlB?oc=5",
    "source": "The Aviation Hub",
    "published": "2026-12-06T03:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Parking a Boeing 747 at Mojave for a Year Costs About $91,000–$120,000 in Rent and Care, Far Below Arizona's Top Active-Storage Rate",
@@ -23,7 +31,7 @@
    "source": "Avi-Go",
    "published": "2026-12-03T20:17:27+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "HAECO extends maintenance contracts for Nippon Cargo Airlines’ Boeing 747-8Fs",
@@ -31,7 +39,7 @@
    "source": "AeroTime",
    "published": "2026-11-25T14:28:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Fifty years after Gerald Ford's visit, the Qatar-donated 747-8 was the first presidential aircraft to land at this Kansas airport, but the plush jumbo had to be parked outside on the tarmac as its 224-foot wingspan was twice the width of the hangar doors",
@@ -39,7 +47,7 @@
    "source": "Luxurylaunches",
    "published": "2026-11-06T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air's last Boeing 747 enters D check with first-of-their-kind inspections in Iran",
@@ -47,7 +55,7 @@
    "source": "Aviacionline",
    "published": "2026-10-31T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air Performs First In‑House 747 D Check",
@@ -55,7 +63,7 @@
    "source": "Aviation Week",
    "published": "2026-10-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air launches its first independent D-check on its last Boeing 747 wide-body aircraft",
@@ -63,7 +71,7 @@
    "source": "Aviation.Direct",
    "published": "2026-10-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air Attempts Unprecedented Boeing 747 Overhaul Amid Sanctions",
@@ -71,7 +79,7 @@
    "source": "Simple Flying",
    "published": "2026-10-27T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air's Only Boeing 747 Grounded for First-Ever Heavy Maintenance in Iran After Hitting 20,000-Cycle Threshold",
@@ -79,7 +87,7 @@
    "source": "Avi-Go",
    "published": "2026-10-27T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air’s 38-Year-Old Boeing 747 Faces Six-Month Maintenance Challenge",
@@ -87,7 +95,7 @@
    "source": "Aviation A2Z",
    "published": "2026-10-27T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Ontic’s CargoCare set to support 747 freight flights",
@@ -95,7 +103,7 @@
    "source": "ADS Advance",
    "published": "2026-10-20T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Ontic launches CargoCare to cut Boeing 747 freighter downtime",
@@ -103,7 +111,7 @@
    "source": "Aviation Business Middle East",
    "published": "2026-10-20T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Ontic launches CargoCare Boeing 747 exchange and overhaul programme",
@@ -111,7 +119,7 @@
    "source": "Air Cargo Week",
    "published": "2026-10-19T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How 1 Open Door At London Heathrow Just Rewrote Maintenance Rules For Every Boeing 747-400 Freighter",
@@ -119,7 +127,7 @@
    "source": "Simple Flying",
    "published": "2026-09-24T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "GMF AeroAsia completes heavy maintenance on One Air 747",
@@ -127,7 +135,7 @@
    "source": "Aviation Business News",
    "published": "2026-09-07T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747-400SF Inflight Electrical Issues Prompt Maintenance Advice",
@@ -135,15 +143,15 @@
    "source": "Aviation Week",
    "published": "2026-09-04T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much A Boeing 747 Actually Costs Airlines To Operate Per Hour In 2026",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUg0djliRDRJUUlXajQ1czN0YmtYb0dMdnR4TktUTUZpUDJWWUpOVnVnRlhPN0RQR0k3Ml9YZGlMWVVHaUNNWkZXVUdrWTV6VW91ejlxN1FIZEM4TDdCWWtReDhTeThxX3o5SHhfeUkxQzQ2Sml4RDN1b0NuRzY5dGtPNA?oc=5",
    "source": "Simple Flying",
    "published": "2026-07-29T07:00:00+00:00",
-   "edition": "GB:en",
-   "new": true
+   "edition": "US:en",
+   "new": false
   },
   {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
@@ -151,7 +159,7 @@
    "source": "CBS News",
    "published": "2026-06-19T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "The $400 million luxury 747 donated by Qatar is so big that it cannot fit into the existing Air Force One hangar, so it will be parked in a brand-new, $320 million high-tech hangar at Joint Base Andrews, a facility so massive it had to be built by shrinking the base'",
@@ -159,7 +167,7 @@
    "source": "Luxurylaunches",
    "published": "2026-05-13T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Ontic expands MRO push with 747 teardown program",
@@ -167,7 +175,7 @@
    "source": "AeroTime",
    "published": "2026-04-23T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "AIR ONE holding to start B747 freighters MRO partnership",
@@ -175,7 +183,7 @@
    "source": "ch-aviation",
    "published": "2026-02-20T08:00:00+00:00",
    "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Here’s How Many Boeing 747 Freighters Will Need To Be Replaced Over The Next 5-10 years",
@@ -183,7 +191,7 @@
    "source": "Simple Flying",
    "published": "2026-02-07T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
@@ -191,7 +199,7 @@
    "source": "The STAT Trade Times",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Aerotranscargo FZE, GMF, and AIR ONE Technics forge strategic MRO alliance for 747 freighter fleet",
@@ -199,7 +207,7 @@
    "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
@@ -207,15 +215,7 @@
    "source": "Cargo Facts",
    "published": "2026-02-05T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "Strategic MRO alliance for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTRwWHo0NnJDTVcwSVhpSk1fMFdnZG5ueW9odFNFQXc5QV9xTUhQTTJ4NENZUV83RmQ4N19OTVVxTjI1UUEzcVpjWm53WkJFY1ItRjVabzFMb3NJZ2phZll1eGVQcUdNVG40UE1iSnNxcnJ4TmZrVkcwcVM?oc=5",
-   "source": "Air Cargo Week",
-   "published": "2026-02-05T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747 worth $270,000,000 broken down and reassembled in painstaking process that's captured on film for first ever time",
@@ -223,7 +223,7 @@
    "source": "supercarblondie.com",
    "published": "2026-01-10T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "News Israel orders immediate checks on IAI-converted 747-400 freighters",
@@ -231,7 +231,7 @@
    "source": "The Loadstar",
    "published": "2026-01-08T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does It Cost To Operate A Boeing 747 Freighter In 2025?",
@@ -239,7 +239,7 @@
    "source": "Simple Flying",
    "published": "2025-11-06T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Why the Emirates ‎747 incident in Hong Kong puts a spotlight on wet-leasing",
@@ -247,7 +247,7 @@
    "source": "Gulf News",
    "published": "2025-10-20T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing Offers Turnkey Service for VIP 747 Owners",
@@ -255,7 +255,7 @@
    "source": "Aviation International News",
    "published": "2025-10-14T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "At a state-of-the-art 430,000-square-foot hangar in Waco, Texas, the U.S. government is converting the ultra-luxurious $400 million Boeing 747 jet gifted by the big-hearted Qatari royal family into a flying fortress for America’s leader",
@@ -263,7 +263,7 @@
    "source": "Luxurylaunches",
    "published": "2025-10-10T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Cathay Signs Landmark Lufthansa Technik Deal For 747, 777 Fleet",
@@ -271,7 +271,7 @@
    "source": "Aviation Week",
    "published": "2025-09-30T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
@@ -279,7 +279,7 @@
    "source": "PYOK",
    "published": "2025-09-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
@@ -287,7 +287,7 @@
    "source": "Simple Flying",
    "published": "2025-07-04T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does It Cost To Operate A Boeing 747-8 In 2025?",
@@ -295,7 +295,7 @@
    "source": "Simple Flying",
    "published": "2025-06-17T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does It Cost To Operate A Boeing 747 In 2025?",
@@ -303,7 +303,7 @@
    "source": "Simple Flying",
    "published": "2025-06-13T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Graphics: Here's what it will take to transform the Qatari jet into Air Force One",
@@ -311,7 +311,7 @@
    "source": "NPR",
    "published": "2025-05-23T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Standing by in San Antonio: the luxury plane from Qatar intended to replace Air Force One",
@@ -319,7 +319,7 @@
    "source": "NPR",
    "published": "2025-05-19T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "COS lands two-year Boeing 747-400 landing gear overhaul deal",
@@ -327,7 +327,7 @@
    "source": "AviTrader Aviation News",
    "published": "2025-04-24T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "747 Freighters Fuel Strong Maintenance Demand",
@@ -335,15 +335,7 @@
    "source": "Aviation Week",
    "published": "2025-04-23T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "See inside Delta's flight museum, which houses exhibits on 100 years of aviation — including a famous Boeing 747",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VOFFWWjE5NGJPYzNqRHRzOGd6eFVkdENNa0ZGZ1lHMTQydThISHBuX2VtNE53M2x0OHRFMXQ2NXk1d1BZSTc0by1BMlhDWG56N1NZbUkxb1Q3bEFmVjR2ektpOWx0SXFDZWhtNWNTQ2Q?oc=5",
-   "source": "Business Insider",
-   "published": "2025-03-30T07:00:00+00:00",
-   "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "NTSB Blames Boeing 747 Engine Fire on Shoddy Maintenance Work",
@@ -351,7 +343,7 @@
    "source": "AirlineGeeks.com",
    "published": "2024-10-21T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Brexit: UK Cargo Carrier One Air Forced To Fly To US To Maintain Its Boeing 747 Fleet",
@@ -359,7 +351,7 @@
    "source": "Simple Flying",
    "published": "2024-08-20T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Atlas Air Boeing 747 freighter wingtip clips hangar at Fort Lauderdale Airport",
@@ -367,7 +359,7 @@
    "source": "AeroTime",
    "published": "2024-05-27T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Cargo plane clips hangar at FLL, no injuries reported",
@@ -375,7 +367,7 @@
    "source": "WSVN",
    "published": "2024-05-21T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Maintenance Error Eyed In Atlas 747-8 Engine Fire",
@@ -383,7 +375,7 @@
    "source": "Aviation Week",
    "published": "2024-02-09T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Loose part found in cowling of Atlas Air 747 after in-flight engine fire",
@@ -391,7 +383,7 @@
    "source": "FlightGlobal",
    "published": "2024-02-09T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Secret Weapon: The Critical Role Of Lufthansa Technik In Maintaining Fleets",
@@ -399,7 +391,7 @@
    "source": "Simple Flying",
    "published": "2024-02-04T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747 and Dreamliner for MSFS to Receive Major Avionics Overhaul",
@@ -407,7 +399,7 @@
    "source": "FSElite",
    "published": "2023-05-03T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Sanction-hit Rossiya Airlines' battle to unground its 747 fleet",
@@ -415,7 +407,7 @@
    "source": "Key Aero",
    "published": "2023-03-18T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Gallery: The Boeing 747's Future Aftermarket",
@@ -423,7 +415,7 @@
    "source": "Aviation Week",
    "published": "2023-02-02T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747 freighters: your complete guide",
@@ -431,15 +423,7 @@
    "source": "Key Aero",
    "published": "2023-01-26T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "Data Tool: The Future Of The Boeing 747 Fleet",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdkhJMm1YM3NsWHNLZV83ZzZkekdud0o4bHdJSTQ5bHZvSlpIOW1zTk1KRUc5WlpwVTZjdmtLLXlFZ29ObzBMN2JxNm9aMmJxZDF2OUdFS0xJcHpzZzN0N3VWaUtvUmJOYlBzeFJrUQ?oc=5",
-   "source": "Aviation Week",
-   "published": "2022-12-13T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "The mammoth task of keeping Boeing 747s flying",
@@ -447,7 +431,7 @@
    "source": "Key Aero",
    "published": "2022-11-09T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How important is the Iranian pilot of the seized Boeing-747 in Argentina?",
@@ -455,7 +439,7 @@
    "source": "Israel Hayom",
    "published": "2022-06-19T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Another Queen Rescued: Lufthansa Pulls Last 747 Out Of Twente",
@@ -463,7 +447,7 @@
    "source": "Simple Flying",
    "published": "2021-09-21T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Mahan Air’s Boeing 747-300 flies again after over five years of maintenance in Iran",
@@ -471,7 +455,7 @@
    "source": "airlive",
    "published": "2021-04-29T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "ASL Airlines Belgium entrusts Air France Industries KLM Engineering & Maintenance to maintain its Boeing 747-400ERF freighters fleet",
@@ -479,13 +463,29 @@
    "source": "Aviation24.be",
    "published": "2021-04-06T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
    "source": "Columbia Basin Herald",
    "published": "2021-02-04T08:00:00+00:00",
+   "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "After 4 Months In Maintenance NASA's SOFIA 747 Returns To The Sky",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVWFadWZ2MjhaT2x6b0o0V2pqQXFPN3poSE5HVlNZYlotcHBUcmZQSV9yVElyVThNQnpnX2g5TVpZXzV2YlJoVjhKWG85dGhmM1dpVEZJX3RabDd4bWc?oc=5",
+   "source": "Simple Flying",
+   "published": "2021-02-01T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "New hangar expands prospects for AeroTEC",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUd3YXhfbWlHanRzNDFDT0tDdzdQRWZJbzNuQVQ4TzZNa0QyRURreDZFcTNFU0pHOERkdjZGaDlMeXBoQ2RuSHYyT285ejJROTRFcGs2NHpUTllnM25ZUjdGdXNaMlNtamNRbzFRbUE3SlZEZndSNE9VNnhibFdHc1hMdXphWG5vUW5qaVM3WQ?oc=5",
+   "source": "Columbia Basin Herald",
+   "published": "2021-01-28T08:00:00+00:00",
    "edition": "US:en",
    "new": true
   }
