@@ -2,8 +2,8 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-10T04:12:23.100383+00:00",
- "generated_local": "2026-12-10_0812",
+ "generated": "2026-12-11T04:06:39.376252+00:00",
+ "generated_local": "2026-12-11_0806",
  "timezone": "Asia/Dubai",
  "count": 60,
  "new_count": 3,
@@ -14,14 +14,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUUxzeUNnVVV5YjZ6R3hUTEM4eUZJb0MtQ3pON2JrVUVBUm5RX3U3TFFPWDZfekFHUWtkQjg3UU5reHhfNjdDNk8wSmR5eFJ0cDlBVlV5QnRQc1RDM3pCOFNBbEQ2VGFFQnJMc1lsX09zb1F3TzBFcWRFVTRsdw?oc=5",
    "source": "Britannica",
    "published": "2026-12-07T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "HAECO Renews Maintenance Deals for Nippon Cargo Airlines 747-8Fs",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZXpURFQzTDd2WERKQWlGNVN3UlFzMkRnWVM1cGtEN1BqaWpDOURpUW9CYkxnZGNNSFhmTzBoTklya01FaTJlcUlISzNRMUUtVDE5RWx2VG5lYkg4bzZKN1NfTjY1bk5rODRyUTNnWEtiQ09jZGlQYldWYW5RZzNhbGloZnVTR2UtM2F2ckpObWgyY1JvOW5NZnlB?oc=5",
-   "source": "The Aviation Hub",
-   "published": "2026-12-06T03:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -98,14 +90,6 @@
    "new": false
   },
   {
-   "title": "Ontic’s CargoCare set to support 747 freight flights",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRGR3dEVPTWZjQVNUTnF3U1NfOHR5OUxUdVRURXVwNTRDT21panBTVGlPOWNKYk9lV25CeVl3NXlXXzlhUk1sU2MxbkRvQnppRGtoX21zckpQeHMwT2NLX2JKYXJSUC0wanhLUTlBWERZVzRaWnR2UGJxTm9EX0k?oc=5",
-   "source": "ADS Advance",
-   "published": "2026-10-20T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Ontic launches CargoCare to cut Boeing 747 freighter downtime",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFJtV0ZHMmxQMU5qQzEtSmNpeGJrSGR4WUJtLXlrbmFpSWo0RzNZUTM1MDQyc0dCeEMwOGdtQnhodWhZeFpwOWE2VWp4QkctMHdHTTRhYVZYeDFTM29nVFRPWEMzVXpPR3laRm0wU0t6dFBlZEVpLWpnUDdDWF8xQXVDMkJrZw?oc=5",
    "source": "Aviation Business Middle East",
@@ -150,7 +134,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUg0djliRDRJUUlXajQ1czN0YmtYb0dMdnR4TktUTUZpUDJWWUpOVnVnRlhPN0RQR0k3Ml9YZGlMWVVHaUNNWkZXVUdrWTV6VW91ejlxN1FIZEM4TDdCWWtReDhTeThxX3o5SHhfeUkxQzQ2Sml4RDN1b0NuRzY5dGtPNA?oc=5",
    "source": "Simple Flying",
    "published": "2026-07-29T07:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -218,6 +202,14 @@
    "new": false
   },
   {
+   "title": "Strategic MRO alliance for 747 freighter fleet",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTRwWHo0NnJDTVcwSVhpSk1fMFdnZG5ueW9odFNFQXc5QV9xTUhQTTJ4NENZUV83RmQ4N19OTVVxTjI1UUEzcVpjWm53WkJFY1ItRjVabzFMb3NJZ2phZll1eGVQcUdNVG40UE1iSnNxcnJ4TmZrVkcwcVM?oc=5",
+   "source": "Air Cargo Week",
+   "published": "2026-02-05T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Boeing 747 worth $270,000,000 broken down and reassembled in painstaking process that's captured on film for first ever time",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVM4V1Z6UkIzanJxTm9KTElaRGZjb3l1RHZ2SDZHVHRaQ25UYkF6cUZobWFFcWNtbVJwemxTVWR2eXZzSXU2UUsyaUF3WXZ2TTFBRXhqUzdiYTMxSkNycER2WjgyME9OcFdhRHpVMlRWdXowNlRXdFZLZ29VRVZ5WVN5eWxwVkgweUt5ckhxVGFZSnNQNzNZ?oc=5",
    "source": "supercarblondie.com",
@@ -270,14 +262,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkpHSlpXV1d3M0d2cVcweUc0eTlfWDFqX3l0X3ZLM29mdlVwVEUxdlVHWk91VG9RMllnQUJaSXRYUVBELVdjaHN4TnJzbEdKS19qbVZld1Bld1BVc2dLWTgxVG9UZDlPXzJZTkhuNE16WlY0dHQwVVRlRDgzdGlPZ0FaeWtscktOLVN2QmV2dmFCS0RXYmgtS1ZWUEtmVEtfTXlJVW96UDlPSUU?oc=5",
    "source": "Aviation Week",
    "published": "2025-09-30T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeURfTEtiNzh4T0dZcTg3WFlySnp0RlRlbzNJZzZmRlBPWkFhV3RRWGVaUDQyWXMxSHhLcURoU05WVVR5aXl4ZTBVX2k3NXVlX3pBWXBWVi16ZGQtY2VObVhGalhzNHZ1bEZuTW5QM09aLUNsby01MmxqVzZUSFlnRWp0dVRrUlZwMEwxQ0h3U0prNjExd3Q0b21qcmhDQ3lUWnd3UnE0VDkySzY3c0YybHR0S2JfeE53Ulctdy00b0lBRkFHZkduUndWaWl2Ri03RFN4ekxWSDA1WHl4MmQxZlJ3M0ZJSi0ydVE?oc=5",
-   "source": "PYOK",
-   "published": "2025-09-28T07:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -336,6 +320,14 @@
    "published": "2025-04-23T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "See inside Delta's flight museum, which houses exhibits on 100 years of aviation — including a famous Boeing 747",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VOFFWWjE5NGJPYzNqRHRzOGd6eFVkdENNa0ZGZ1lHMTQydThISHBuX2VtNE53M2x0OHRFMXQ2NXk1d1BZSTc0by1BMlhDWG56N1NZbUkxb1Q3bEFmVjR2ektpOWx0SXFDZWhtNWNTQ2Q?oc=5",
+   "source": "Business Insider",
+   "published": "2025-03-30T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "NTSB Blames Boeing 747 Engine Fire on Shoddy Maintenance Work",
@@ -426,6 +418,14 @@
    "new": false
   },
   {
+   "title": "Data Tool: The Future Of The Boeing 747 Fleet",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdkhJMm1YM3NsWHNLZV83ZzZkekdud0o4bHdJSTQ5bHZvSlpIOW1zTk1KRUc5WlpwVTZjdmtLLXlFZ29ObzBMN2JxNm9aMmJxZDF2OUdFS0xJcHpzZzN0N3VWaUtvUmJOYlBzeFJrUQ?oc=5",
+   "source": "Aviation Week",
+   "published": "2022-12-13T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "The mammoth task of keeping Boeing 747s flying",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QUWZQajBaTkVQV1pZQm1SNlNTYW5aU01YaWRCQUFjYlZ1Vnp6REV0RG9RbzlPZGF5NzdLcjZhQkZTZklQYW1IeUpXZkV2RmZlbmlQZXphVEE2X0Z3MW1uc3NFTXVfWC00MlhzalNEVGIwcGlLNUlZ?oc=5",
    "source": "Key Aero",
@@ -479,7 +479,7 @@
    "source": "Simple Flying",
    "published": "2021-02-01T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "New hangar expands prospects for AeroTEC",
@@ -487,7 +487,7 @@
    "source": "Columbia Basin Herald",
    "published": "2021-01-28T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   }
  ]
 }
