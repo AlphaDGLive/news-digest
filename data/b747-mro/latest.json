@@ -2,8 +2,8 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-11T04:06:39.376252+00:00",
- "generated_local": "2026-12-11_0806",
+ "generated": "2026-12-12T03:59:18.440820+00:00",
+ "generated_local": "2026-12-12_0759",
  "timezone": "Asia/Dubai",
  "count": 60,
  "new_count": 3,
@@ -90,6 +90,14 @@
    "new": false
   },
   {
+   "title": "Ontic’s CargoCare set to support 747 freight flights",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRGR3dEVPTWZjQVNUTnF3U1NfOHR5OUxUdVRURXVwNTRDT21panBTVGlPOWNKYk9lV25CeVl3NXlXXzlhUk1sU2MxbkRvQnppRGtoX21zckpQeHMwT2NLX2JKYXJSUC0wanhLUTlBWERZVzRaWnR2UGJxTm9EX0k?oc=5",
+   "source": "ADS Advance",
+   "published": "2026-10-20T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Ontic launches CargoCare to cut Boeing 747 freighter downtime",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFJtV0ZHMmxQMU5qQzEtSmNpeGJrSGR4WUJtLXlrbmFpSWo0RzNZUTM1MDQyc0dCeEMwOGdtQnhodWhZeFpwOWE2VWp4QkctMHdHTTRhYVZYeDFTM29nVFRPWEMzVXpPR3laRm0wU0t6dFBlZEVpLWpnUDdDWF8xQXVDMkJrZw?oc=5",
    "source": "Aviation Business Middle East",
@@ -138,12 +146,28 @@
    "new": false
   },
   {
+   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-07-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Z195UEFZdXUwR295X1Fha3lPN1hEaExWYW1GWnJhY3ZubDRxNlAzZ29lN01QekVUYjl1NVhta3lybGM0Qm9HNTVMbm5LdWRaVE9IZ3ZCX2xZQUM5VkRKS1ZRdVJVRUY2d1BMQUhLWEFvNnc?oc=5",
    "source": "CBS News",
    "published": "2026-06-19T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "The $400M Boeing 747 gifted to the US by Qatar has had another $400M spent by America overhauling it to become interim Air Force One",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbElWOUF2VUNoSWpBcXp2aVZuYnJKSFd1VGVTNGMyVzRFSmdleVAydExTcnhCRHg1V0Rqc29GRG90V1NndEhhQUt5TFBKQVA2U200ZUFQcUZHTTNPeXlVTVpuV3NHOUdQWWVCWVZISmhnQTdNek1wS0JmWmYzTDFHZGxR?oc=5",
+   "source": "Supercar Blondie",
+   "published": "2026-05-15T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "The $400 million luxury 747 donated by Qatar is so big that it cannot fit into the existing Air Force One hangar, so it will be parked in a brand-new, $320 million high-tech hangar at Joint Base Andrews, a facility so massive it had to be built by shrinking the base'",
@@ -194,20 +218,12 @@
    "new": false
   },
   {
-   "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXc1ZWhMbVJCVUhPck9ERDdaZE9OeFBPRXdWUnY3NkViYWtUSEU3Mm1VS2FIUGZsVGVIRnJKVTNnbk9EZng5SXdoWlZIZ2VoMDZOR3lVVTdYQ1NlajNXUjhXakgydmd1N0NrSDFkUlh6WV9yeXBHQ3lDX3ZzSURlbUFWVW9wTXVFTmlIbVowc05EblRwcGJreQ?oc=5",
-   "source": "Cargo Facts",
-   "published": "2026-02-05T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Strategic MRO alliance for 747 freighter fleet",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTRwWHo0NnJDTVcwSVhpSk1fMFdnZG5ueW9odFNFQXc5QV9xTUhQTTJ4NENZUV83RmQ4N19OTVVxTjI1UUEzcVpjWm53WkJFY1ItRjVabzFMb3NJZ2phZll1eGVQcUdNVG40UE1iSnNxcnJ4TmZrVkcwcVM?oc=5",
    "source": "Air Cargo Week",
    "published": "2026-02-05T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Boeing 747 worth $270,000,000 broken down and reassembled in painstaking process that's captured on film for first ever time",
@@ -327,14 +343,6 @@
    "source": "Business Insider",
    "published": "2025-03-30T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "NTSB Blames Boeing 747 Engine Fire on Shoddy Maintenance Work",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk04VVVYRzVnRzViNXRzZWtyazFhU0RpaXJ6b2hTQ1hEMEk2NENzNGMtT3ZTX0hHZzdJbWwxSzVRcDI1TDJQMm93ek50TDZzb0RPWW5XQjYzLXJnVE9DQnlyVXZ1VFlHSjVEVUZLODJSYlZURnAwa0hWS21xdTItb3ZiZTYzR0FVNDNJaDRuS19zekloRnh3eDYxd0VRS1E?oc=5",
-   "source": "AirlineGeeks.com",
-   "published": "2024-10-21T07:00:00+00:00",
-   "edition": "US:en",
    "new": false
   },
   {
@@ -423,7 +431,7 @@
    "source": "Aviation Week",
    "published": "2022-12-13T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "The mammoth task of keeping Boeing 747s flying",
@@ -454,14 +462,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
    "source": "airlive",
    "published": "2021-04-29T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "ASL Airlines Belgium entrusts Air France Industries KLM Engineering & Maintenance to maintain its Boeing 747-400ERF freighters fleet",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeW1hZ1IzcHlIU3pPdTRYZEtzMlMwOHJrLWRQd0pLVXpwNmNjUm1fQ3NsUzIxanhIVGxVdWt5QXphU08zMnc4eXpJUlltY3VTUk96VVFKQkZnekI5dExNSlY4bFlNNzRRdi1Sa3hXYWdULURqTUFGcTNXNVZqXzMzRThTcFNVSjZRVlpybW5raWxzQngyaGpsWGVtZjdfS01PcV83Y3AwQ0k3X2NCM3JOWTZoUVdka3haLVhfYzVNa3VpSGotRG5RV1MwX0xGUUlxZVRob3ZkU2ZsME92TlUzUHpiZHVpR2RVRjhJZ3F5aG1YU2I1M1M3dXVkUm1YUENSNEpZTHQ2QUI2dEVOTGYxbDdrckR4VG9Ub2VmZjZBR002U0FBUVA0?oc=5",
-   "source": "Aviation24.be",
-   "published": "2021-04-06T07:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
