@@ -2,13 +2,21 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-14T03:39:38.646249+00:00",
- "generated_local": "2026-12-14_0739",
+ "generated": "2026-12-15T04:05:10.710190+00:00",
+ "generated_local": "2026-12-15_0805",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 1,
+ "new_count": 2,
  "errors": [],
  "items": [
+  {
+   "title": "Used Boeing 747-8 Freighters Estimated at $90M–$160M as Passenger Examples Fetch $150M+ for VIP Use",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHJyMElVbld2Tmo4RjdCcUdvSzlvS3hxUjU2ZUo1aEtKUnowcWI1Vmp2VkIwaXFiRGt2Rk14a25GSzdKd1hwSjR6NzViOTdDR3RGakdBeDZzSkRzdkZ4VmsyVXZvMVJHSEUxNkJTc2xKM2s?oc=5",
+   "source": "Avi-Go",
+   "published": "2026-12-14T02:40:40+00:00",
+   "edition": "US:en",
+   "new": true
+  },
   {
    "title": "Boeing 747 D-check",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUUxzeUNnVVV5YjZ6R3hUTEM4eUZJb0MtQ3pON2JrVUVBUm5RX3U3TFFPWDZfekFHUWtkQjg3UU5reHhfNjdDNk8wSmR5eFJ0cDlBVlV5QnRQc1RDM3pCOFNBbEQ2VGFFQnJMc1lsX09zb1F3TzBFcWRFVTRsdw?oc=5",
@@ -146,26 +154,10 @@
    "new": false
   },
   {
-   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
-   "source": "Luxurylaunches",
-   "published": "2026-07-21T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Z195UEFZdXUwR295X1Fha3lPN1hEaExWYW1GWnJhY3ZubDRxNlAzZ29lN01QekVUYjl1NVhta3lybGM0Qm9HNTVMbm5LdWRaVE9IZ3ZCX2xZQUM5VkRKS1ZRdVJVRUY2d1BMQUhLWEFvNnc?oc=5",
    "source": "CBS News",
    "published": "2026-06-19T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "The $400M Boeing 747 gifted to the US by Qatar has had another $400M spent by America overhauling it to become interim Air Force One",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbElWOUF2VUNoSWpBcXp2aVZuYnJKSFd1VGVTNGMyVzRFSmdleVAydExTcnhCRHg1V0Rqc29GRG90V1NndEhhQUt5TFBKQVA2U200ZUFQcUZHTTNPeXlVTVpuV3NHOUdQWWVCWVZISmhnQTdNek1wS0JmWmYzTDFHZGxR?oc=5",
-   "source": "Supercar Blondie",
-   "published": "2026-05-15T07:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -288,6 +280,14 @@
    "published": "2025-09-30T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeURfTEtiNzh4T0dZcTg3WFlySnp0RlRlbzNJZzZmRlBPWkFhV3RRWGVaUDQyWXMxSHhLcURoU05WVVR5aXl4ZTBVX2k3NXVlX3pBWXBWVi16ZGQtY2VObVhGalhzNHZ1bEZuTW5QM09aLUNsby01MmxqVzZUSFlnRWp0dVRrUlZwMEwxQ0h3U0prNjExd3Q0b21qcmhDQ3lUWnd3UnE0VDkySzY3c0YybHR0S2JfeE53Ulctdy00b0lBRkFHZkduUndWaWl2Ri03RFN4ekxWSDA1WHl4MmQxZlJ3M0ZJSi0ydVE?oc=5",
+   "source": "PYOK",
+   "published": "2025-09-28T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
@@ -487,7 +487,7 @@
    "source": "Simple Flying",
    "published": "2021-02-01T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   }
  ]
 }
