@@ -2,15 +2,21 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-16T03:38:01.562455+00:00",
- "generated_local": "2026-12-16_0738",
+ "generated": "2026-12-17T08:14:19.518469+00:00",
+ "generated_local": "2026-12-17_1214",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 4,
- "errors": [
-  "GB:en: HTTP Error 429: Too Many Requests"
- ],
+ "new_count": 6,
+ "errors": [],
  "items": [
+  {
+   "title": "Boeing 747 D-check",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUUxzeUNnVVV5YjZ6R3hUTEM4eUZJb0MtQ3pON2JrVUVBUm5RX3U3TFFPWDZfekFHUWtkQjg3UU5reHhfNjdDNk8wSmR5eFJ0cDlBVlV5QnRQc1RDM3pCOFNBbEQ2VGFFQnJMc1lsX09zb1F3TzBFcWRFVTRsdw?oc=5",
+   "source": "Britannica",
+   "published": "2026-12-14T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
   {
    "title": "Used Boeing 747-8 Freighters Estimated at $90M–$160M as Passenger Examples Fetch $150M+ for VIP Use",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHJyMElVbld2Tmo4RjdCcUdvSzlvS3hxUjU2ZUo1aEtKUnowcWI1Vmp2VkIwaXFiRGt2Rk14a25GSzdKd1hwSjR6NzViOTdDR3RGakdBeDZzSkRzdkZ4VmsyVXZvMVJHSEUxNkJTc2xKM2s?oc=5",
@@ -56,8 +62,8 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QWE43dW41VjFoMURoZUY5SVpXbnVZN050S0JxWTE3VFo2ZVJqN0RhV0FnakxlZ0tnQTZWMWV6ZTdEOHBNQWZzS01zSl92NEdxYkRmdElmVjE5WlVyRXZxbmNJMlFmdVZ5ZEdKRVNFOTUzdw?oc=5",
    "source": "Simple Flying",
    "published": "2026-10-29T07:00:00+00:00",
-   "edition": "AE:en",
-   "new": true
+   "edition": "US:en",
+   "new": false
   },
   {
    "title": "Iran Air Performs First In‑House 747 D Check",
@@ -100,14 +106,6 @@
    "new": false
   },
   {
-   "title": "PMDG’s 737 heads to PlayStation, WASM crashes are down, and 747 news starts this week",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbm1SYnFZMnhjLVFsbzlocVMyMzBlbHRYSUUzNi1wZ1lEMFZ0UC1FUmVtTThBdGFYUnlIMFJ4bzV4dV82ZnVzT0J4N0VobFpWTmZvRXZMdS1sQ1FFTG9ZM2p4cENzYnZyWDVuR19VczJrSFBsbU9pLWlTckw0TG80eUxpVlF5Y1dJYV9xUThqVWpxS29UakpCMnlXT3hkVFhYSWlGYXZ3OVFZbHp1YlU4VUJSS0dXTDNo?oc=5",
-   "source": "MSFS Addons",
-   "published": "2026-10-20T07:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
    "title": "Ontic’s CargoCare set to support 747 freight flights",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRGR3dEVPTWZjQVNUTnF3U1NfOHR5OUxUdVRURXVwNTRDT21panBTVGlPOWNKYk9lV25CeVl3NXlXXzlhUk1sU2MxbkRvQnppRGtoX21zckpQeHMwT2NLX2JKYXJSUC0wanhLUTlBWERZVzRaWnR2UGJxTm9EX0k?oc=5",
    "source": "ADS Advance",
@@ -119,6 +117,14 @@
    "title": "Ontic launches CargoCare to cut Boeing 747 freighter downtime",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFJtV0ZHMmxQMU5qQzEtSmNpeGJrSGR4WUJtLXlrbmFpSWo0RzNZUTM1MDQyc0dCeEMwOGdtQnhodWhZeFpwOWE2VWp4QkctMHdHTTRhYVZYeDFTM29nVFRPWEMzVXpPR3laRm0wU0t6dFBlZEVpLWpnUDdDWF8xQXVDMkJrZw?oc=5",
    "source": "Aviation Business Middle East",
+   "published": "2026-10-20T07:00:00+00:00",
+   "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "PMDG’s 737 heads to PlayStation, WASM crashes are down, and 747 news starts this week",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbm1SYnFZMnhjLVFsbzlocVMyMzBlbHRYSUUzNi1wZ1lEMFZ0UC1FUmVtTThBdGFYUnlIMFJ4bzV4dV82ZnVzT0J4N0VobFpWTmZvRXZMdS1sQ1FFTG9ZM2p4cENzYnZyWDVuR19VczJrSFBsbU9pLWlTckw0TG80eUxpVlF5Y1dJYV9xUThqVWpxS29UakpCMnlXT3hkVFhYSWlGYXZ3OVFZbHp1YlU4VUJSS0dXTDNo?oc=5",
+   "source": "MSFS Addons",
    "published": "2026-10-20T07:00:00+00:00",
    "edition": "US:en",
    "new": false
@@ -156,12 +162,44 @@
    "new": false
   },
   {
+   "title": "How Much A Boeing 747 Actually Costs Airlines To Operate Per Hour In 2026",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUg0djliRDRJUUlXajQ1czN0YmtYb0dMdnR4TktUTUZpUDJWWUpOVnVnRlhPN0RQR0k3Ml9YZGlMWVVHaUNNWkZXVUdrWTV6VW91ejlxN1FIZEM4TDdCWWtReDhTeThxX3o5SHhfeUkxQzQ2Sml4RDN1b0NuRzY5dGtPNA?oc=5",
+   "source": "Simple Flying",
+   "published": "2026-07-29T07:00:00+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
+   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-07-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Z195UEFZdXUwR295X1Fha3lPN1hEaExWYW1GWnJhY3ZubDRxNlAzZ29lN01QekVUYjl1NVhta3lybGM0Qm9HNTVMbm5LdWRaVE9IZ3ZCX2xZQUM5VkRKS1ZRdVJVRUY2d1BMQUhLWEFvNnc?oc=5",
    "source": "CBS News",
    "published": "2026-06-19T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "The $400 million luxury 747 jet donated by the big-hearted Qatar royal family is finally wearing American colors in a striking red, blue, and gold livery and has flown to its secure hangar at Joint Base Andrews for final modifications to become Air Force One",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlIwUlZHSlJlMWFBOWhkQmFXbW1TT3R3ZktCb0N5THhCZzA2cG9XZ2F5R2xhUHc1X0NPamNhMVI2bDhkMVVLZHctT1JiY1U4cmg3U0NrQjBUREZpcGpiMGZzR3lVUEFzWEh5ei1IeEJ5cXk0d2xmai1rRWkwVmhkVDBSR1dlQQ?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-06-11T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "The $400M Boeing 747 gifted to the US by Qatar has had another $400M spent by America overhauling it to become interim Air Force One",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbElWOUF2VUNoSWpBcXp2aVZuYnJKSFd1VGVTNGMyVzRFSmdleVAydExTcnhCRHg1V0Rqc29GRG90V1NndEhhQUt5TFBKQVA2U200ZUFQcUZHTTNPeXlVTVpuV3NHOUdQWWVCWVZISmhnQTdNek1wS0JmWmYzTDFHZGxR?oc=5",
+   "source": "Supercar Blondie",
+   "published": "2026-05-15T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "The $400 million luxury 747 donated by Qatar is so big that it cannot fit into the existing Air Force One hangar, so it will be parked in a brand-new, $320 million high-tech hangar at Joint Base Andrews, a facility so massive it had to be built by shrinking the base'",
@@ -180,18 +218,18 @@
    "new": false
   },
   {
+   "title": "AIR ONE holding to start B747 freighters MRO partnership",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0d1ZGZuRUVOaUdkbEdYaWNxRGg1T0RxOV9rcWZVQVA2LXZQWEgyNnk2Q1NlTDBoTzV5MEh4b0dXSENDN2k2cXlNRWMxTG9OMGlvMFFfREVxN1dWVmdBa1NmdWRwSXFPVTBFZjFXRnZ1UVR5QkZQaU4wMS01eXlWWklITThXaU9DU1FwMk1EX1dPQV9waE5lXzN3eF8?oc=5",
+   "source": "ch-aviation",
+   "published": "2026-02-20T08:00:00+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
    "title": "Here’s How Many Boeing 747 Freighters Will Need To Be Replaced Over The Next 5-10 years",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2sxT0hYcmdNSEw3Wm9NeTVhb3hLSGtXSS1HdUdMekMzajIwc3FxUkg5MGFYSDJ5X2xWTkhyUy1DUDRWa0FHYVFwa3FVTVIyUkFiUFhXY1plLVlIdzBRdDNiUF9fZzlMU2VHRi1CcEY5UFhlYlRDUW5mcVNPTExqcmllRnZkLTJp?oc=5",
    "source": "Simple Flying",
    "published": "2026-02-07T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
-   "source": "The STAT Trade Times",
-   "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -201,6 +239,14 @@
    "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
+   "source": "The STAT Trade Times",
+   "published": "2026-02-06T08:00:00+00:00",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -276,26 +322,10 @@
    "new": false
   },
   {
-   "title": "Stoned Ground Worker Smashes Into British Airways Jumbo Jet, Then Walks Away Without Reporting $228,000 Damage",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeURfTEtiNzh4T0dZcTg3WFlySnp0RlRlbzNJZzZmRlBPWkFhV3RRWGVaUDQyWXMxSHhLcURoU05WVVR5aXl4ZTBVX2k3NXVlX3pBWXBWVi16ZGQtY2VObVhGalhzNHZ1bEZuTW5QM09aLUNsby01MmxqVzZUSFlnRWp0dVRrUlZwMEwxQ0h3U0prNjExd3Q0b21qcmhDQ3lUWnd3UnE0VDkySzY3c0YybHR0S2JfeE53Ulctdy00b0lBRkFHZkduUndWaWl2Ri03RFN4ekxWSDA1WHl4MmQxZlJ3M0ZJSi0ydVE?oc=5",
-   "source": "PYOK",
-   "published": "2025-09-28T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rRHA5aXkxWk5UckNQU0otNWFwODl0cmlZSzg0a0d6THVpMDBaSHc4S3pyTk51VUk2X3pZUEFHNW5pXzNSVWJXOWxUN0ZDQ2FJeG8zS05wOEtKNmtfa3IwUEpR?oc=5",
    "source": "Simple Flying",
    "published": "2025-07-04T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "How Much Does It Cost To Operate A Boeing 747-8 In 2025?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFMFNsR3RKMEd1NGFsZGFxWTkxZFVSUDRTMUxRalotenNpLVRBNTNtcUtkR3pfUnNZektyOXFOanA4MTFZb3dGRHNCN2FqRGFSS295T2VTUXRYTUlDZWNqVG5ZRFMxNnZBdWc?oc=5",
-   "source": "Simple Flying",
-   "published": "2025-06-17T07:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -458,38 +488,6 @@
    "published": "2021-04-29T07:00:00+00:00",
    "edition": "US:en",
    "new": false
-  },
-  {
-   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-02-04T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "After 4 Months In Maintenance NASA's SOFIA 747 Returns To The Sky",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVWFadWZ2MjhaT2x6b0o0V2pqQXFPN3poSE5HVlNZYlotcHBUcmZQSV9yVElyVThNQnpnX2g5TVpZXzV2YlJoVjhKWG85dGhmM1dpVEZJX3RabDd4bWc?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-02-01T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "New hangar expands prospects for AeroTEC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUd3YXhfbWlHanRzNDFDT0tDdzdQRWZJbzNuQVQ4TzZNa0QyRURreDZFcTNFU0pHOERkdjZGaDlMeXBoQ2RuSHYyT285ejJROTRFcGs2NHpUTllnM25ZUjdGdXNaMlNtamNRbzFRbUE3SlZEZndSNE9VNnhibFdHc1hMdXphWG5vUW5qaVM3WQ?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-01-28T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "What Happened To Las Vegas Sands Corporation's Damaged 747?",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUWV0UzkxenVjTThKeWFyaVRCR2tFenZkMnh5TExGdkZWWnNuWlp0blljeGRlOVU1TDdObDlCejRXUW9GZXpEcDdyZTF1bDlxOVJ4WTlTR1REQ2Fjb2xQSk5EaS0?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-01-25T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
   }
  ]
 }
