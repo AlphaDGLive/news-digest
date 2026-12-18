@@ -1,0 +1,813 @@
+{
+ "id": "sharjah",
+ "name": "All mentions of Sharjah",
+ "query": "(Sharjah OR الشارقة)",
+ "generated": "2026-12-18T08:50:55.931223+00:00",
+ "generated_local": "2026-12-18_1250",
+ "timezone": "Asia/Dubai",
+ "count": 100,
+ "new_count": 98,
+ "errors": [],
+ "items": [
+  {
+   "title": "UOS celebrates Arabic as a bridge between cultures",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVcydnVPOGxRMFZ5azJhUzZ0dUoxcGUzSkZqemduSkVRaWRKbHJUQ0dYYVVYSnBGSHNUT1JNVlJpZFZOYW9pQkFZN1BuZU5ZOEJtS3UyYzFSWnJRT3RKcXl2WDAwc25VdjFPXzI2cWZSNE5oMzdWTU1DQm53YVNCWlFzZEhvYU9McFkwbUx5TVNSSkZHS09mS0dn?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-18T08:48:18+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "EKTIFA launches organic food products in Kuwaiti market",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEc5SDltQndlYldBSDk1Mm5lZUw4ejZXeVhtOTk3My1hV1I5aGI2czItTnlTa0xrbmZxTUhtWlRtd184YlZtd29sdEdUZnFXal81eHIyd3VBdnhscUpIMFZYaWZ3eHBXWWNhd2FfTDJ3RlhacUF0bVZnQms0TWFnRmNZVGdiYU5DdHl3?oc=5",
+   "source": "www.wam.ae",
+   "published": "2026-12-18T08:11:43+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "\"اكتفاء\" تطرح منتجاتها الغذائية العضوية في أسواق الكويت",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkQ2WHczdlpkNUE2MFpEQXBFNlJ3Wk5wVXhySlpOejhTX0NCcDRtNVZvSWpDWFppMEZHWEVNYlR0ZnJLOF9KWkRfZ256LVZ0dUd0ek94TDFwN3dUS3k2YWxDd2tlZFVxdVJ1X0NldjRYVnRON1YyUjdXR05iQU1jemJTRldqaEJ5NW01bklUdUY1VXBT?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-18T07:52:50+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "EKTIFA launches its organic products in Kuwait",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHNWdGhTZ2Fhc1hpQ2Fpd1htR211eGlZYlZVVjI2Y3RYQkJ1OTR2czR0THF6T2pIUmVXOUdFcFFPY0o4eEdEZVQ2djVYcmgtX2ZBbkdIeWtBc0FfdGNKMFFvdFVvYndTN3pWTUhRbWVsYTlmQXU2VWVYbGpVZXVnSURja3lxMk5wREdFdkN5NWJOa3hG?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-18T07:45:51+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "انطلاق التجارب الحرة لجائزة الشارقة الكبرى في نسختها الخامسة والعشرين على بحيرة خالد",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43elpybFNvQXU0X01vVmNMZnVaVjhmWk1yZWV2WFpEcUs0WmZTTjdaQUs5WnBwT0RKNkYxMEhvampwV2ctR3ZBVGtTaTEycXluaEd3?oc=5",
+   "source": "https://emirates24.net/",
+   "published": "2026-12-18T07:10:58+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "الشارقة تكشف تفاصيل أسبوع البطولات العالمية وتستعد للجولة الختامية لسباقات الفورمولا 1",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YMXVtTk9UUHhWbkdaXzFIVzIxODMtdVBiZWJrbDFHQ2xIelVhN3oxY2l2MU96Zzg0YmtZYUt6TGd1TVM4dmlaWmpiRmdITFF5SDlz?oc=5",
+   "source": "emirates24.net",
+   "published": "2026-12-18T07:05:07+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "GG vs DCP Match Prediction — Who Will Win ILT20 2026 Qualifier 2?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDdFSTJGQnkwOTZOM3ZTcjk3M1h0NkJRN202Yk9PbFRvZE1uTXhIOVhMMGZXZGNWVF9zeHVFdnJhc0t3Z0h0dU1PNHIyZVNYUWZHbml4WEFBRmt6TDBOakU5cXRpeUVIYU45TFljZTBOU196ZWtzbjJoa29oWGtyZ2FKNXhyT1NrR1BHNUxtQ05BNVNSd3VFMHRpRVQ?oc=5",
+   "source": "Cricket Winner",
+   "published": "2026-12-18T07:00:34+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "GG vs DC Today’s Match Prediction & Cricket Betting Tips: International League T20 2026 (ILT20 2026), Qualifier 2, December 18",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83OXhEYlZfYzl6ZW9NRE96blRlMDczREg3clhYdFBINTd0Y2FHNVJDNGRJMVVxMjRTVjBUSFprM3BtMlZJZ21LZFVyejRrT1A1UUp6R3NILTdBM1QzZDFyN1RSbEw5VWxhYWktOUhBR2Nqck5YZURUNzNuYw?oc=5",
+   "source": "India Fantasy",
+   "published": "2026-12-18T06:53:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah (SHJ) to Tbilisi (TBS) July 2027 Flight Schedule",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YYndwQ3FOV2xzRTA3ZW5yU2h4T0tGT1dralMtTVdqOWpJMjltYnBYNXZYOE5lMEVQTzMxNmg3eF9sMU1SUUJnM2twc2xIcmlieU9wNWlCNlZiQzlLOWJBYUhJZjg1bzFudlpBM3ktVDdKTFhLTmc?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-18T06:51:15+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "GG vs DCP Dream11 Prediction, Qualifier 2, ILT20 Fantasy Cricket Tips, Playing XI, Pitch Report & Injury Updates for ILT20 2026",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRzZvTWtmMUVSb0ZvNTR0RXVObHRJOXVBVTcwTzVvTzJzYlNoU1dtY2hYLVVZZEJWVFVtNE5YMndXcUhWVzljelY2c1pMbFhvQXVzeDNCS0dScWxFanFtRWo0N1JLSjFXMUFha2VFaHVuRDZmOHJMbzN6cXpoN0lZMmg3ZmphbnE3UDlrelJZRzlvUS0wXzlaRnllQUl4VGt4Q0ExbXZWbFFwZTM0bGgtVEdtYU5JWks1Nldha1NhNU1sZE1YMFFMVXpMd0M0MnNXMzk3NTdrc1ZpeV9ka3l4Rm8zaGVLS0JrNW1lUUg0MG1Iczl1NU1kS3pFcTNLX2pxcThCNEpGLURVM2vSAZMCQVVfeXFMUFExX1NNYTBOcGwyWTUtZDlfZnpOaU9qcXZxNGVZT3Nqc3kyZkZPbjBib2I3MmJJOTB3R3gtY3JaanVEeHQ1Xzk1VEo5ekxhc1pQaEZQWUVXcEZ4U1BNVmVOSkhRVnpuSDNfQnUzZVI1YVg3Tmt6anBVOXM1RGR6anNYc1dobFBmY0NHVTUyT3FJRkYzU29FcXdmNVA3Q1lKcldZRU5ZV0JYbDFaZTNDQXpTSi1DMzFaNFNjNThNZVpVbjZ6ZERHaHB6RFJpVlIyOFBaUUFGSE9Wdy14Y0c5OUNnMWpDaklSZnV6cXBQUjVQb3NSUlM5anB5bkpnODkycWg2WnRPNVQ4c1p4WllHTEs4MGM?oc=5",
+   "source": "CricTracker",
+   "published": "2026-12-18T06:36:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Aleppo (ALP) to Sharjah (SHJ) July 2027 Flight Schedule",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NQnJuS0pqeVNJTkctcFQ4dk9iZEpFS3lJQkViSFBwYllWWjg5YmRPa05SX2JRZGlsbGo5NUdURUZ0MEE2ZWR6MVREQm04QWJEd2ZhUS1VaHpSQjVxMkhQVHNvOXNEdDQyWVR5ZnBSYk5UV0RQakE?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-18T06:24:29+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "UAE 2026 in review: Heritage preservation, creative industries drive cultural development",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWl2Umt6aG1feVJmemVtcEgwZG9xSVB6d2NOVkFmTFh6TDZuWGtFZzZRRVhGM3J0UHMza1hhWm1uYnpXcEFXeEY1emtnSXdlZXRCSGhrd09mWUJUT1RYWGZnNFpOTU1oMEJZakRzQkp5bGNfOTQ2bF9kN3FqYVFzYjd0TDY3Y0VqT2Rkaw?oc=5",
+   "source": "www.wam.ae",
+   "published": "2026-12-18T06:12:50+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Manama/Bahrain (BAH) to Sharjah (SHJ) August 2027 Flight Schedule",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vbkE2Yko3VW9YVXRTdXVsZEhnazY4OXZJcE40MlY5UEZPWGpocEJzWmhwNjg5b2htOXpSb3JYQnZDYUNpR3czMFlLZndnX2FjRWk2ZnJDU01iOHlMby16WnFZdWRjTDFJVjlfVTNPTnpmYk10Z0E?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-18T05:26:36+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "ILT20 2026: Qualifier 2, GG vs DCP Match Prediction – Who will win today’s match?",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWHlkdGNQNXc3OWNMNktCYjJzdmNzaHo2NlF1c0RoVGJRdXRuZGp2T25JMWVKcDlxMWxMajNMd1pFNDVLYV9WYWRad3BvRVp0WkdxNlVMMmd0eTZZLTJhZ0ZMVEFUY1hocHgyTktybk1CVzRtckZBZTdsSzM0WGNwYkotQmJQR3ZXeF90LW9ScHVDUjljRlUwNXRlREVsbjZVQkNTbzc3UW93OHVvalN0QlV1VW1uOHNzc19lS0dIa3ZOWVJuOTdGaFYxWVF1eVpCNlJQcGhtdjBqZzVHRUVTVnFsZlBDd0ppbHVmM2RDclBia0lZZGxMRGNSZFBoZm55Z0Q4?oc=5",
+   "source": "CricTracker",
+   "published": "2026-12-18T04:59:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah NYE 2027: Fireworks, shows and desert experiences to celebrate New Year’s Eve",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1Q3dE5QQll0WW9VWUYyOUxGanJDSndKRFo3dlhkN3lDVXNoeHFEZ2hjSEk1MlItM0tudmlORDdvN3UzQTJNOFh2UmgzSmc3RlZCY2pQdlk4QTNMYVNZV3RtVGZPbUNHMUJaeW9oSmNCTGJ1Yk1pd3ctdTJ4WHZRMjZMX1ROVzFJV2FJUThpVXRua1hoV0N2N3BxeVpyVXhUZ2tmQTBUQTg5Y1NRQVJzdFVEYmJxUFRiMDhkanlUOXJXNmdrRFHSAdgBQVVfeXFMUEpTMHIxa2lLcTRVemNiTzJOSWxNWVY1YUw4c3laclBLTnRYR1oyN0hrWHd4ckFYUE5HN0NaYlJ0MHo4NUJWSVllQkN4Y3ZmMkdQSU5WSVcyU2hCc2hUMlVCTDVTdUxIT1BBb2xkRWZvLVFHbU51X2g1R3Z1NEQ2bDBnMWJTekxkVnlFTm5GREpfa0ZuUlIxMVBRNF82QU5LZVlZeGFhSVU2b2dnNHhTTzNNUHJpcmliWjZWVXR0a0VvbXhUSTViZ0hKUlVsYW5YZzBndHlyR0ZF?oc=5",
+   "source": "Gulf News",
+   "published": "2026-12-18T04:40:14+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "GG vs DC Qualifier 2: Match Prediction, Pitch Report & Playing XI",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0NMVE1td1FQRnpnRWg3VG0zV2ZvRk9rbFBhWTFyVF9VMjEySko5YzdqVGZrSW1LSnhsNlV1aVdUOTRFM3FqbXMyQzNxbDJ2eXVhRk82WEtNN3kxbVRIMUpIcUVDdzZsanNQYjJvTU9Bc3FyeGRUelcxMFBGTVhHMzJkR29NZTNEMnlRNDNfNHc0U2RFcWpRZ0pZbVJNUFV1Y1VR0gGoAUFVX3lxTE1CVklZVEZiMEV0MnptSFNOU1J1bWZJTGtqVGYtcDBwMi1naW5CY2lPZG1oWHQ3T3gtank4S2s3M2FKTnRPNWJzZUNlMmVrdTRYV282bHpwZzJSdV9zcllDUFhoSzFWZE5OTFFwa3lMUHZFR2RWcXdDeVZNYWhEa2pPZFB6QkRGVEFmeFIza1BXUDlMWUxIcEF2QlE4NmNRM3RnM2JubDNyZw?oc=5",
+   "source": "AI11",
+   "published": "2026-12-18T04:13:23+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Pakistan v West Indies Test Series, 2002 schedule, live scores and results",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdU1SZXNxQ1JDcElpN19Md1R4NDZvX0o0a2hULU5sNXo0MXlXb0l6UDRLR2lOamVhb0hpRXhEeXVpZkpvZU5IN180NHhqZmZZelM5S1A4clo2VXpSMjF0cFZUeldld0M1cWJKaktkZ3V1SzRnelBjbnFEcXN4ZEhobjZnLXdlUXVfY1RwRkphSHlac3dSYXJN?oc=5",
+   "source": "Cricbuzz",
+   "published": "2026-12-18T04:02:28+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
+   "title": "سلطان يهنئ ملك البحرين بذكرى توليه مقاليد الحكم",
+   "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPbU5CckVaYlhUc25kZENPTlV0VE1sUWo1Z1A1VXRlZDREN1BNbEoyTFFURFhYTGt2VmJacERkNXJOcDItUFpBOS1XRXB2aExLaTk3YUQzMTh3cUh5ZV9qdEJSUHpwZ1ZVYVVxdUV6ZmdxaE9vS3ljTGNGbzZHelpBM0ZocDcxNVBINl81ZG85U2VabkhWUGlaQUhVbVBTVWl0eXFsWlg4RlZVWVRoWTlkZDhTbE1TbjFjUTBxUFlvd21QcjZiOUozMFdScU9OWDcwM3NmR1J0YlYzZDNnR0JBQ3JtVng1aUxaZnltNEhFLUlBZzMyZGNlRXI2WjZWRUlnWV9uZ1VwOVJOTUtDUk5WZVNHLUotd2FTUHFwUjNMVTNhdnV6M0lJd3BHU1hVTDlQMzJkOWR4OHg2MmZNOW9namxzMDVVeVA1R1Z6M1pIZ29LVVladkx3MVhHZmF4Y19aTjBQNWJtbDB1eHlFaEF6MUtKbjRlRGhFYl9feXZYeGpvNlBoaGk3czdVSFNsNFZoaHRUZmJvVEZLb3hoWjYtbzRWOVlwOVVtTGRHZTlfQzctWV9wZGpkZUEzSXo4QmZtYWtyTTJNTXJoTEZTMUlsdnNCRnBSSGhHZ1NhZzZQNjZ1VFhRMkJIQXY0dXVVeVl2QnotekFuOW1jNGZWSUsyQkhGQ2pwT3Q2X0NVc0Jrbnd6VldRRFZ1eDc0Nzc5YUNKRDRTUEg0U25GQQ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-18T03:42:18+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Replay: Sharjah Warriorz vs Gulf Giants | ILT20 2026",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGRmZkN4a05mV05YYmVOUkVtb0ZOWnd0Z2JKcGpQWWFmaUZBOU4zbHM5XzNNVUpPNWxLNUttWTdneGtZQUpTU3pSU0QtQm5tX1lzWkFybTkxb0JSdlZxVWR6OThTaVVTR3k4T1FqY1Q3cUFObmk2YjhhNGFaS0JiUHZteXk0WTdfOVN0N0FXQ09vVy1nX3NLSG9pYkI?oc=5",
+   "source": "Cricbuzz",
+   "published": "2026-12-18T03:35:18+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sheikh Mohammed bin Rashid Al Maktoum's Boeing 747-422 lands in Abu Dhabi from Sharjah",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc1MzVTNMbmtWQUZ1NFFjX2tRQ2lCX25oNFZ4WFkycUt0VWh0cFIxV09WY1R6aUZER0xmREg3aXVlc28ybVBWQUpkVVYtWHNReDQzNXphOFJXTF9vc3pwX1g4VHlfOU5YYWV3UnM4d1JjMU94RG9Sd01uVWRtVXpCdGU3N0lEaDVMdGRfYU56NTE?oc=5",
+   "source": "Celebplanes",
+   "published": "2026-12-18T03:27:45+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "«صحية استشاري الشارقة» تزور دار الأمان ومركز حماية المرأة",
+   "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxPcXlHTm1faU1sMVBLdHktaTdMUjh5RTVSWF9Ba0VEUDQwN0xuWWdYakJDS0FlZWVVYTZXSUpsQTFPLVhZMVIyUnduWDQ2Z2x3TjRjcEhpbkNfWmc4VjdJLUh3QWJPQVlqZ2pDakFDZEFfWG1DRWRFa3NZaXFlLUwyUklNUmEwMWFHaDJZTkFoeURoVk9TOTRSbUJVaHJqQTZqQ0JVZE5ndDJTWUx3cWxNSExfTlVzeVR3NWtsQy13YWZ0MUhOWmtDNHI5bklmekFYWWhDbUMybzFIOFVsR1VxanlDMFRmdUx2Tl80dWlTSWZQRVlNaFZDaDUyTlBwWGVYUWNtcUQyZ25WYUtRSnJJVWJBR0U1U2ZmUWRlcjBRNkloeUI4MVZUQW1uTzhlQTJQa3NZLVJqamVYN3BiSU5sZWU5RWJIX0c4bDJyVWpaaEJtdFFuR3EzU0JHWi01Zk5BZWhWbmh3NkF4NE1Ray1TTlJhLXMxWkdpdHZZdHFnck1PTS1oTjRoV1VSRkRBVHhVb3QzZTZjU3ZWMGxVTEpyT3pZT01CR1VBNEdtRHZrRGxnV1hWSkEtWEVpMG0wUm9uVldnbVVlMWtPbkFiRm1Gb1ZoVVk5NGphaE96ZS1MSlRIZWowNUJzM0FKbXBSUW0tcHQzdVBjQ0pxNnJJbW1CTm9lcTNBZGRvYlg3Y0ZIaEg1dnJVN2ptVi1nakNMVTdBdTVLcEFEMmtIV0JGX2RvcXczU2VJUkZ5UWZlMnJTSFZUV3I3T0pja1l2cmxPZ2VtTmNweDFwWjM3MEhtd2tlM2RYdw?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-18T02:30:40+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "الشارقة وشباب الأهلي يتنافسان على صدارة دوري السلة في ختام الجولة السادسة",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxTU5Ub3hUek5zVXFzelUyS1pNRmVlRUI3RlFMWE80QU5aZ3pzNFp2ZnZibDFZNlRkQmV3R2drWlJrR01HZWxVbWQ1UXhKWWg5SHhSZw?oc=5",
+   "source": "emirates24.net",
+   "published": "2026-12-18T02:29:11+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Sharjah (SHJ) to Tbilisi (TBS) October 2027 Flight Schedule",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUC1xYmczTFhUWkVWaEs4akYxMmFXNWJhZ1hDNndEQzFWRmNGMUpNMGJTWXppcnh1TkszdTdRWnp5TUVXRWg0bFIzdmVkM0xDRTRjdkFoTEV6RFk3b1IzalRoQmktUko2WXl1SWdyZ0hhLW5BMXc?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-18T02:26:18+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Flying from Sharjah this winter break? Get to the airport three hours early",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDUxNWoydm1hV1Mxd3BMcVVjeDdjUW5qb2I2VHI0YnBYTU1fLWFnb1FQU0tISWJLTGNyT3JHZklZckRpV2xEbUZrbzZYb0t1aGlvU1RKNHdOUDdmUlRySDFYMkFYXzBjcW43QnZWamo0c3dZY1pwQmp6SG1EUk90YU85YUVkV2tHRjhUZ3BmYkY4OVF3WUFaT2NpcEd2ZGluc3kyZFdZVlhrRmt3VlJWNjN30gG6AUFVX3lxTFBwd2toakkzdm1rdjZpQnd3Q1VkWWhPWUE1YTFBV1lQMjJ6ZE1ueFZKaHlCcjFoSFhCaHNRaFBKVXN0aGE0N0VZSWhIN0pVZ3ExZjFDMk9XeTZTNVJoZ2t3Y2V2TE5qMkpBYVkybEdvb1J0R1R6Zms1MU5qNmJYd1RJOTA2V25EZ2lObWM5M3dXM3BicjVWeEVPVXRWbGVBZi1FdEFDZFRIY0JXQk9ibmxhMDJQQkdTWUtiZw?oc=5",
+   "source": "Khaleej Times",
+   "published": "2026-12-18T02:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Highlights: Sharjah Warriorz vs Abu Dhabi Knight Riders | ILT20 2026",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDNBdklCTEZaemRtbTN0X3p4WWNha2hOQzhaVDc4OWtINnA5WEs0ZXZxZFBCZldrVHJaUHMtSXNyb3piektldzVMRkNGLVl0Rk5kaFZPME5MMGRCN041ZVRIckJmWUNtSkhJcUdHNFJuVXFqVTctd3NHaFdvc3ZkSi01dG9fbGU4d0RBNFdfTFJTTk9DWFJrSnhOeGExT2RkSDhjaUlmblA0TEQyLUZrNXZn?oc=5",
+   "source": "Cricbuzz",
+   "published": "2026-12-18T00:44:31+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah Police firm on reducing truck accidents",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTHRqVDFydk5MM1dvdEtEN29kQzgySFlEYW1xVzd4RTBiY3A0VklENGpVdE9rZXhwSmduMDZQVVkzb1NwM3dlVFBFdW5qSHlWeW9wNmljSlZuZjFwUzExQjBNSV9ReGQxQWUtZmE0V0JOS3p1SERuS1QwTEhDZDA2cF9JR0lsRE1tRWZ3SFBQQ0JDcklDNnFPNkl6RndCLW9nMWc?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-18T00:13:41+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "SCC panel visits Dar Al Aman, women’s centre | Gulf Today - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDk0RXZGREdkS3FGUWNZTll6TGxjdkdrTXBsWGs1SWh6dVRrSlZUc3lQSHJIc3dLOG9JNFlmQlVyRWI0VW9qNVA0TTRZeFdPYmo3NlNZRzZjRmZwVUZVQkhjZFVSYzVqeDdZVmYxQXJtMEZ3bEd1ZUp1UnRfT0h6aFQwRFdnTGlRR0VkdHJoYmlSdTlkQ21jZmFsUQ?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-18T00:13:33+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sheikh Sultan Bin Ahmed opens conference on Arabic language",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWlBpeXVkSG9HZ1JXamIyU3ZlWjdCRlFmZ3Fzc0NjTTNDQWMxenNjWjRKNVNTSlNvVG16bWZBTlR0aWRQamV4MkZuOXdoTUdEM0hwWTh3Y0oyWTVJT250a3ZWRzZzNWI1eEc4RVRQQmd2c2dtN2ZZQTExaTFuZm9LSUhpR0s4UjNHT2F5V2xKd3BsY09FMXRPd3B2RFEwcXFQYVBTQnNsaXRNVGZDaEhYaWpB?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-18T00:11:39+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "«التجارب الحرة» تدشن هدير زوارق «الفورمولا1» في الشارقة",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdXNLOVltVkR5a2hDX2w0VWlzeW1Rb3Q1XzRmb2xweWYwcXlob1dYVUVQRllpTENPWFIxSC1JenQwZjVuSTBMNXlSeld4ME9ETGQ2R0dFT1NXQ3ZZWG5sMjVLS1hadFdWeXdWNnozSFRMdzIzVVVndg?oc=5",
+   "source": "الإمارات اليوم",
+   "published": "2026-12-18T00:00:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "قمة الشارقة وشباب الأهلي.. صراع الصدارة في دوري السلة",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KR3RxdWxacXY3YXRaWjd2aXZxTkdidHg3Vzd3QlJKSGUwUDk4T1VDb1pXY3pscFhJc0RnZHVDc21hX2xqeHROb0xFTGx6WnBtcEdNdW12aWh6d3Q2NlVIckdGdlcyQXNraEc2ckF5Q0xEZ2NtZ2tVLQ?oc=5",
+   "source": "الإمارات اليوم",
+   "published": "2026-12-18T00:00:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "فرنسا تمنح بدور القاسمي وسام الاستحقاق الوطني برتبة فارس",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92ZW9jNHRNY0RhWXVyLVA1UmowNzVPeEo2aGdOdzg3RDF3eXoxUTR2aGRhc1pVX2FqU2pBaVlQTHNYQk9kT2JMMnVBZ1BSTXFpaHVBN0sxQ2JNWENLUEdPdjBNVXRWYVhLQjBDWl82YWpZMk1mT2pIQQ?oc=5",
+   "source": "الإمارات اليوم",
+   "published": "2026-12-18T00:00:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "المنظمة العربية للتنمية الإدارية تعقد ندوتها التعريفية بجائزة الشارقة في المالية العامة والورشة التدريبية المصاحبة لها بمدينة رام الله",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FRUtMTkMxejVDWUR2Vk5FTk9WWTRIZHBBMl9lNzlsQmR4cGdEb2FQMEtWRnhUQ0xrZWdxWWRtWlpSbElrYzZ2UHg3RTluN01B?oc=5",
+   "source": "قضية رأي عام",
+   "published": "2026-12-17T23:18:56+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "حاكم الشارقة يهنئ ملك البحرين بذكرى توليه مقاليد الحكم",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wb291SkVQSXNNY2JHR2NuUUdxbGlRREptSENIQWw1U3Q4b0RhQXJmU2d1SHBHR0hDNnRNY3hjVWpNZjJ5MkE4NllPS1VWcl9qcm85SF9CM24tRGs?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T23:03:05+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "\"مخيم الحمرية الشتوي\" ينطلق بمشاركة 32 منتسباً",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ibUFweE5oNEFqd0VNMkJXb1ZZZ0JpamhPVmZaTDFacTI5ZGtRdTEybHRNcW1IMERIcUtMaGlBZTdIZUg3Yy1vczZ4emJ1YVRWd1lVYTNLZXFnelk?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T22:32:45+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Al-Dhafra U17 vs Al-Sharjah U17 live score, H2H and lineups",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazcwa3RBTFVpTTFVVWF0XzBFWDI0MTYycnBIVE5LMlc1VzY3S2NuRVpoYm5CUFlTUW12ZDNTNE1FYzFlbGpfYXdZXzJ4dFFNMHRrc2hvVTJVTENocGVUYjdkTWhZazM2Z1o3M19vX0dRNk53MXZvU0JnVXFhMnBaeHNKcG1rZw?oc=5",
+   "source": "Sofascore",
+   "published": "2026-12-17T22:30:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Gulf Giants vs Dubai Capitals , free match prediction 18 December 2026",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YNWNsTnBRYmpXSDFyTlc5Q0JnUGN5cXppV2I2U0sza1dnSlNKeWFOcldTTVI3cE8tX3R4eFlEMTh0S1M5Y2NacmJMOFFlSUlYRnlaMUliVzdNQlJwemJ2c1BrRWsweTJkLVU0Y1RXS2lWcnBLbmNiOFVYSQ?oc=5",
+   "source": "TheTopBookies",
+   "published": "2026-12-17T22:20:41+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "«الدبلوماسيين المتقاعدين» ينظم ملتقاه 4 بالشارقة",
+   "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOS1I1eGQyeUw5anFZZ2E1UnpDZlNOUFdBejg4VUx5RVgxOVBFOFJvSmExam4zRU0xLUEyNmFCR1FtNVpvYjRqanJiMkxBYmRmdmJsYXFEaUhtX3FUTDRURkVCcFpkc1hrVnk3R2o0UnNQc0Jhd0lzM3M1dGVubXYzbDNTMjBMQlllZGVfRk1zd2JGTXRCSks3X2xlUG94TjIzX3hnUzFBcEgyMGNFWjBkSlRhc0dBQUlxX1dGLS11cEc3WnFSbUJJanVfXzNkVjJJVzA0YmxicXUta0dGRl85UEloT1hhRGFMelVjU1hjaFRLN2kxR3BMdHREajhwY2tiYkRrdjlkakYyZmJuR3JHSE1LN1JZVy01UDFZSFJPZHQwaGM1XzBvUEFXUzI4SV9LMWNnaEhtWnJ0TEtGYUhQYjZ3Y0V0bFc1eDhCbnlXWC1BMzFiZl94TG1FemhKeUZra19QQnJnX2Y3cnlvazlKT0hDODNvWXFOSVRHM1FzVUk2aTZCSkFBYThnSkw0QWI1cVdfT0ZDWU1mSl93VGZOdUpLTmNRMm5BUTRpR3BPRmtjc3VMbkVSWnBTSUVpek1fYTZJX3ZfZnNQQlcxSW50TGVYbk1lemg0SkJqZkwxdEd2V2ZEUUNmMXh2RmZPVG0wREdhakt0MmdVUTBSNVRuRkpVeDdDYl9xSGxCSnNSNFVMUlVhNFp1dWdTd2xDcWI1SEVzbTRqUEQ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T22:12:13+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "«أشغال الشارقة» تطلق مبادرة «اصطحب ابنك للعمل»",
+   "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPSmxGOEJXWHVNS1NoYWd4cm8zLUkzNnZCVWlZZmxUVHp1eDJiVERyZ3NvRTNYZ3k2YzRPbUdZMjh4VWUzVExzdnZGUU13RDBvanNZdGdkYU5HZUJiV21HVWJ5V0NDYkQyeDEtdGxBdmV1a0VVVkRZXzZULUcycnpXZnVkdUxvM3BjU1dJNEdHRFlPeDg1UDl3ZlBrR3RnVmt3c2dnMk5aNm9TTDNQZFJIaDBGeWszNExmVGM2YTl4U2ZNbFpXOFhfSmxHNG8yZlJ5eWxYMFBVQ2UwUlRaWnVScWlwUlFnVEhWZi1IemgtY0hqLUFOdmhpQUZRT0JvZ1dldUNoZ2FGcDNWTHhxOEZwaGNHV1ZkVzJyZExSck5KZ25LeDFnNVc4Zmo3V0R0RGRBbE4xTzdmbS0tWElmYjZ3alJqTkhpVElvZ2tOTG95c3pOMFgzS3gxZFZDRkhkdVRuTDZub0Z3MVFpRUlKT3pXbUJrWU1FNzRFR3NlcDZGYVN4X0JMY1RqV3hCUVpWWlZ4OTU4SjhhMm1qa1Z3d2RtSjNSSzkzZFd4d2YxZmliTm40N3VseVZCbGV6QWRPMENTZ2FVem9pZW1kQzdRSWxOdnU1VTRoMzhOZlFyOVJNdTBMN1ZVYTlYeXpXRTAtckNXV19pWlYzc0Fhb1pXaEc1Ql9kM2o1RHlX?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T22:06:33+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "«تربوي دول الخليج بالشارقة» يطلق مناهزات اللغة العربية",
+   "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNLXJDeEpaTDlNbzRleFF5WEVLWDNZdzRXZFlOQ0lzX2VHc2plc3FJalIzWS04aWZEeUlwWmlXcC1BTktubjlJZl9vbWE3WE5TM1A1bEpzWVJrUzJkTkNvUHZBd2o5QUZuQ1k4eDdBZ2FhR0pQRHowREhIM2JvdnJNRWdwakZPQTRrS2t4VkVBM09aOUVSVlJIZW5VT3ZZc2J6eFB3bkNNUFVZTVdNYWhmMnA4MF9TcURSbE5oSEVBaW5QUXY2ckVuX1ZFUVo4V2tSUHVKMG5rLVpvRVB5SWc1ZHZXMXJjSmhfRmNlcTBoSFVJblBqbXJsV2pwVl9VZks2eTZDbElFMkZ4Ml9Wb3ZnWHNnNFBTbEh1WW5BY2VXd3l5MVZJcS0wVGJfUG5jWTZSZWlOLVVSd0RVZzEweF9KbUdnOTFweE50N3o5cktiSFkzendZTlBWdlhYdjZFeFo5NlB6ZkRoOVkybTh1bHAzOW5nNC1EUEQyaUxLQmFHSms3ZTMzQkhJT1RRVzBtNFRwTk5VU21BUTNlNVBJM0RwWVh4TmV0UFRmY3BNWm85OFdXQWpWTFJpaUVNYVNrRG56aXU4ejF0N1lTTjV1U2pRa3JsWFVQRFlkTzdIX2oyU3NocHZFNGdTQmtLTkJTS21aNFpycDlnNl9XOXZyLWdEM09rdGY4WGJQS3hucFdxSThUd3JkbXhPcng1djZVRE9ybnBFakU5bDVQVmFTenlZT1NteW5tclpvdE8xTHl6c3U0amljREQyS0tuWk1ZTE03R2c?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T22:03:28+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "إطلاق أداة «العلاج الموسيقي» المبتكرة",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQZXo0UlU2RG5VTHdlU01BbkZEb0xnc1pPSHBtMlk5YloyQmFZdXV6TmNhNjMxZ0x5UlN6Rkg0ekYxR1BqUTRWLUVSY0NFeFE4dGRCc0RGNDR6ci1zU0pFSEZJRVh5Y2ZqWVExUFllYWxkOVVkYmdMSGIxQ0NZRWNJMHk5bGhYeElFekQzdXBRRUZadERyMl9nOGdkeXEyMi14Zy00a3VycXlGY2ZlSTVFR01XbDk0SkNmVVd1Q3Nab2VUS1NnNUdoQW9ETHgxMDB2MUVBa004aTVBd1BRcHVkaGd1UnRMdzJNZERKTE5kLW8zYUZ1R19OaFFrMTkyenRqV1c1dVZQWmVpZ0lvRHZzS2FQQllsUUhseDRvTURTeTFoSWZwWndfeDB1WFBlNVpWVTBfSFpCVk5PUmdHMk9XRFI0Y0F1djk0Y2h4ZWtKNWhKVWpjOVJ5WUliUFBCVENFQXJCSG51dzlVeUNjR1BPdHEybGllbUtyWEstWm5yUWoxcGI5QXNpX1JkNE1FTHFIMnotQTFlSDNLS2xpQjliQ1lieWwydVBVNFZ2TFlEd0luOW9pVHJ5cHhlZzNwd0h2UUZOZnpXX3FlM0pieG9RbVBfcUowQVVUeERTQUpB?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:57:15+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "سلطان بن أحمد يفتتح مؤتمر الشارقة الدولي الرابع للغة العربية",
+   "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQalhVb1dqcUdGTnhsU3NacWg1VnNCT0dCU3gzYV93SFNaYjBRV2hLRGdsalc2QnFrUDNkU0Frc25UVUFoY2pQbnoweUZUUmhHQWR0RHV1Mk9UVi0tT0hXOXR5cVFQSGgwdmNqWFo0WUxuZmo5b3RQYUNSZlVTQU9VWWg4WkcwaUFTcXJVX3JCMzFVRzhjd2lBaTJDYlQtckl5VEk1ZjcwOVAwOUtCZFV5YTBZNWxLaE11TWRDRkt5ZGZkNko2M1oxWmJoSllGSFp3R0JhT3pFRHZTTUxyaW1YQnM5Y1hpZlBJckFSempYQUc3RXU3djBCRUhncDJSZGFBYktXbWhyZjNjdkpneEJ3cC1BZXJESjRIR1V3c1JmOXVHYXhQeUNjbHN1VXk2VDV4VGYxOGl4UUw3Z01mYWdIdjI5MHBjQ200azgtd1ZBSlh1enZDdG1ETkhFOFlsZDZCdERYVlV2NlM0TGhLVVZyck10NzNxZ21FSXBDVWZmX0tHN21nMTdxS3NrcmxxTXJRbUZjY1BOTWZyVi1zcGk2eV8teVNrVG5yWTM5ZEpzb1Ztajk1djVEMGkxd1BhOHFFeW9sOFk2T2xRUTV6bW5UV0pjY3hHZWduT0FBNjcxekEtN0VuZlNRcy1QSHBfb25wOEo4NmFfM3lWTEE0aWJ0NjdsV09mdFNpdmI2ZzBPeDM5d2NoNXJpLVdEblpOSjV4dlc2ZVpWRGM0eU0zd1BSQUVCUmE0ekVNenBVM0NFNUN6bmJRU0dwXzZTdXFmRjl1Y2pZc0xkbXpfR05UY0pLWlRhaS1scXlsd2tyQ1VWa3FjSFZvMmUyak9IWmxSaE0xamRILQ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:57:13+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "شرطة الشارقة تواصل توعيتها لسائقي الشاحنات",
+   "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxPMUIwYjJIeVIzd2xnSWxKVGJHRm1qUW04Q29MeW9KWnJid05sSUpvWFFtNHJQRklaRm9lY3dtWG1jZUpsZGNjTGxoR21RSVYwVDdCN1BhUmZrSkV1aWVDTmlfODV6NWY5YUhhTy0yM1FRakNyX0RIY1lSMDNXNWVwVGVEVkcyOUhBWkUtZm5haGpRWGZzUmFkRE0tZ2pfeDlMUWhDcE9vSDhnajJSZjM3RHRDVl9KV0JmeFZERUVJWGo3VUJjcTAybDN4RWxIaXpTR3JSeGxZaDFoY0dHX2lndlZId1JRV190eVY2SkNjVV9JaHV4R0pWWVExUlZKLWJsOWt0a3h4Q3F5Szl4SUVaUzJlYmtKRGR3Z3VPbURIcVZUYWhlS09pZlJ1YzM0bnl3cTVOU3BjVWRXcDZhWk02anFGT25nX2pLYll2Mkx3VWdJNW5scTQ5TVpZY2tINGJWYm15eGhScTFsVTg5ZFB6ZEdJWmRVV1ItTXV3WjA5U1dVOXVnX3AwLV9UNHc3dkJ3ZE5tVnpUR1FDM01lYVdLX254cWFjcXZGZUwzRDdwcjNBWHBCN0w4UEwySzZkTTJJV3hkM2w3QzVXeTRMTDZfQ3hhbkFBNk5CbWRiVDRudFhla0dfTDZENS03NFliRDhsUVpCNWM0Und6S1lRSkJnNVB5cG91djVtS1dRRW54UQ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:46:30+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "أبناء الإمارات يواصلون الترحيب بعودة سلطان",
+   "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxONHhjaGJacWMwc2lwSG5WLUFmd1MtUGVRZjF4elVidjZ3UGotUHdpemhEWk1JQUFTbk1Jb3EzTVRDMGRybVU2YnZwc0FYYXVvY1RVRzlTcVJOQm9fbUNkMWtnRWRWc1pJSl94TXMtWUpVWXBUV0o5c1A5OVQ1b0lxSVRJS1l4a2sydE0yOUNmXzktUnpxWlJuSVlzMWhBamxNbVdDNVU1c0RuSTZwTjUyNmJtWk5xMGV4aGFXMHJreVVXYV9zUDNteERsNDFTZG8zSFlsMEhhbGs4MFhJUXNWeHlRc1l0YTFSanVzYXdGdHBCZVdGOTJMQ0RKWFhHaWIzeFBoUkZqcVRPWmphSUpYM0pMMXZEbTFydUE4eGJ5V0JTR3pIeTRCeDhBRFJOYV9NTWwwVEZIZVRoeTdyeDJROUJ1VFVWbkRMUGZHZWxHZnZPcmtOYnlpdkx3dEZwM1d0WmJVUjE1RXQ0MF9hOElQZ1ZONWI3bkQ2QWdZeG5MRnhEb0xQYzY2VXRhZVpWYlZZMVd4N0h2Ykx4QUhUcHgxdHRmOTg4N1VFa253OEhPZEUyMEJqREdHbG51OUo3YUNrb09ZVlBKMmRoSUtVaWMzT0h1ZHdiUGxOSHh4WEpkNWQ5S1l6UkwwdGJDQURuVzdvYTN4SFlPbTc1NnFORXJ1d0s2M1Y2UnczZjVoUnU2Zw?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:43:06+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "شاهد البث المباشر لـ الطريق إلى جائزة الشارقة الكبرى: التصفيات التأهيلية | DAZN AE",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFZiTTF3Tmx5VjNaLXliaWFaLW9LNUtrMy0zSUtqTUdMZHIyV2h0Ym82WG5LdXE4NG9kQWFkWHBzNDlxQVItZlV6VjhRTDFDYmRYNDZYOVFQRGdBWldBcG5tV0g3eGJZS3ZYTkZEUF9PSGlMdHliY2t0X2RQSUpHREFIaEFhUUNNLVVXaQ?oc=5",
+   "source": "DAZN",
+   "published": "2026-12-17T21:23:40+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "حكام الإمارات يهنئون ملك البحرين بذكرى توليه مقاليد الحكم",
+   "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxOZENKVFhZSWhseDNRYjh5RkF1QU1aY3JLYnM1LWRkZzRqQnVNbWhRSXhMNHdhdkRvdTlPOFc3QUxybzVCTktBMHBkeGwtQkNiTVFqM1dNSjNpYVUweGVNckxRR0ROY3hDa1pwQ3g5c3NmZ0F1cEtYb3VpcEdPZGRDeVUtdUxMZ1ZvalQ0YVhVWFNWN2tYLXFDMk4wZ0NpOThmblNkN193c3dnSTgwRFVXbHJQVXdyOWZiTHVDZDY4czRpMEVrZGZpc0xXb2plVlBWcDBITGlKRmpSR1RHRXF3cUoxcFlWUTJXS0Vza08xSjVBZlNLRUxYeHJCbHhWWWNSeEppLUV1cC0za05JVi1vQVZrY2p2Rkw1QjNYM2lUajVFcHY5em5EQ0hEMXlBSVRZR1hEOXJBYWNTdXVMcjgtc21yaEdMMi11dGlSaGhYS04tcU1zaGJfM3VnZVdITzQ0YVdCaXRYZmFCa3lMSU1URGZfTEE0cXdjZFAtSUgtU0JKeDdMclI0d2hOUHdIQXJ5SFFZYzBuYlhqWmFzZEhpLVdlQzQwcDZyblJBS1RkVERIUVBrVmVJZDZjTnhYN3Q0Y3NsSDhpVmx6OTY1U2JMRFk1SDRsR2NtY0lJRVo1WXhHZGRhUnVoNE56TGZxNHJ2ZTFlREtfQ3FZQUNNVGgzX1daZnU5RmpvMkJYRUJva3VIQnROQzdqMkl3Vml1RUl5RHc4WTRtSzFxYWhNeDlnUDVLa0FzbkZPOTJHd3RqNlA5WC1EdU9aakh5bEprS2FMNFltNk5wVDFwSEIwNmhPTVNYNzFqOHV3SU5NSHZ2TkpfWlk?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:13:03+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "تفاهم بين جامعة الشارقة و «دبي للاستثمار»",
+   "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOdVdUY2VQM0JXdk1idnBSQ2RjZzBjSHNvcjZSM3Q2cXo1aTVBakRjandLbWZ2VWdYeThZQkhNZk1hU0pWOVhuN0pWaDlycDlvNWFLUk1HaC1NOFRPb2gxNHV4ZTc2c2RvT2xhT3d1Z2dPMWlDZkg2NHZGbmo4ZzZ3dDZkUDYxOHhHYS1LM3RCSDZUeWNkbzNIc3k5aUtVZjh4MFJlREtoUWJqTlY0XzZTekZSQXBHY0NyQnhpR2lHVHhvd1B1Q0htcFJfa2ZNMS1ZbWZpd0p0QVR6ajZkcFlMTFlxYm9fcWZSSzFfd0M3SHN5Nk9xWDhkV283Qy1vb1YtR0tuVlFfcmthS3A5NjV2aHBJclJFRnVXZkw3eXZMakRGWGI3dW0yc3lyYjY2NzdhRWdmaUFERUFQOHcwSzRPeDBLT3F0VFpka2p5V1dDaDJuNGk3aDdNTlJXTEtLakpueXlFMDAtampybllWZkxMUG9pTGw2S1BlX1RzMUsxTDNRQnJyUGh2NmlOdHFUbjJvbVJmdUNmb0g2d3NSYWVQVTluRkhJclFlcVVTRVNuNVQ2QVNjRTdfT3gySjFGQldEM2N1R1V6cmZmaHlVb1E3b1JQcUVnQnU0djJCcTQwMnkzb1VHT0hMRnpfVUZoOGZsRTZiNF84X2FCY1ZhWnJHOEhjUTNYOGsyWmZwTkFwdWIzOUh0d2pfNg?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T21:12:26+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "النيابة العامة بالشارقة تتوّج بالمركز الأول في جائزة «تميّز»",
+   "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxNcjF3TlF6blBIQno5NzVZcDF2cjl0Sm13RE9wa3lTekM5bG4xejZYSmdTWmNyVTVkNXlrN2tEZG5xOHBYc00yQTZsNU1GVjNnNy12ZnduMlZaT19GVEdOQUVhZ2p4UkUzNDVZcjdOWEpyMzMtYm9DWHhMN0E2TnAtbmNxbG1qUTZqM0VLVk1WcXlkZ2ZkbzF5Nzhkc3NhM1NVb3pPTkJrdGdxTko4dVllZ1NkMGZSQ1R1cjN6bjFtTkhHQ0RSQVFIaHJwZFZxdlJ5ODA3MGRFSVVMT3EzR0lLeVVlWnZ1bzVXTUR4Nnd5WnMweS1oSkxLRHhKcG83ZzdvYTNFdGJJSnJfaEVXeUs5VkNLbFJESXBUcWxvUXM1bW9MVE5VYXBCMGJRTEY3WTE5LUtzWGVQS0Z6ZnFTOFZrZnAtUldKREZUQ2FWZlpMc0VEbzNuUkp0T0FGQ0ZRQnIybEFxM0w5U19Zekl0XzhXMlUyV2RTWDhCclpydklxWDNmWm9hRF9BSk5CMVVzWGE0ckZydm9OVFRrcGtaUE1vZGRlbXAzcVlsNTNIdTJNTUIwa3U5MWVVdVRHcGozN1hhX0NaVXZJNG1SejFUT3pXME4yOUQxVWViOTlhaHJSQ2FiLUpqYXV1eWZQZnZ6X2JJZE1lRmd4VHA2b2tGdjdMTTgycUNrNjJKMUxjWXQtdktQU3diS2JwR2xKb19UWWU0LTNTc3liLThUc2NkWHluZ3Z0UW9DMlB2S3ZjaWE4QjF2aFp2WVZlbDh1aUQ1OFhHXzdoNlllcGVtSnVWM21MZzFGR3RhcW9yb2V3?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T20:55:21+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Sharjah Police step up road safety awareness for truck drivers",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanYxUmkyMmdkcm1YRWdBa2s4M0NYYVdENXBxNGU5a0xrVHdUYTN0T3pFeU1nUmhfMm1uT2xMcFYtcDR4cThtSjRRTXY1VUhRNXBvUXowZWJ3b2lhdm1jT3hIYmN6bldUSllYVVZ2MUVLYnc4a1JkZmNWdTF1Zlhzcm1BN2JUaVhSb2lYRVhDYXZJN2lfbEUwaE1qdVQwQ1p2UjBwLUxB?oc=5",
+   "source": "Gulf Today",
+   "published": "2026-12-17T20:37:15+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
+   "title": "انطلاق «مخيم الحمرية الشتوي» بمشاركة 32 منتسباً",
+   "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPeURWdzRLUjdoaTZyQVdVSWZ4dUVoOGRmdFQ4WmV5T1QwMmUtcG1vSk5iY2NaaTFxRkRNNFFjcVdYQ1d6UjRpeE95WWtkeWkzWklCYnFmQy1vNEx5WjBFUjhOalpPSUtFTjFueXFXOUprSFR3TzNSTlVtWTl2UDgxU05qNDR4cExmdkJYYWdqanR1eXFldEFUQXRfMVNSV1lVZ2JaMG5Zd3FvQlhGTHNkNXI5Zy1CTHRvcFZsQ2hsSTFkenJLbFA1Qm8xOEphcVNPc1ZVR2dkZzl3b2NHS1MyTldGRWVnYkNHUzJNZnlPb2V6bWlfTGxlX2VWd0szMFlmOVdjMHdaWjd4bUFFOEhFdEkwR21NOHBTOVA5T1ZIVGpfM1RFbExFUDhfVjRQb3ZTd3l4ekFoejAtTkJlZW5iYmpyMnRjeWJmOFVXY1lRZ0lpUXBHbTRQMnBrT2M3MTRVeXFNakVKSC15Q0hFMXpPWXV4ZjMwZ2t6dlc5Mk0wRE1VVlBJVEtnODhlWGI2bXJkOUVUTVQyYVJkaG9wVWN2NUhyMWxMZ1hzb0FQZ2pDMWlydFRDVDNFd0FnZGNJdWpXRG9Kcm91cFpubHd3YmxvYTRUZmxuMlo5QjJObkpWNVJ6dWE0NFpJeE9OM1JTa2xFQTZLOU9lYTlta01MZ2w2LXR3dG03c3AxSVFZ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T20:21:25+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "\"كهرباء الشارقة\" تركّب 53,511 قطعة لترشيد المياه في 4 ضواحٍ",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTdRdEExUFR0MkhGbDVuZWxMbk13WXNMY2diTktqUWEwLWZnbE1PNmw2bDBoSGlsRjdzYi1nd281MkNKbm9LeVBXZlFTbTdpeDA0Q3BKaVg5clhDSkhEa3c4bFA0QXRkekFiVGRiNElFVHRndk9zRHhGa2RMMExHUlU4T0d5ZVZqMEVadVpKUVNGSGlLbFRHdlRzYWdmaHd1?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T20:12:52+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "تتويج أستاذ بجامعة نواكشوط بجائزة الشارقة للدراسات اللغوية",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLS253M3RBal85VnczaHpLTl9GYlpPVFRLczV5VlVYUjNIcjdEU2NzcDZhUXkyWlNYTTRybjA4SFhBTXV5UXB1aFF6enhmbkxiQnFKZVdZUGcyZE8tRHpBeQ?oc=5",
+   "source": "www.alakhbar.info",
+   "published": "2026-12-17T20:09:24+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "SEWA steps up water conservation efforts across Sharjah",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbUNoaGpzX2NNMkphSXV0ZTJvNVI4NGRRWFVzczd0aHV2UEVXbGZVaDhVZ0hodjJPNmVwVW1oM0c5cTlDbVlBMmppdDByTlptZ3lHbUI1NWU3NWp6cjQ3QTV5QWdVRXpmMEJBV1FUWXZ1bGpRS2RPWkNjSUx0TDc2TmM4YlBnRDdVSDIzT3hxNE4zUmNhUE9iYXczSVQxRGlx?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T20:07:23+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Al Shamal beat Shabab Al Ahli 4-2 to claim Challenge Shield",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tQlRCSWJIUlBNREJBQmNxSHdKYWxFc1dKTDBwMXBUV3hiNnZuV3hXTVEtN0hZamVyRlExRmlKUmJZUk9FQWF0bGwtRGdzUzNicmxrdmNkZ2cwSHc?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T19:47:16+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "الشمال يحصد أول ألقاب السوبر الإماراتي القطري في نسخته الرابعة",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nV2ZxV2JrTk1zV0gxRURrcmx1anBIMWRSMmhHczdZZjdpSXQxZ09IMHB4b082SVotSEJ1M0tGRGdxMXJ0dndyN0VDa2d5YWxQMkk0N21WYzFKb3M?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T19:32:19+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Fatehabad youth dies in Sharjah, mortal remains brought home",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmk5SkhqeXg0M3JxX3FjR0l3cFBfakMySWpvMkkxczRiOS1FUFVvNjh6VW1QT0l1OGNVRzBzVjVmS2Vka0I3aURlWDhPOXluWEIzTkFXX25BZlJIdlp5cHpVNndneEpFNmZreVFsZTdsbnRPcEZsXzUwXzNKNFltdl9pd3FPVFhJTVlnbC02MjRHV29KajVBLVJRWGFJWENXdUlhMklud0JtQ0REaUYycC1LVC1nYTRCUmpSLW9wamlQWHl30gHEAUFVX3lxTE1maTlKSGp5eDQzcnFfcWNHSXdwUF9qQzJJam8ySTFzNGI5LUVQVW82OHpVbVBPSXU4Y1VHMHNWNWZLZWRrQjdpRGVYOE85eW5YQjNOQVdfbkFmUkh2WnlwelU2d2d4SkU2Zmt5UWxlN2xudE9wRmxfNTBfM0o0WW12X2l3cU9UWElNWWdsLTYyNEdXb0pqNUEtUlFYYUlYQ1d1SWEySW53Qm1DRERpRjJwLUtULWdhNEJSalItb3BqaVBYeXc?oc=5",
+   "source": "The Tribune",
+   "published": "2026-12-17T19:31:43+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "مطار الشارقة يحتفي باليوم الوطني الـ55 لمملكة البحرين",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2djBoUVZCcUU4blg1eUxRVENyT1hZa21nYWJxcmVGaEJEdlFwSkNzbG5XTFlrY0tWSERicERfRWZIM0tIX3RmbFg3M1lzcDc3QUNsdVNkZmN1SDFs?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T19:30:27+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Second Amiri Guard Sports Tournament wraps up successfully",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81N1VEZmUzUjIyYnBYcXBxMEI1UndjZTNxeVNsTGJsV3hqdDQ4NS1yQ1hOWTNjbTdWVUdMODVmbzJWclVZRjk2TnpPV0lwd1pYZHlkcld1czFnX0U?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T19:23:56+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "\"الهلال للمشاريع\" تدعم شركتين للذكاء الاصطناعي بـ250 مليون درهم",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDa2NySlFzLUVlaGdlLTEyWE1pdU1CZFBic2twOXRIeF9JZWZWZE9WUkd2VGdJR1RuTEdqaF8xNUNXMXFhcVM3Y0ZlaGgxZGx2R0RKS2xZcEMtaE52?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T19:17:08+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "تتويج موريتاني في الشارقة.. الجيلاني يحصد جائزة الدراسات اللغوية عن \"التغير الدلالي في المعجم العربي\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55STNzR2kyN1ZQWjB1ZUNxRE1sR2pHOFk1bDhEM1RyZ2VQcFJGS3JFWTd2Z2dIVEdCV25YYVYxeEJoTWR0SG1pNVVTbHIxWVZweVlFeg?oc=5",
+   "source": "www.elmouritany.info",
+   "published": "2026-12-17T19:07:30+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "ختام مميّز لدورة الحرس الأميري الرياضية الثانية 2026",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkNEVpa0FtRjE2LTdOR0lkM3NwOGp5cUxEM0NuVzlBN2h5bFd3Y1kwbXFGZ3hCOXhORUE5dzljbDNGV1poTEVvUGltdVV6SDA4TnhSUXdtODZibFE?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T18:44:38+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "CE-Creates backs two UAE AI startups under AED 250 million plan",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84clY2MFhHLXpKalJXN1NqLVJLOHJhU28wVTVqYTJWdmN6SGlqMXhfOXVtTVpuU2pheTRJcXRqV2ttSDI3bV9mb2ctZnVBcW9NdENVcDdXU0k5Zk5f?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T18:36:38+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah Warriorz Cricket Team matches, scorecards, news and statistics",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQXhIUmVMYlczelVRYUk3Rzk1Z3ptQnFXaERXSFFoNFBmV2ZBN19SNUZUc2ZJTDU3OEp5aGZVRjFhV21nMUMyYlRMVkxjZDlmX1RmemRIcTRsQU11ZnhtX2JGSWVzN2dBSVR1R2pnN3lPalp3UFE?oc=5",
+   "source": "Cricbuzz",
+   "published": "2026-12-17T18:35:06+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah Ruler congratulates Bahrain King on accession anniversary",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLWowN0xVZ0VucmpwVGZuTkJqc1NMU0s5ZF9MMnh1VDlKRUhINmhKWmdacTluY01QbFozaVVkNEJSeDJVQUUtLWZKWTZhMEo1MGJKUFZScy1FSjg?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T18:33:46+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "سلطان بن أحمد يكرّم الفائزين بجائزة «الدراسات اللغوية والمعجمية»",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1meHZhZVN4a1UyeE15TlZGenRDQXhiTzFoX0kxM3VFdXp0c1U0ZFZjdnhQNGJpMHp3MlhQdWJLQ081ekJoMXFNcWo4d0RReWRT?oc=5",
+   "source": "البيان",
+   "published": "2026-12-17T18:24:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "باحث موريتاني يفوز بجائزة الشارقة للدراسات اللغوية والمعجمية",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5yMWlXTmN4OXlMdWRMcTFNMjE5TXYyeWhrN3J3VUl1bFhFZkU3eHFYdHF1VWZncVN3YTRfUEE0RTJwTHM?oc=5",
+   "source": "aqlame",
+   "published": "2026-12-17T18:20:15+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Sharjah Property Prices May Jump 15% in 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50c1BYRlJMN2VTM2tJZ2lySmNfY2d0YnBNTktxUkpFZUZPRnBoSHZYelV0Z3NyTmZJOF8zUWo2cTBWUlRKR0I1VjdaSGktREhCTEpfUkxtRWpMZDRLUTV1MXdpU2F2UnBBNUpWTkNFVGtHSFNpRlE?oc=5",
+   "source": "lovin.co",
+   "published": "2026-12-17T18:11:59+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "\"نيابة الشارقة\" تتوّج بالمركز الأول في جائزة \"تميّز\" للتحول الرقمي",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EcThOa1VyblpBN3dGLWc3UWVUZk5UaENFWWFvWENNbEhERnNNc05UejJQNHVMVDJxN3JQRFI5N3RYTE5GRDd6NzRNMThXQVYzYVFWOUhuczhwLWNY?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T17:41:26+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Sharjah Prosecution wins Tamayuz digital award",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vRFZCNVpNN3F3V1A3aFZPdEFCZDdTalRyOHNHZ3U5T0hRaUxSdXNrcW50U19uMllqMzJwZlB4enR1RmR1cTZnRXppamFScDhxdXNsMUFla3BON0NY?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T17:40:57+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah hosts F1 powerboat finale for 25th time",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cl9jZElyb1htVmtJVUdkYVNLRl9TV01QblNFNklkWmdTZ1ZidkZLS3lkbTJTOE5lM0VTc0ZLYzRQT3paSVBSUWwycUxhU2R3TEotazlUWGtRVmc?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T17:25:55+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "موريتانيا تفوز لأول مرة بجائزة الشارقة للدراسات اللغوية والمعجمية",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtaFhCRUVSWWNVZVdVbWo2VVJiX2xDVTBGbUNxOTJXQ2lVM1hhYTIxNUI5bzdnNlFDeEpiMjdTRTJWMnRSMmVBSmwzaUVnUQ?oc=5",
+   "source": "تكنت",
+   "published": "2026-12-17T17:02:59+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "32 young swimmers graduate from Sharjah Children program",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MeWpkNTZodnpvQlBwT2VQbGdqX3VCbnlYX3hpcThiaURNNGw2SVFpNXhUQlp4RWhvbC00UVlLVC1vc2w3UDN1RThHRzJ3eWlZa2V1WV9ONWV0TTA?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T16:59:35+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "مباراة الوصل ضد الشارقة: الأهداف وتشكيلة الفريقين وآخر الإحصاءات",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONElIQURxa3UzeXB5Nm42NHh0Q0ZYZ0IzUER4TzhOV1g0V1RiNE9id25NUnVFRmV0dzVvOUtaVVBTanZ6Q0tJTGROTzBVWTRnMnV3Y2UxQ3J4RHFFUDdsc0VCZ0dTMWdWWlIwUnhZem9QNXR6YW5GTU1vck5WdGY5ZXNxUFo5ZTBiZmtia2JURUFPMXJ4MjBLQTRET2dQcUliYWxVMTZaSjVPemFqN1pZclRkc2JXVUthZU5rZWJ3MVE3SGduQjdVWVJINnhBMTVyV1Vjb0syRQ?oc=5",
+   "source": "العربي الجديد",
+   "published": "2026-12-17T16:51:44+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "\"أطفال الشارقة\" تحتفي بتخريج 32 منتسباً من برنامج المسبح الاحترافي",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YYjhQME9xRV9McWFrLXFGeVg5UEEwMDZ4QlRZSW1WemlNLUI3WnZONDREY1BmdHdISmNIZl9DcTN2eWZQWm1TU2U0a0hzdjlpX190VzN2ZWtxbVE?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T16:51:06+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "النيابة العامة بالشارقة تتوّج بالمركز الأول في جائزة \"تميّز\" للتحول الرقمي",
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNY2JyU1NmSUVCLXpYaHNZSHBPcHMxX3BJbFo5blZwbFJDSy1zUVdMU1ZjMG9lbVY5WGNyOW5wVVNQbERSNHZrX0FQRm9iQnB3UjlZR0JNZmFHOXN2aXNRUU9Dc0UwVGczVHNzMkptUDc4Z0NrbFd6WGtGZHhoQUNvNmdTOHhXbm15QU5SeE1rRXpWeUN1T0hqU21hZnR0U0N3NXpITVMtbEV1cExYMHNucWZkWTRFdlJDc0VmNGhfaXB2Yk0wTHJzY2ViRFJPUmRCTUVLTlBlbHVpbk9lbFFzbGhram5fN3dlbmR4OWg0OHBjYjRrRGtVZjRKRGNXU3VYUVJFdnNFQm1uNEFYdElCTlQzSWxhZVNGVWFoWnJGTWU5X0syZ19OZFdHbnpmTVVUVHR2V2ZMNUI0UldFSURNTHZFMjZ3TGtUMS11NldWNXB3VWFkVVlIaklpaU5fcE05cG9qRFZDUDVadkFOQTM2RzlxamNZbEw3Xzc4WVpyNk8tVmF3TjVYUUVpTkpwRzZHMmVfSzI1Vk9DQk5hVUN5RzVIUjhKV0lq?oc=5",
+   "source": "www.wam.ae",
+   "published": "2026-12-17T16:46:39+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "After Sunday, Benavente Is the Last Man From Sharjah 2000",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQY0RlX0dpOE9mdHZfVGlyTTR4dDlOclMwUEk0NnBzWVBHeHpPaVE4RnBKeHhtSVJJb2dOTi04ZlVCREtpektXTXhPTVdVQjhLRDUwdk5NQk5tVFRYbVUwWTFFcFd5TmhLbDk3LQ?oc=5",
+   "source": "Powerboat News",
+   "published": "2026-12-17T16:45:57+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah (SHJ) to Male (MLE) May 2027 Flight Schedule",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0T3dPTmlFQV9NNWhmdHFSYkpUZU55NndNZWlCMFZLemxmeUUzUzFtVDVRZUtMWnRPNWgxVmZBdGpnUDJMS3BuRXc5YkhQY21wM1p0RnhZNjhHOXlYeEE4U2VsWDZSNW9lMXdKVl9DTUhUMmhVdWc?oc=5",
+   "source": "FlyTeam",
+   "published": "2026-12-17T16:43:56+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "بن مسحار يكرم «الفيكتوري» بعد التتويج العالمي الثاني على التوالي في «إكس كات» ويؤكد استهداف الثنائية في الشارقة",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRldudVZfXzVOemJvNlRRWTZpdUJEN2lvemdzZGZCQ1BKRVRqcDlZZHBnb3JQMkMza1RLSFFjQWxXNmlkMW1mUE9TQ3FzbEJJVFVV?oc=5",
+   "source": "emirates24.net",
+   "published": "2026-12-17T16:42:11+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "الشارقة تستضيف ختام بطولة العالم لزوارق الفورمولا 1 للمرة الـ 25",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qdEFKT1JjTGFZbmR2c1RRTE5PMDdYNTByS0xYWUdOVi1ic2FUa3ZyTk1LZkFNSFpydWNFSnl1UG1HNUJ2UmNCYzlFU1FJaDJhU2FFdjFkNTFHX28?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T16:36:01+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Al Hamriyah Winter Camp opens with 32 members",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwR2dUMm5URE1nOEY4WVpzdjIxWDRSanEtNWdqdEhORjltbFFYQmtrRktlVmdhbnAyLXlMdTVTMnNHQW9oa09kY0NtR01DYjJZdXEyOHlOcXl6MjQ?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T16:25:13+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "الكشف عن تفاصيل أسبوع الشارقة للبطولات العالمية 2026",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SYnEzQlpvdThjcWQ5NFpUMnV3M015ZkR3UVF0SjdJX3dCQ1BacGNJcXY2REl3WmxIN29TalpGRDE1RXZVN3RvRG9YNW1qUXM4emNreFU5bFNhakk?oc=5",
+   "source": "البيان",
+   "published": "2026-12-17T16:14:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "«المركزي» يشارك في اجتماع «العربية للرقابة المصرفية» بالرباط",
+   "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxNcVNDdmFYaVVjb1g4UExMOXdBNDFPSnRIT1BGd2hNeHA3eE9mQjFudk1mcG43Z0lmV1lBaTFUOGhtRnktOFBleDlWT0JQTzBiT0x0TTk4NV9GRU5QdjZQUW9mMlJCaFFOQ3lBaURValhTZFo0X3l3YTRuUWV2SGU0QlgtSUg5ek5JbE1mWDZoek8wa255bVJlUUZqb1NJOHZlTlFOR193SjlYdVhodmlqY2pGY3Rxd1pQbDZ6VUl1QjFwallHaGZYMzRuZUU1cGRfYVRlSTcySUhMVnVsM2E4VXNZOFNCbTI4Z1ZjUEZpbm1oaWF0LWQ4dk1nNi1lVi1jcmlnZ3M1elo3c09rT3V0UXhtU0tNVkJlNEExc2lZUXluSmV4anppdzBhWm8wS0k4bEszbzh6aFVEVEFnUFl4cVUtclo1aWFfb3JpRmZULVFsSFlYdXU4N3pEdGlYSWNPWXc4U1pEdkliTjRzLWRqcERkQmdFaEhnMHNPRlNWV2xrLUFyM2E5dF9vcmYzSTdlWWw4bkp1eVJfVWtWT2RsTVZtWDR2SUJpWVVPbjFFTm94MVR0b2JhTmRoUnVveGdwQllrYmFNNU9hVHZVZDhsMXZQMGI3WXZKODdVbEhMSHFxN0FCdDFFZjAycTk1QmlNYnNTRDYxQmNEMEhaemozVnhONDFIRWYyZnFnVEp1cmNOV24xVWl4bjV4V19jZFlkbG5yWTRfMkc5ejFaaTJGQnIzbnlwcFRyQzVxRWlqMVBOeGNVNWFRalpWZ3NyVl9iUTZ2RGhqc1J2ZVNEd2JWa25YY2pDbUFwY054RDZXR1laaE1KVEJuRTVB?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T15:46:20+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Gulf Arabic Language Contest opens tomorrow with 21 students from seven countries",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORm9oTWRYMjBkb0NhUjlBcVAtS1FuU05EczRsclh2T0Y0emtndTFvLUxMWXpNUXI0ODVQOEVpdVFLZVBXVFVzbXYxRGZNR3YwNFJVVzh6UHFBalY3QUY1cUNJV3hSY3JGc1h4b3RuZGF5ZzgxTWtlRnh5ZnVzZEZULWZweGxReDV6Wmo0WWlVb2pvSzNYZjFiVVk2MWNkQzdoS1FveEVsRGZEUk5VbDdERkEyQmFISzlhSkRhVUk4TktSYzNoV1E?oc=5",
+   "source": "Big News Network.com",
+   "published": "2026-12-17T15:37:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah Steps Up Truck Safety Checks, Urges Drivers To Take Proper Breaks",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzdOQ256N0tfR3lNaXpUTlYyNDJiS01SRWhDc1NOR2k4SzgtNENkSmVwZjFROXRWeU5uZlBla1J3cnI3MlAzVFVlTWgtaTJKWWt2Wno0YU5NVjY3MDgxYXdnSV81YktXMG9QM29uUVo2NHZ5R2pib241dEtBX3dBZzd0Vnp3VlpWT3FtYzZOVmp6eEYyRVNFOXRDOFBqakZ3S3czVg?oc=5",
+   "source": "Mena FN",
+   "published": "2026-12-17T15:36:59+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "ALECGS contest – 6 opens with 21 students from seven countries",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JX1ZGQTVBZ2dfMjZOSkY3MVRERDN1c3VKeS1jVV9ZZlUxV2lnWkxjRXhOaFRsQ2ppejA4NmJXTGtMZXVndGJfQ09BRVRERVdxMzhFYzBsOTQ5dHpaeVE?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T15:30:27+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "«مطار الشارقة» يعزّز جاهزيته التشغيلية لاستقبال ذروة السفر الشتوية",
+   "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxPRWNMVndkTk1PNXZveHlKYW1fYy1SLWpid0xLUXhERTBXOVExUUN5alp3d2ZCQ0ZBZG9CakNRTHBDd05sRkY3MTFNVjFsQWk0RkhZT2VPTXZFMThMWDZzZUx6SXp6UmRQMDdhdHBQVTdIUUliNGxGN3B2Z21rcnZfUHFhM2NHNjBSMHFDeWNDSk81MjNrbVVDY2NFdjdXdDVXc1NNbjZhNmZQYV9Bcm12bVRUUXNfZmJXWkZnN21vV1NTYnloS3p6d3RPWVZjUkxPSmpScEZINVZ6eFZGaGFtWXVFWUowQlVEODJEcXFYdzlsRWRCRXVwRUlydTJuem1ua1BpcXk1Yzk5bGRXTTYyWDh0RDgxVXg2U21DQzRudjNQLXVBZUZrX0hmT1dlVGIzQ0RabkZSUGl4b2lPWWg5T1huekJ3SHdBRzNCdnNCeTFiV1phaVExeXpaQ2x2UW9ISXdkRDhGSkNWTEpHenpRQVdVd3RUMEsyZUJrcjlCTFozOGdIUlB6NkxwbzJ4TGMxWVBkUmVWa0R5VGNUa0tOUXBTUjB0MTlaQ2FLZ0xoS0p2S1NTQ19NekhidG1wdFlJZC11S1F6cTdWN3h6dUFobVVuODl3TmZPY0RyZFhDT3lCdWFCWWxmZVFEZWlIbGtqN3Y2X0VlQmdjb2ZsaW91NXp4R0hndmF3cWdPX29BVUt4b0daeG9WU1RqYUZ0S0txY1U2OGRGUVlmZGFnbGM1V1FBelU?oc=5",
+   "source": "الاتحاد للأخبار",
+   "published": "2026-12-17T15:14:43+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "21 طالباً من 7 دول خليجية يتنافسون في «مناهزات اللغة العربية» بالشارقة",
+   "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOQVdMNGJjTlUtNjQ3RzZkWjdIWGg2YVF3dUhXdzRvQkxaclhTN3Z1ZGdDR1N3ZTgwTU1vUU9RRVNlRWw3YTE1dFNyajdremRPbThRdWpmdU9OQmVCaFdZLXJoY2xHWEg3Ymt2WU5ZbF9sS0thZ0VuR0VnaE4tazVQZFZRNXdlQUpfemZ2Z3VzcHBwd0o4bEQ3UGdid09EdFJ5TnNVLWJQdDh2bjUxNFd0WG9sRzd1Zk1xVmFrYU90cUs2YmZ4YnVNSmxCeDNBU2FKSW9XQXEzT2UzTDRCOVAzLU9xYUhKaTMtb1BSTVJubjhWY2RsdzhpcWxCeURfLU9DUVctcDBnanJwUTNBYU96V0U4MUM5ODkwNU1UenBXVkVfam16NV9jU05RcVlBclIzMUVQLWF5TjVxZlc1YUNPbTRyNkhiUkwwbXpmcDFCOFA5YXdtbHZIT3hreTRKYUM3NlRVb3lMeTlDV0h3M1N1RUp5WFBCYzZpaXpDYk9IYWJUcVN3czhIVzBvZHd2N0pBck5yRzhtTFRUMjg5VUdGQVlSb0hPV1dsd1dKZWRvTkNSOThFS21Qc2JvYW9vb3BlRndTQjk5Z2t6X3VRTmpXTDBSVGJOUXNYU3oxUndDekxmeWFMRUxOSWFkLTViU1pPUHZHaF9SbHF0cF9rRThtSk9n?oc=5",
+   "source": "Al Wahda News",
+   "published": "2026-12-17T15:02:00+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Mleiha National Park: Ring in 2027 under the stars",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RbEdoSkU1YVpydW10MU5weHhoOFZyQURjcTRJZHF5SG5GX3c3WjgxNHBIVHdtN1ZzYks3Q1N5YXQ0azVYSXhpb3hHYjJCVTZUWVZvM3Brd2M1eW8?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T14:56:49+00:00",
+   "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "Sharjah Conference to host over 30 Arabic Language scholars",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KTi15VVFkME1qS01zQl9UU0J5MlNYcEgxdTRrdENzWF9Ucm4xcUp6UzdNOUVaM2xHSjdsUEUycnhpYnNnMzBEazROWURxSTBEMVhhejhfQ1BKc0k?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T14:55:24+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "SCC Committee visits Dar Al Aman and Women’s Protection Centre",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TldGUDNOMEliNkhXSGIzZjNiaFhIdm1mVlNZZDlNbDVMSkMwM0FNRHQ4WkN6Z0lxdG9BSGZ4WEpPMl9oeDBOZmdrNlRlQlZZZTZFWm5jakhTcFk?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T14:30:35+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Sharjah Police promote road safety among truck drivers",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoeWk0OURZTHlWbGdYTEVOUUpKYlg2dXlDTERyNFB4SnJpdHI5UGs5VVNxSDYxR01EcDNDMW5qdFAzanlpT0NqXzg1aXhFN210RjdvOXpwcElxNzA?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T14:14:29+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "مطار الشارقة يتوقع 1.6 مليون مسافر خلال ديسمبر 2026",
+   "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxQaUhGZ3JzUUJTYThOam9xS1cyR25OOFNwcTFOSUF4b3JMT3A1U2FzMVBkUkY5VWJ5UXdhdGtZXzY1ZnhuWjVfU2gzUzN4Rk9Talk4eGlHWkx4U3Jib0JBNlM0cURMWWJtaGpkNlJ6emhYcGJlSEhGazZ3eVRadFlSMWpHQzVCdlZ6N3JJWExHQ3BXZE5OeWhlQ3FRRzlBTTQzTzBlSVVwdktUZGpIR2d0UTY1NTJ4RzUyMHkxSXQzSmY0c2tvc2JmWWhuUEpGTl9JMDBLUmZJUVZtNk0wZXBMX2ZQeVhwVENzTjJucEJGUTBkTkRmY0gwenVTSjRXS0QxOUNzUlJIT01ELXducVFKWGNrTWxVaEU5QmdUZ2pwTWVsM19ya0x0YmFhajFYMDgyVWttdlpwUmw4TnRNUEhiQUdXTVdHYXZTOW1SUXE3OTNsRDRVZG9BUDdTYjJPMGRSQm1uQm1NMHZ4OXB0ME9fa0E4RVR2c2FONUYzTHItZGEyc1I2TkN2YXFXQ3RNYUs5YnY3b243aWVJdkI1VjdyODNpaW9ETGZhZzh2NHlSRVNvSldFY2MzQTdCMDZ1THdLcVJVSDM5dkZ4TUwwS3R2bzUzSlRLeW5QTzRFTHNTeVF0b09hdTdjY1V6MGp3U2o5Q182NWVDcXlCRU5PZnVGQ25Ub1Q1RmUwLXhfYXFZZGh4WlI4d1ZPUXNpSQ?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T14:12:28+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "شرطة الشارقة تواصل توعيتها الميدانية لسائقي الشاحنات",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZOEdOdkQzUm5reUFxN2lXaE9oZWlvQkdJeWpNVVBraDEyOTdyaDZPQVJlMGY0ZU5VUy1EUTVFUWFiclNDUmp3TzJQMkhTeUdCNUNwdVNHM2FCclU?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T14:03:37+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "الشارقة.. ملتقى إعلامي لتكريم الصحافة",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zRTgyLURhLU15NFFfT3ozaDVuMnYtdUZVX2ZueThDNnl5WXJTYVpObHdGR2pRTVZpQUYtODhXeVBLTzVjcXc?oc=5",
+   "source": "الخلاصة نت",
+   "published": "2026-12-17T13:58:14+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "Sharjah Police warns motorists about dangerous truck blind spots",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlMyNElaUWowV3EySGlLNlpfRG1LYlE1LUwxVlhlYnQxUVRmc25jUnQyaUY2bVBDVVVROVhSVndPQnNmZFVDaEV2WG9ZX1ZiUVpjWmhhZ3ZMNEtQUWZKcmYxM0lWOVpOTFRZVkxuSWJfV2NOZzgwTmVtVThieVFCOFVlS0NPNm5QZEJNeURaZmcwZzlieldRM2NTcjF3T20xOFo2WXU2QzhfU2xjZGfSAcABQVVfeXFMTXozYmJ4MGhHRzJyT1VLRklORmZDcVZWT3BaRWhpQk9TVHBYY1QtMnNtY1owLW9aQ3BmN2JodjhIMFg4aGhLVXZsLTE3aUszWVUzS1NWcDhTYkMyb2Mxb1MyTWhkZUV1TDl0ay1ZdlFGX0hlTTFVMFZjZ0tMcXAwM2hZdzQ5elBKQkxncGxEZFFxcENXN09XaV9mVUp5VGk3ZkMtMXdPcjBKMmhXeVR1dUZ2TUVfbEh5NW5VMWx5a1U5?oc=5",
+   "source": "Gulf News",
+   "published": "2026-12-17T13:56:37+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "مطار الشارقة يستعد لاستقبال 1.6 مليون مسافر خلال ديسمبر",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNWThUT1RkOXRYUm5DWFd1NzMyUVRNbldSdXNhb1RscVJRLWY5QUhBWkRWOWR6WlhQSHpGLUp0bHNFQ0c4Z05waXQ3WS10T3FrZEZkc2c1THJyZURtVDVFbGo5a05RV3BjYkZzd21CczZOY2h6SllRZ09rTlFDZzRtY2hMRGUydy1mdjE4bVRfdGFDNUhIR1BzMmtoZTZjS1k1Y0hLd2tkdHdhMm54ZUVjUnFVSEdmLTRzZEZaeVNjTnFLd1Nwc1ZObll2aFhSREVNMEZqeFdrSGxnbVRnRnh2TS1aS2FHU3hibkxBdFp1T2ZVWkhLaFZWNDk0SmdkWEtkUlNYa0dPbnh6Y1BBbHVocDVBNGJLdnBQdlYtZkE5T0t6WktrX3FRZkIySE1zd3BqOV9ZWm5BcEZlYjBGWW1TazNReURNUDluTzNLNmJyUGwyUHM?oc=5",
+   "source": "www.uaebarq.ae",
+   "published": "2026-12-17T13:47:26+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "\"مجموعة كلمات\" تقدم محتوى عربياً نوعياً يرافق القارئ منذ طفولته",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsa3hWdkVhaFpUcTliU3RjWURQSWZRYkthWk9jTDZ3THNiZ3JtRzBUbWlKN3podmlBN2QySDItTUxVaGxqVmtxYzFlQk9ocnBOSGhWR1RWRWpKTUk?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T13:43:20+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "نادي دبا الحصن يشارك في فعاليات منصة الشارقة الرياضي",
+   "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPVUpZcXJRZjFSU01DcUpHM3owUmE0M0s1V2lrNDkyMk1aT19ScW40V1FhNXdkb3M2ZnRibjB0SmNIQU9OcUVIV2FtYjBxX09kUmo2R1AyeS1IMUt5akY3MVhmdTBDZ1ZFXzRxWk1uN0t5NWgzNWhiUWt3a0ItMnpwTTgzV0thZE1pcHR4djRiSTRsWnFXX0hKV3ZMU3h3Zkd0bTVERWNwMHVRWElwSGlaQnZYVFREdVdaWHZXZGtWZGpKakNFcXdQNWs4SVZ4bHVsWDRBY0dsNGxLZkxfS21laWNGQk5oTWxJVnlucXBZbGFuTnFMUmJmdDhpbWE3bkVyWTFYM2JFNUl5dlhzTjgzV3ItVU1jblVaRDBjV2xGcGl1R2tvcE9qQzFUVFlLRFJyc2dPM3U0SGxaWDQtcXA5Njc0bVU3SHpjVXp6aUxJN3ZjcTJWOHIzSU5TcVctV0xmeW1hWm5wdEJ6VE5hRmhsTDZWMjZjZENQN1l6TUxXeVpDVmtHTnEyb18xWmNhMUE2c2l6dEVST3Z1YlpzWWNSRlRaOW56RjhMcFR5bzNIb0FBQQ?oc=5",
+   "source": "Al Wahda News",
+   "published": "2026-12-17T13:38:25+00:00",
+   "edition": "AE:ar",
+   "new": false
+  },
+  {
+   "title": "شرطة الشارقة تواصل توعيتها الميدانية للشاحنات",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPU2ZaaWlhUHZ4QllHdVZsUG9vbFc4U1BoS2ZuNjFBa09wQktYWDZOS0hUcVphQnVYQkM1dmRFYWs2aGhlUXNPV2NFSFJyVUxEemR2ZmpVdFdDNTQzWWU1MHYxOVp4dU4zMzJpdDRpSkVUM01wcFJjZEllUHcxSDVkNld4UUdNMlhITzYxRHNwbGFTb1J4a2ZfbUVQcW51cElIUUg3WVc2ckVpREN3dFFpZy1QdVY5Z2xpcXZFcGpOSmlidno4R2VpY3BSNk5wMFlZMXp4ODFjZDlPV1c4N1p4d1Q4V3pRUE1sLUMxRGpVRWMwaWZBSTE0dFM5QUs0Y3ZCdTVhWUE3RHVvX3IxaGxOanc1ODB5LUF0QVJZQk41Y003WEtBQUV5MUlXUHYzZjUtUmV3SUx0N0dncXBlNjdhdFlwbW9oLUpEOFQ2RVJIUGpwVXlDbWNKOHpTZk92N3FDYXhRNWtEeU9kTm5pR2F0MTAwMWV1dnlrQzBOdDRTMUhnLUFIek81WTkyY0xGQzhRQ19TeHNR?oc=5",
+   "source": "www.wam.ae",
+   "published": "2026-12-17T13:37:46+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "مطار الشارقة يشارك المسافرين البحرينيين فرحة اليوم الوطني",
+   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOc1JjMTRxQ3FjdDhOWUU4dVd4WnBZWXpFT2NqNnNzUU5aLXpoNkh4d3RhdExWTGN4dWZEbEdHekczam9uWng4d3JBVUNxYk1odlE0clhYTEJkOXVqY0MxcWljSFJkdFhEel9xbWJBUVBNdVNtS0xOWHRZYmlabXY2d2FmanFmMk04UzZwV19TdGJlc2VFOGdsSXFsa3NUUlhfZzYtWXhuWTF6emtUMms1bFhxemIzVjdkYld2Smp4bDdVWUVWbFlXeDFYYkRKMzVodTBRRTlfcmZVUnowaTlRNVdXekQxbHVvelJNVlFSVW9HbF9JdVRKa0Y0T3l3SUszOFZ5TDBCQVNSQjhxUUo3Mk8wUVFmVUN2djJmX1NnRnlDcE5RSERELUhxcERuMUVQUXdPUktsaTdZVDRzVHVtMXhLdk1tOFdaS3g5ZGQyUnF0TkNFS3ZIZGpHS1lXbktMempjQnVPN1BVVmVRdndmVExVNUNTQ084dTctNTMweEJ2Z2t6OEtGTjgyTlNGdHRsUlRQTlVrcWdwT3hRU2JCMEViRkZHazR1all6dGNhYWJCWndPWlo2V05kS0pmdk5MTEkzdG9CYndrWDdXTmZXQnBGY3NaelJRdzlQZERZVm5ydGdzZVlfWW96UVRhY2ItNjd5d1Z1VDZSWE9ib3k2aTBlczVIN29STTBnblducVZucUJUSEdmLWtoQUtLWURmS0UtQ0pSWmFteXgwU2QwNHNVYThhQjBKM1F5elM4ZU0tRTNULU1VRnRPdzBncGo2SDgyWEpaSWxaSkRUclIyX0NBVGduR2NDTllPX3NCY2NuTGpaRUYzTWFsNmZObnNWS0E?oc=5",
+   "source": "صحيفة الخليج",
+   "published": "2026-12-17T13:31:29+00:00",
+   "edition": "AE:ar",
+   "new": true
+  },
+  {
+   "title": "30 عالمًا يشاركون في مؤتمر الشارقة الدولي الرابع للغة العربية",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTldUVF9jRWxXYWtzdkZWQUZOcVBLb3lFcHBHNGpDdGs4OFNiZGJjMzNCVzBBVU9HWkRoUVdqb3JIS01iNjNoSkFwZ1BCU0E1ZDBVTldXM0ZnUTg?oc=5",
+   "source": "Sharjah24",
+   "published": "2026-12-17T13:30:13+00:00",
+   "edition": "AE:ar",
+   "new": true
+  }
+ ]
+}
