@@ -2,14 +2,12 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-18T08:50:55.931223+00:00",
- "generated_local": "2026-12-18_1250",
+ "generated": "2026-12-19T08:41:34.007275+00:00",
+ "generated_local": "2026-12-19_1241",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 4,
- "errors": [
-  "AE:en: HTTP Error 429: Too Many Requests"
- ],
+ "new_count": 3,
+ "errors": [],
  "items": [
   {
    "title": "Boeing 747 D-check",
@@ -31,7 +29,7 @@
    "title": "Parking a Boeing 747 at Mojave for a Year Costs About $91,000–$120,000 in Rent and Care, Far Below Arizona's Top Active-Storage Rate",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ZXFZNThJNzM0SXhPczlzVmhEdWx5aUtkQ2FGc3lCSW9sWm1ldVp1VkY0RDVjLWNhM0NRU1Q5SldXSjN3VWg0bnFtcG80TzlmMGJyaEtXWXV1ZlA4QlIyRUR4V29jc0JWZDN0b0t5T3pQUnM?oc=5",
    "source": "Avi-Go",
-   "published": "2026-12-03T20:17:27+00:00",
+   "published": "2026-12-03T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -164,6 +162,22 @@
    "new": false
   },
   {
+   "title": "How Much A Boeing 747 Actually Costs Airlines To Operate Per Hour In 2026",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOUg0djliRDRJUUlXajQ1czN0YmtYb0dMdnR4TktUTUZpUDJWWUpOVnVnRlhPN0RQR0k3Ml9YZGlMWVVHaUNNWkZXVUdrWTV6VW91ejlxN1FIZEM4TDdCWWtReDhTeThxX3o5SHhfeUkxQzQ2Sml4RDN1b0NuRzY5dGtPNA?oc=5",
+   "source": "Simple Flying",
+   "published": "2026-07-29T07:00:00+00:00",
+   "edition": "GB:en",
+   "new": true
+  },
+  {
+   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-07-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Z195UEFZdXUwR295X1Fha3lPN1hEaExWYW1GWnJhY3ZubDRxNlAzZ29lN01QekVUYjl1NVhta3lybGM0Qm9HNTVMbm5LdWRaVE9IZ3ZCX2xZQUM5VkRKS1ZRdVJVRUY2d1BMQUhLWEFvNnc?oc=5",
    "source": "CBS News",
@@ -265,7 +279,7 @@
    "source": "Cargo Facts",
    "published": "2025-10-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Why the Emirates ‎747 incident in Hong Kong puts a spotlight on wet-leasing",
@@ -296,7 +310,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkpHSlpXV1d3M0d2cVcweUc0eTlfWDFqX3l0X3ZLM29mdlVwVEUxdlVHWk91VG9RMllnQUJaSXRYUVBELVdjaHN4TnJzbEdKS19qbVZld1Bld1BVc2dLWTgxVG9UZDlPXzJZTkhuNE16WlY0dHQwVVRlRDgzdGlPZ0FaeWtscktOLVN2QmV2dmFCS0RXYmgtS1ZWUEtmVEtfTXlJVW96UDlPSUU?oc=5",
    "source": "Aviation Week",
    "published": "2025-09-30T07:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -356,12 +370,20 @@
    "new": false
   },
   {
+   "title": "NTSB Blames Boeing 747 Engine Fire on Shoddy Maintenance Work",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMk04VVVYRzVnRzViNXRzZWtyazFhU0RpaXJ6b2hTQ1hEMEk2NENzNGMtT3ZTX0hHZzdJbWwxSzVRcDI1TDJQMm93ek50TDZzb0RPWW5XQjYzLXJnVE9DQnlyVXZ1VFlHSjVEVUZLODJSYlZURnAwa0hWS21xdTItb3ZiZTYzR0FVNDNJaDRuS19zekloRnh3eDYxd0VRS1E?oc=5",
+   "source": "AirlineGeeks.com",
+   "published": "2024-10-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Throwback: Air France Says Farewell To The Boeing 747 With The Help Of A Display Team",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hVFB6dGhaNXdWWV9ZX2tqOXVnbXA4VVBLY2UxWUo5QVhLUWVzNWMxaEJxbU5oQVFZOFlZNkdIRUI1TFBNUWxYYkxjQXd3WEZRSkhIT2hHSWctX1RKZlM3OVp6MUxiTUtkS2gtTHRrQTZnSHlncGc?oc=5",
    "source": "Simple Flying",
    "published": "2024-10-09T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Brexit: UK Cargo Carrier One Air Forced To Fly To US To Maintain Its Boeing 747 Fleet",
@@ -400,7 +422,7 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15QzV6SG9HT0JLYlRKS0VSWEI5N0pVT1M3U1JvNGZDakZOdU1nakt6NU1MSUdpVHUtSG1NeDZTcnhaM05TLXIxVVY1SWxqTFE5bHRIVUZlWFM5WHNLNmlneU5mNmNXa01rYmFDeFB2dw?oc=5",
    "source": "Simple Flying",
    "published": "2024-02-04T08:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -466,30 +488,6 @@
    "published": "2021-09-21T07:00:00+00:00",
    "edition": "US:en",
    "new": false
-  },
-  {
-   "title": "Mahan Air’s Boeing 747-300 flies again after over five years of maintenance in Iran",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
-   "source": "airlive",
-   "published": "2021-04-29T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-02-04T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
-   "title": "After 4 Months In Maintenance NASA's SOFIA 747 Returns To The Sky",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVWFadWZ2MjhaT2x6b0o0V2pqQXFPN3poSE5HVlNZYlotcHBUcmZQSV9yVElyVThNQnpnX2g5TVpZXzV2YlJoVjhKWG85dGhmM1dpVEZJX3RabDd4bWc?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-02-01T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
   }
  ]
 }
