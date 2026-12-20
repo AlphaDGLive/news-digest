@@ -2,11 +2,11 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-19T08:41:34.007275+00:00",
- "generated_local": "2026-12-19_1241",
+ "generated": "2026-12-20T05:43:01.008588+00:00",
+ "generated_local": "2026-12-20_0943",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 3,
+ "new_count": 5,
  "errors": [],
  "items": [
   {
@@ -167,15 +167,7 @@
    "source": "Simple Flying",
    "published": "2026-07-29T07:00:00+00:00",
    "edition": "GB:en",
-   "new": true
-  },
-  {
-   "title": "In less than 20 days of flying as the mighty Air Force One, the plush 747 donated by Qatar is heading back to a Texas hangar to install crucial security updates its rushed 10-month conversion missed, forcing the US leader into the older, far less luxurious Reag",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzAxdGI5OUdMbzd3TUgwSThSaUZYQVV3MVEycXZNNDR5TFoweXNGMXF2VGFNWkdSMDM2WTJYb09rSmZFUTdMeUdNbm83SW1GbFdMZ1I0RzFpb2wxZGk3QWttRWtucVlfcV82M1U4dzdWVy1FeXRjc3dfb1pFT05PX1lYbldQYjY4Y3R0WDNDdw?oc=5",
-   "source": "Luxurylaunches",
-   "published": "2026-07-21T07:00:00+00:00",
-   "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Trump unveils new Air Force One, a $400 million plane gifted by Qatar",
@@ -184,6 +176,14 @@
    "published": "2026-06-19T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "The $400 million luxury 747 jet donated by the big-hearted Qatar royal family is finally wearing American colors in a striking red, blue, and gold livery and has flown to its secure hangar at Joint Base Andrews for final modifications to become Air Force One",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlIwUlZHSlJlMWFBOWhkQmFXbW1TT3R3ZktCb0N5THhCZzA2cG9XZ2F5R2xhUHc1X0NPamNhMVI2bDhkMVVLZHctT1JiY1U4cmg3U0NrQjBUREZpcGpiMGZzR3lVUEFzWEh5ei1IeEJ5cXk0d2xmai1rRWkwVmhkVDBSR1dlQQ?oc=5",
+   "source": "Luxurylaunches",
+   "published": "2026-06-11T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "The $400M Boeing 747 gifted to the US by Qatar has had another $400M spent by America overhauling it to become interim Air Force One",
@@ -242,6 +242,14 @@
    "new": false
   },
   {
+   "title": "Aerotranscargo, GMF, Air One Technics sign 747 MRO MoU",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXc1ZWhMbVJCVUhPck9ERDdaZE9OeFBPRXdWUnY3NkViYWtUSEU3Mm1VS2FIUGZsVGVIRnJKVTNnbk9EZng5SXdoWlZIZ2VoMDZOR3lVVTdYQ1NlajNXUjhXakgydmd1N0NrSDFkUlh6WV9yeXBHQ3lDX3ZzSURlbUFWVW9wTXVFTmlIbVowc05EblRwcGJreQ?oc=5",
+   "source": "Cargo Facts",
+   "published": "2026-02-05T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Strategic MRO alliance for 747 freighter fleet",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTRwWHo0NnJDTVcwSVhpSk1fMFdnZG5ueW9odFNFQXc5QV9xTUhQTTJ4NENZUV83RmQ4N19OTVVxTjI1UUEzcVpjWm53WkJFY1ItRjVabzFMb3NJZ2phZll1eGVQcUdNVG40UE1iSnNxcnJ4TmZrVkcwcVM?oc=5",
    "source": "Air Cargo Week",
@@ -282,14 +290,6 @@
    "new": false
   },
   {
-   "title": "Why the Emirates ‎747 incident in Hong Kong puts a spotlight on wet-leasing",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHMtN2Q5YVRfTzN3MjRHbmUxNXVyZ3dUU0o5SVVOWW0wRWVSV3F6aWlsUkctUVg1eFBSWmVKbWc5R2J0eGdxRktNN2ZkUmdLTW4tUWROMUY1M2l4cU90Z0NFbHJoWnJYTzFrNjJLUHdDU0JfcXpSZjVFUWVFZk1CQkVnZUI3YnpMcmFvWTZqS2VpT1drVU5pMmJETGVfWmFfYjJ6ZlRPcGNkMkRBVHotTUtvYUVFNEppTGQtQzNLa1V5UWfSAdYBQVVfeXFMT2JDVXNiNDhGeDA0aG5IOXd5eFRTWUVfaGllWWdMcWJqSzFrbW1UbjRmVmtiWFhkSU5OUTdYS0FVT1JXN29vdHg2X0pGUnI2ZWRpQlpaUEE1YVZBNDhERmVpXzJLelBiRkEzTUxXZFFjUXNiRzlpN0U1ZENWWG1SUVRLNFRzNDVJTGoyYTZFbS1rNUhidDdiZ25KMDlyT0hfU0ZHLUNjWERYUkNZYmZ1anF2VnRrWjQwRDZESWZRZGlySGFNWHZRb1luWUswb1llWE1GbW92dw?oc=5",
-   "source": "Gulf News",
-   "published": "2025-10-20T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Boeing Offers Turnkey Service for VIP 747 Owners",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWRuUjlUZzhfOE11eWwtNXljNVRDQlVkbDhvTEdYTHE1Z3lGdEVuM1YtLUF3R3FSR1ZPZEhheGU4cm9lLTA1M0plRjlab01kMFhoNU43dUlyVHdvLVU0T05nRmxycHQzb3ViLWZTMjBIMEpIZFNJc1gzWXM2ajc3aWtmRm8wcU03LTIzcWl0WWhxN1cwYXVZQm5QZXRndUQzQlFtenQ3alNJUGZpRnc?oc=5",
    "source": "Aviation International News",
@@ -303,14 +303,6 @@
    "source": "Luxurylaunches",
    "published": "2025-10-10T07:00:00+00:00",
    "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "Cathay Signs Landmark Lufthansa Technik Deal For 747, 777 Fleet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkpHSlpXV1d3M0d2cVcweUc0eTlfWDFqX3l0X3ZLM29mdlVwVEUxdlVHWk91VG9RMllnQUJaSXRYUVBELVdjaHN4TnJzbEdKS19qbVZld1Bld1BVc2dLWTgxVG9UZDlPXzJZTkhuNE16WlY0dHQwVVRlRDgzdGlPZ0FaeWtscktOLVN2QmV2dmFCS0RXYmgtS1ZWUEtmVEtfTXlJVW96UDlPSUU?oc=5",
-   "source": "Aviation Week",
-   "published": "2025-09-30T07:00:00+00:00",
-   "edition": "GB:en",
    "new": false
   },
   {
@@ -375,7 +367,7 @@
    "source": "AirlineGeeks.com",
    "published": "2024-10-21T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Throwback: Air France Says Farewell To The Boeing 747 With The Help Of A Display Team",
@@ -418,22 +410,6 @@
    "new": false
   },
   {
-   "title": "Secret Weapon: The Critical Role Of Lufthansa Technik In Maintaining Fleets",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15QzV6SG9HT0JLYlRKS0VSWEI5N0pVT1M3U1JvNGZDakZOdU1nakt6NU1MSUdpVHUtSG1NeDZTcnhaM05TLXIxVVY1SWxqTFE5bHRIVUZlWFM5WHNLNmlneU5mNmNXa01rYmFDeFB2dw?oc=5",
-   "source": "Simple Flying",
-   "published": "2024-02-04T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "Boeing 747 and Dreamliner for MSFS to Receive Major Avionics Overhaul",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTBQamZRX2NaRVFhazhaY3JhQWs0QTRKUm9lOFJKbG1vUHpPWVlKelRUZnN0WWc3UXpLT2NyZmFKREVWOVlpWE5wX2s2eWFfZjhRZWZRbVlfMzJVdDB5WjlsWmZJRnFZUXFkSlg2cXZOMWRmZ0tnRlhZSkZMMXRSeFdpb1Rtak52aDZOSGRnWXNLQVRLdDlzOC1KVDNhMWM?oc=5",
-   "source": "FSElite",
-   "published": "2023-05-03T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Sanction-hit Rossiya Airlines' battle to unground its 747 fleet",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0VmNllSZDFiOUloRWpDcTdadFhtYW03Nk55TXM4d0IyREc1V3k3cXlyN1pKaTlBLWExV0hLc0VaZ2x2eXNWTVVhTEVsT1JXNGpEcXljdnh5VjVNNjQxRTFRdTF3RFFscFA4cEJIWVRJcEVSb3dyY2tHU2h6SUZHUWt2aHQ5R3paMlNfNk5YOEVMdw?oc=5",
    "source": "Key Aero",
@@ -466,6 +442,14 @@
    "new": false
   },
   {
+   "title": "Christopher Nolan crashed a Boeing 747 jet into an airport hanger during filming for Tenet",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnhkb3ZjcDltSjBIU0RraVZfLTVYZHF5MU9EV0NWc2t0UFZGLWZhRWhqQTdsOHhtY2taY3c4STZaNkZQZnNiX19lLWROblJOM2dra2RmQnRCb0VJRG0ySkNJTGdEZGVrNzQ2UDdqZkI3QjJFbjRrd3RSdTc2Ykd5dm5GdGFIS25ScG5fSDZ0WnFaNENPdDh1OUE2UQ?oc=5",
+   "source": "LADbible",
+   "published": "2022-12-12T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "The mammoth task of keeping Boeing 747s flying",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QUWZQajBaTkVQV1pZQm1SNlNTYW5aU01YaWRCQUFjYlZ1Vnp6REV0RG9RbzlPZGF5NzdLcjZhQkZTZklQYW1IeUpXZkV2RmZlbmlQZXphVEE2X0Z3MW1uc3NFTXVfWC00MlhzalNEVGIwcGlLNUlZ?oc=5",
    "source": "Key Aero",
@@ -488,6 +472,22 @@
    "published": "2021-09-21T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Mahan Air’s Boeing 747-300 flies again after over five years of maintenance in Iran",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
+   "source": "airlive",
+   "published": "2021-04-29T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
+   "source": "Columbia Basin Herald",
+   "published": "2021-02-04T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   }
  ]
 }
