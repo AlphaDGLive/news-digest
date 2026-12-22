@@ -2,11 +2,11 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-21T09:45:49.994543+00:00",
- "generated_local": "2026-12-21_1345",
+ "generated": "2026-12-22T08:39:00.743866+00:00",
+ "generated_local": "2026-12-22_1239",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 1,
+ "new_count": 3,
  "errors": [],
  "items": [
   {
@@ -80,6 +80,14 @@
    "published": "2026-10-28T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Boeing built 1,574 747s but how many still fly depends on who’s counting",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU0V3LXU5UWZHUzlDMjNNUDh0WkxfaEsycm9yMzRqNmRFaFZXYUtnSU9iTllmRXlBeEpldF9kWUJ5cDZnWkFjZl9zYkhMMzlRcE9UUXBtUlRFRW01TjRjc0M0ZDM2OEJvdE85NFZ1M2VBVm9kQ1paS29nS1dobk5QV3VsWFd0QnltdTNfMWZ1OElVR0FNUWdkaTk1TkxUTUVYbGd1S1ZoVkZPeHBRNlB2dXlRbzQyMWtNMkZrWEdRUXhSQVQyNU9YSQ?oc=5",
+   "source": "Air Traveler Club",
+   "published": "2026-10-28T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "Iran Air Attempts Unprecedented Boeing 747 Overhaul Amid Sanctions",
@@ -178,6 +186,14 @@
    "new": false
   },
   {
+   "title": "Photos: Trump Unveils New Air Force One After $400M Overhaul of Qatar Gift",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlBTZ3FzV1BpRmNENmRGOUFRTVYteUY3TmhGdkpXbDE3OGk5NzBkWjN0V1kzOGhBSXpqRU5mRmdnNGhydTVUZlRoU3B3eEctZk5vbkpRd3hiR1JyMUZOdUFaZm5ZMXVhV210MFNLVkhYTjFZUXlPSEg2bmkxZjJpTE1TNVo3VWNYbHh5bmxYbHQwR2NiM2FyTTdsTQ?oc=5",
+   "source": "Newsweek",
+   "published": "2026-06-19T07:00:00+00:00",
+   "edition": "AE:en",
+   "new": true
+  },
+  {
    "title": "The $400 million luxury 747 jet donated by the big-hearted Qatar royal family is finally wearing American colors in a striking red, blue, and gold livery and has flown to its secure hangar at Joint Base Andrews for final modifications to become Air Force One",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlIwUlZHSlJlMWFBOWhkQmFXbW1TT3R3ZktCb0N5THhCZzA2cG9XZ2F5R2xhUHc1X0NPamNhMVI2bDhkMVVLZHctT1JiY1U4cmg3U0NrQjBUREZpcGpiMGZzR3lVUEFzWEh5ei1IeEJ5cXk0d2xmai1rRWkwVmhkVDBSR1dlQQ?oc=5",
    "source": "Luxurylaunches",
@@ -218,19 +234,19 @@
    "new": false
   },
   {
-   "title": "Aerotranscargo FZE, GMF, and AIR ONE Technics forge strategic MRO alliance for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdllqMkprMklnTEVmQ0VxS0M0TGlPRTR6M1ZEMFdMNmt5QkRBN19UUFkzUGp0RFhyTjY2cmNzaGhZTW9NUk00MFBmQlhoZTlXVzFxM045QWRlNWxjRzlFLWFoOXp1Yy1ia21kQm1RV2o0Z0tZdE9vb3RZM3E5ZjJ3SmtaTnJlVlpkTHJzSGN4SmJvc2RJeWxYMlYzUnRmMnNGVU9EVF9EalNzbm44NFNKV1VHdFpTSzhz?oc=5",
-   "source": "Cargo Airports & Airline Services",
+   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
+   "source": "The STAT Trade Times",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
   {
-   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
-   "source": "The STAT Trade Times",
+   "title": "Aerotranscargo FZE, GMF, and AIR ONE Technics forge strategic MRO alliance for 747 freighter fleet",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdllqMkprMklnTEVmQ0VxS0M0TGlPRTR6M1ZEMFdMNmt5QkRBN19UUFkzUGp0RFhyTjY2cmNzaGhZTW9NUk00MFBmQlhoZTlXVzFxM045QWRlNWxjRzlFLWFoOXp1Yy1ia21kQm1RV2o0Z0tZdE9vb3RZM3E5ZjJ3SmtaTnJlVlpkTHJzSGN4SmJvc2RJeWxYMlYzUnRmMnNGVU9EVF9EalNzbm44NFNKV1VHdFpTSzhz?oc=5",
+   "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
-   "edition": "GB:en",
+   "edition": "US:en",
    "new": false
   },
   {
@@ -298,6 +314,14 @@
    "new": false
   },
   {
+   "title": "Cathay Signs Landmark Lufthansa Technik Deal For 747, 777 Fleet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkpHSlpXV1d3M0d2cVcweUc0eTlfWDFqX3l0X3ZLM29mdlVwVEUxdlVHWk91VG9RMllnQUJaSXRYUVBELVdjaHN4TnJzbEdKS19qbVZld1Bld1BVc2dLWTgxVG9UZDlPXzJZTkhuNE16WlY0dHQwVVRlRDgzdGlPZ0FaeWtscktOLVN2QmV2dmFCS0RXYmgtS1ZWUEtmVEtfTXlJVW96UDlPSUU?oc=5",
+   "source": "Aviation Week",
+   "published": "2025-09-30T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rRHA5aXkxWk5UckNQU0otNWFwODl0cmlZSzg0a0d6THVpMDBaSHc4S3pyTk51VUk2X3pZUEFHNW5pXzNSVWJXOWxUN0ZDQ2FJeG8zS05wOEtKNmtfa3IwUEpR?oc=5",
    "source": "Simple Flying",
@@ -318,7 +342,7 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3R1NWhxbkUxYmpWT3B2VHQ4QzJjM2dSaGZoZmZtTG82RFZZUlpPMmp1RE83VjVxbFluX20wVDkyQ0NRbUFBMVRBTU5kQTh1c1pEVy1wMXh3bHJibVJVZ094MU1qSzFqbURlaTBULTFwOTlJMi1zWG92SkRyaWxfeGZpM2tZT3R6RTBkRDd0YVViNnJQZ0V5OFBQWkhFOXM2VFE?oc=5",
    "source": "NPR",
    "published": "2025-05-23T07:00:00+00:00",
-   "edition": "US:en",
+   "edition": "AE:en",
    "new": false
   },
   {
@@ -438,7 +462,7 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnhkb3ZjcDltSjBIU0RraVZfLTVYZHF5MU9EV0NWc2t0UFZGLWZhRWhqQTdsOHhtY2taY3c4STZaNkZQZnNiX19lLWROblJOM2dra2RmQnRCb0VJRG0ySkNJTGdEZGVrNzQ2UDdqZkI3QjJFbjRrd3RSdTc2Ykd5dm5GdGFIS25ScG5fSDZ0WnFaNENPdDh1OUE2UQ?oc=5",
    "source": "LADbible",
    "published": "2022-12-12T08:00:00+00:00",
-   "edition": "US:en",
+   "edition": "AE:en",
    "new": false
   },
   {
@@ -464,30 +488,6 @@
    "published": "2021-09-21T07:00:00+00:00",
    "edition": "US:en",
    "new": false
-  },
-  {
-   "title": "Mahan Air’s Boeing 747-300 flies again after over five years of maintenance in Iran",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
-   "source": "airlive",
-   "published": "2021-04-29T07:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
-   "source": "Columbia Basin Herald",
-   "published": "2021-02-04T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "After 4 Months In Maintenance NASA's SOFIA 747 Returns To The Sky",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVWFadWZ2MjhaT2x6b0o0V2pqQXFPN3poSE5HVlNZYlotcHBUcmZQSV9yVElyVThNQnpnX2g5TVpZXzV2YlJoVjhKWG85dGhmM1dpVEZJX3RabDd4bWc?oc=5",
-   "source": "Simple Flying",
-   "published": "2021-02-01T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
   }
  ]
 }
