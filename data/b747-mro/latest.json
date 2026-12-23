@@ -2,13 +2,21 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-22T08:39:00.743866+00:00",
- "generated_local": "2026-12-22_1239",
+ "generated": "2026-12-23T08:32:48.846257+00:00",
+ "generated_local": "2026-12-23_1232",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 3,
+ "new_count": 2,
  "errors": [],
  "items": [
+  {
+   "title": "Boeing 747-8 Burns Four to Five Times More Fuel at Takeoff Than in Cruise",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aNTgtcjBSN1ZpMEFsLVdYRW4tVW1nMVJTZURQU1plQ3FRcUZhNEdVVi0wX0FmSmlQYVgyS01WTzVGWmEwM1UyR1RReVROYjFLdGZXdFFtVVlCemp2eFdtbnNIX2d1SDhXdW1fS3ZfTEtRaEk?oc=5",
+   "source": "Avi-Go",
+   "published": "2026-12-18T14:18:26+00:00",
+   "edition": "US:en",
+   "new": true
+  },
   {
    "title": "Boeing 747 D-check",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUUxzeUNnVVV5YjZ6R3hUTEM4eUZJb0MtQ3pON2JrVUVBUm5RX3U3TFFPWDZfekFHUWtkQjg3UU5reHhfNjdDNk8wSmR5eFJ0cDlBVlV5QnRQc1RDM3pCOFNBbEQ2VGFFQnJMc1lsX09zb1F3TzBFcWRFVTRsdw?oc=5",
@@ -21,7 +29,7 @@
    "title": "Used Boeing 747-8 Freighters Estimated at $90M–$160M as Passenger Examples Fetch $150M+ for VIP Use",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHJyMElVbld2Tmo4RjdCcUdvSzlvS3hxUjU2ZUo1aEtKUnowcWI1Vmp2VkIwaXFiRGt2Rk14a25GSzdKd1hwSjR6NzViOTdDR3RGakdBeDZzSkRzdkZ4VmsyVXZvMVJHSEUxNkJTc2xKM2s?oc=5",
    "source": "Avi-Go",
-   "published": "2026-12-14T02:40:40+00:00",
+   "published": "2026-12-14T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -87,7 +95,7 @@
    "source": "Air Traveler Club",
    "published": "2026-10-28T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Iran Air Attempts Unprecedented Boeing 747 Overhaul Amid Sanctions",
@@ -186,14 +194,6 @@
    "new": false
   },
   {
-   "title": "Photos: Trump Unveils New Air Force One After $400M Overhaul of Qatar Gift",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlBTZ3FzV1BpRmNENmRGOUFRTVYteUY3TmhGdkpXbDE3OGk5NzBkWjN0V1kzOGhBSXpqRU5mRmdnNGhydTVUZlRoU3B3eEctZk5vbkpRd3hiR1JyMUZOdUFaZm5ZMXVhV210MFNLVkhYTjFZUXlPSEg2bmkxZjJpTE1TNVo3VWNYbHh5bmxYbHQwR2NiM2FyTTdsTQ?oc=5",
-   "source": "Newsweek",
-   "published": "2026-06-19T07:00:00+00:00",
-   "edition": "AE:en",
-   "new": true
-  },
-  {
    "title": "The $400 million luxury 747 jet donated by the big-hearted Qatar royal family is finally wearing American colors in a striking red, blue, and gold livery and has flown to its secure hangar at Joint Base Andrews for final modifications to become Air Force One",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlIwUlZHSlJlMWFBOWhkQmFXbW1TT3R3ZktCb0N5THhCZzA2cG9XZ2F5R2xhUHc1X0NPamNhMVI2bDhkMVVLZHctT1JiY1U4cmg3U0NrQjBUREZpcGpiMGZzR3lVUEFzWEh5ei1IeEJ5cXk0d2xmai1rRWkwVmhkVDBSR1dlQQ?oc=5",
    "source": "Luxurylaunches",
@@ -234,19 +234,19 @@
    "new": false
   },
   {
-   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
-   "source": "The STAT Trade Times",
-   "published": "2026-02-06T08:00:00+00:00",
-   "edition": "US:en",
-   "new": false
-  },
-  {
    "title": "Aerotranscargo FZE, GMF, and AIR ONE Technics forge strategic MRO alliance for 747 freighter fleet",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdllqMkprMklnTEVmQ0VxS0M0TGlPRTR6M1ZEMFdMNmt5QkRBN19UUFkzUGp0RFhyTjY2cmNzaGhZTW9NUk00MFBmQlhoZTlXVzFxM045QWRlNWxjRzlFLWFoOXp1Yy1ia21kQm1RV2o0Z0tZdE9vb3RZM3E5ZjJ3SmtaTnJlVlpkTHJzSGN4SmJvc2RJeWxYMlYzUnRmMnNGVU9EVF9EalNzbm44NFNKV1VHdFpTSzhz?oc=5",
    "source": "Cargo Airports & Airline Services",
    "published": "2026-02-06T08:00:00+00:00",
    "edition": "US:en",
+   "new": false
+  },
+  {
+   "title": "Aerotranscargo, GMF and AIR ONE sign MoU for 747 freighter fleet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR096ei1pV2pUQ3VVMVBDQnluYzJyRnRfMHlPQ0pzbjhnbzdndFNERnFwd18xNXVDeUpKeHlSdjJoMHIxWEdyX0tqeWxJdnprcW1fYld5OWhkUW1tZ3lLalVXTkRxcmN5US1ZOHQ4cm55SldqVUhtcWxmUjRkbVNNdzdsODNWN1VJdVIzS1lyXzh0X3p2QXM4UnlDaTFqcHU5eWdXcklHZ2JINEHSAbABQVVfeXFMUEo3cXJHSUJJWnp4YmxCSVA5ZEd3VVJ2T2pLVTRZSVBDc1RSUGpoM1hPM0FycGdRZVlpelVNenBSdUdqVEt3b3ZocU43SmZ5ejBFLVpWOXp0VGNRLVdONFpKS3FUN1NnSVhHbThOWmN6Q2FGMkpyNFdQdHdPZlF1dGUyaGdQMHdjeUhoQ2dVbUJid0RranliQ2wwM3h6MFZaRjI5T3Utand3RlBiZXdsVVA?oc=5",
+   "source": "The STAT Trade Times",
+   "published": "2026-02-06T08:00:00+00:00",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -262,7 +262,7 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTRwWHo0NnJDTVcwSVhpSk1fMFdnZG5ueW9odFNFQXc5QV9xTUhQTTJ4NENZUV83RmQ4N19OTVVxTjI1UUEzcVpjWm53WkJFY1ItRjVabzFMb3NJZ2phZll1eGVQcUdNVG40UE1iSnNxcnJ4TmZrVkcwcVM?oc=5",
    "source": "Air Cargo Week",
    "published": "2026-02-05T08:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -319,7 +319,7 @@
    "source": "Aviation Week",
    "published": "2025-09-30T07:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "How Much Does A Boeing 747-400 Cost In 2025?",
@@ -342,7 +342,7 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3R1NWhxbkUxYmpWT3B2VHQ4QzJjM2dSaGZoZmZtTG82RFZZUlpPMmp1RE83VjVxbFluX20wVDkyQ0NRbUFBMVRBTU5kQTh1c1pEVy1wMXh3bHJibVJVZ094MU1qSzFqbURlaTBULTFwOTlJMi1zWG92SkRyaWxfeGZpM2tZT3R6RTBkRDd0YVViNnJQZ0V5OFBQWkhFOXM2VFE?oc=5",
    "source": "NPR",
    "published": "2025-05-23T07:00:00+00:00",
-   "edition": "AE:en",
+   "edition": "US:en",
    "new": false
   },
   {
@@ -426,6 +426,14 @@
    "new": false
   },
   {
+   "title": "Boeing 747 and Dreamliner for MSFS to Receive Major Avionics Overhaul",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTBQamZRX2NaRVFhazhaY3JhQWs0QTRKUm9lOFJKbG1vUHpPWVlKelRUZnN0WWc3UXpLT2NyZmFKREVWOVlpWE5wX2s2eWFfZjhRZWZRbVlfMzJVdDB5WjlsWmZJRnFZUXFkSlg2cXZOMWRmZ0tnRlhZSkZMMXRSeFdpb1Rtak52aDZOSGRnWXNLQVRLdDlzOC1KVDNhMWM?oc=5",
+   "source": "FSElite",
+   "published": "2023-05-03T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
    "title": "Sanction-hit Rossiya Airlines' battle to unground its 747 fleet",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0VmNllSZDFiOUloRWpDcTdadFhtYW03Nk55TXM4d0IyREc1V3k3cXlyN1pKaTlBLWExV0hLc0VaZ2x2eXNWTVVhTEVsT1JXNGpEcXljdnh5VjVNNjQxRTFRdTF3RFFscFA4cEJIWVRJcEVSb3dyY2tHU2h6SUZHUWt2aHQ5R3paMlNfNk5YOEVMdw?oc=5",
    "source": "Key Aero",
@@ -455,14 +463,6 @@
    "source": "Aviation Week",
    "published": "2022-12-13T08:00:00+00:00",
    "edition": "US:en",
-   "new": false
-  },
-  {
-   "title": "Christopher Nolan crashed a Boeing 747 jet into an airport hanger during filming for Tenet",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnhkb3ZjcDltSjBIU0RraVZfLTVYZHF5MU9EV0NWc2t0UFZGLWZhRWhqQTdsOHhtY2taY3c4STZaNkZQZnNiX19lLWROblJOM2dra2RmQnRCb0VJRG0ySkNJTGdEZGVrNzQ2UDdqZkI3QjJFbjRrd3RSdTc2Ykd5dm5GdGFIS25ScG5fSDZ0WnFaNENPdDh1OUE2UQ?oc=5",
-   "source": "LADbible",
-   "published": "2022-12-12T08:00:00+00:00",
-   "edition": "AE:en",
    "new": false
   },
   {
