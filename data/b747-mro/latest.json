@@ -2,21 +2,13 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-25T07:42:16.818013+00:00",
- "generated_local": "2026-12-25_1142",
+ "generated": "2026-12-26T06:44:33.194045+00:00",
+ "generated_local": "2026-12-26_1044",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 3,
+ "new_count": 2,
  "errors": [],
  "items": [
-  {
-   "title": "Boeing 747-8 Burns Four to Five Times More Fuel at Takeoff Than in Cruise",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aNTgtcjBSN1ZpMEFsLVdYRW4tVW1nMVJTZURQU1plQ3FRcUZhNEdVVi0wX0FmSmlQYVgyS01WTzVGWmEwM1UyR1RReVROYjFLdGZXdFFtVVlCemp2eFdtbnNIX2d1SDhXdW1fS3ZfTEtRaEk?oc=5",
-   "source": "Avi-Go",
-   "published": "2026-12-18T14:18:26+00:00",
-   "edition": "US:en",
-   "new": true
-  },
   {
    "title": "Used Boeing 747-8 Freighters Estimated at $90M–$160M as Passenger Examples Fetch $150M+ for VIP Use",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ydHJyMElVbld2Tmo4RjdCcUdvSzlvS3hxUjU2ZUo1aEtKUnowcWI1Vmp2VkIwaXFiRGt2Rk14a25GSzdKd1hwSjR6NzViOTdDR3RGakdBeDZzSkRzdkZ4VmsyVXZvMVJHSEUxNkJTc2xKM2s?oc=5",
@@ -314,14 +306,6 @@
    "new": false
   },
   {
-   "title": "How Much Does It Cost To Operate A Boeing 747-8 In 2025?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFMFNsR3RKMEd1NGFsZGFxWTkxZFVSUDRTMUxRalotenNpLVRBNTNtcUtkR3pfUnNZektyOXFOanA4MTFZb3dGRHNCN2FqRGFSS295T2VTUXRYTUlDZWNqVG5ZRFMxNnZBdWc?oc=5",
-   "source": "Simple Flying",
-   "published": "2025-06-17T07:00:00+00:00",
-   "edition": "GB:en",
-   "new": true
-  },
-  {
    "title": "How Much Does It Cost To Operate A Boeing 747 In 2025?",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xTDV0bFpIUXJ3ZnJpMkxqbU5lSUtLd0xSWGc0SG9od0xzcTVnaVBCUmQ3QzZ5d0VLUUhEV1hPWklCSWtIdmxOX01DUkZuWjZETVFabFNGcThLN3ZoVzZUOA?oc=5",
    "source": "Simple Flying",
@@ -471,7 +455,7 @@
    "source": "LADbible",
    "published": "2022-12-12T08:00:00+00:00",
    "edition": "US:en",
-   "new": true
+   "new": false
   },
   {
    "title": "The mammoth task of keeping Boeing 747s flying",
@@ -488,6 +472,22 @@
    "published": "2022-06-19T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Another Queen Rescued: Lufthansa Pulls Last 747 Out Of Twente",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ybWdjaUhtakhrUjY1MEZmUkN5LXZIMWVLdzFQd0d5LV9YQjl1dU4xVzFtczl1eklIcVdRMFZCdDNpOXhBNmc4N2d2d245Y3F2LS1JNWFUNWktQUhndmNXSVhPWU5aVWRZdWR2RTlR?oc=5",
+   "source": "Simple Flying",
+   "published": "2021-09-21T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "Mahan Air’s Boeing 747-300 flies again after over five years of maintenance in Iran",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTU3ZDFWcHdmdk4yVHN1MWNEdnZhMTNrcUxyX0J5c2ppWWR3QTZVZW5Pd0hpX3R3bnFvSzAtTUZrdWRwY2pUNWRkcFNLZTNSNWxZQXhPSG9jb3B6NVE2R3h0TnVlRGo2TjFaN1c5MlY1d2xpQ0ZCdF8xYUxpRjZPSzVkR2lpdlltOFplRVh3R242NUhnelNDZDJrXzBreFpyaEhXWEZZR1dybUV5N2RKU3d4ZzVweTFyeGR3?oc=5",
+   "source": "airlive",
+   "published": "2021-04-29T07:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   }
  ]
 }
