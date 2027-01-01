@@ -2,14 +2,12 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2026-12-31T03:36:51.073217+00:00",
- "generated_local": "2026-12-31_0736",
+ "generated": "2027-01-01T07:41:46.267721+00:00",
+ "generated_local": "2027-01-01_1141",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 2,
- "errors": [
-  "AE:en: HTTP Error 429: Too Many Requests"
- ],
+ "new_count": 1,
+ "errors": [],
  "items": [
   {
    "title": "Boeing 747 D-check",
@@ -180,14 +178,6 @@
    "new": false
   },
   {
-   "title": "Photos: Trump Unveils New Air Force One After $400M Overhaul of Qatar Gift",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlBTZ3FzV1BpRmNENmRGOUFRTVYteUY3TmhGdkpXbDE3OGk5NzBkWjN0V1kzOGhBSXpqRU5mRmdnNGhydTVUZlRoU3B3eEctZk5vbkpRd3hiR1JyMUZOdUFaZm5ZMXVhV210MFNLVkhYTjFZUXlPSEg2bmkxZjJpTE1TNVo3VWNYbHh5bmxYbHQwR2NiM2FyTTdsTQ?oc=5",
-   "source": "Newsweek",
-   "published": "2026-06-19T07:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
    "title": "The $400 million luxury 747 donated by Qatar is so big that it cannot fit into the existing Air Force One hangar, so it will be parked in a brand-new, $320 million high-tech hangar at Joint Base Andrews, a facility so massive it had to be built by shrinking the base'",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQblpsUzNzZWhlSUJQVXpvcU0zQWdEbzRJVVQ2azhkMGdMYm1Iald5MkFscmxKOXNsRXJoVWQwSEFjOHc5NHM0UEtNclJfZkhXd2c1WkN5V3hKaFJQeFp6aHh2dUlUaW5kSXRzN251dUlRLUZic2VUMWF6eHBHeHNNdXdBMkx0OHRPVWxsbWpBUWJZNFE?oc=5",
    "source": "Luxurylaunches",
@@ -209,7 +199,7 @@
    "source": "ch-aviation",
    "published": "2026-02-20T08:00:00+00:00",
    "edition": "GB:en",
-   "new": true
+   "new": false
   },
   {
    "title": "Here’s How Many Boeing 747 Freighters Will Need To Be Replaced Over The Next 5-10 years",
@@ -256,7 +246,7 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVM4V1Z6UkIzanJxTm9KTElaRGZjb3l1RHZ2SDZHVHRaQ25UYkF6cUZobWFFcWNtbVJwemxTVWR2eXZzSXU2UUsyaUF3WXZ2TTFBRXhqUzdiYTMxSkNycER2WjgyME9OcFdhRHpVMlRWdXowNlRXdFZLZ29VRVZ5WVN5eWxwVkgweUt5ckhxVGFZSnNQNzNZ?oc=5",
    "source": "supercarblondie.com",
    "published": "2026-01-10T08:00:00+00:00",
-   "edition": "US:en",
+   "edition": "GB:en",
    "new": false
   },
   {
@@ -458,6 +448,14 @@
    "published": "2022-12-13T08:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "Christopher Nolan crashed a Boeing 747 jet into an airport hanger during filming for Tenet",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnhkb3ZjcDltSjBIU0RraVZfLTVYZHF5MU9EV0NWc2t0UFZGLWZhRWhqQTdsOHhtY2taY3c4STZaNkZQZnNiX19lLWROblJOM2dra2RmQnRCb0VJRG0ySkNJTGdEZGVrNzQ2UDdqZkI3QjJFbjRrd3RSdTc2Ykd5dm5GdGFIS25ScG5fSDZ0WnFaNENPdDh1OUE2UQ?oc=5",
+   "source": "LADbible",
+   "published": "2022-12-12T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   },
   {
    "title": "The mammoth task of keeping Boeing 747s flying",
