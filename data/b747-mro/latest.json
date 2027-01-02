@@ -2,11 +2,11 @@
  "id": "b747-mro",
  "name": "Boeing 747 MRO — worldwide",
  "query": "(747 OR B747 OR \"Boeing 747\" OR \"747-400\" OR \"747-8\" OR \"jumbo jet\") (MRO OR maintenance OR \"heavy check\" OR \"C-check\" OR \"D-check\" OR overhaul OR \"freighter conversion\" OR hangar OR \"engine shop\" OR parked OR retired)",
- "generated": "2027-01-01T07:41:46.267721+00:00",
- "generated_local": "2027-01-01_1141",
+ "generated": "2027-01-02T10:03:08.216943+00:00",
+ "generated_local": "2027-01-02_1403",
  "timezone": "Asia/Dubai",
  "count": 60,
- "new_count": 1,
+ "new_count": 2,
  "errors": [],
  "items": [
   {
@@ -246,14 +246,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVM4V1Z6UkIzanJxTm9KTElaRGZjb3l1RHZ2SDZHVHRaQ25UYkF6cUZobWFFcWNtbVJwemxTVWR2eXZzSXU2UUsyaUF3WXZ2TTFBRXhqUzdiYTMxSkNycER2WjgyME9OcFdhRHpVMlRWdXowNlRXdFZLZ29VRVZ5WVN5eWxwVkgweUt5ckhxVGFZSnNQNzNZ?oc=5",
    "source": "supercarblondie.com",
    "published": "2026-01-10T08:00:00+00:00",
-   "edition": "GB:en",
-   "new": false
-  },
-  {
-   "title": "News Israel orders immediate checks on IAI-converted 747-400 freighters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVZsbXZqRG85Qkl5UWFNNm5xcFZmZmVUUV9QVVlNejNBMTJyOTNaZHh1TnJCVVh5cm4tNWVudFR5c2VkT1o3eVgyTFpGWUdrdWNxY2E5cE4wWDBRaVdnWEI5dmZCM0pkMV9PZjRyWGx2X0FnV0ZENTFaeEVRLWlHb3lNYjFtemhJYUw0T3BaSGZhTFN1WkE?oc=5",
-   "source": "The Loadstar",
-   "published": "2026-01-08T08:00:00+00:00",
    "edition": "US:en",
    "new": false
   },
@@ -450,14 +442,6 @@
    "new": false
   },
   {
-   "title": "Christopher Nolan crashed a Boeing 747 jet into an airport hanger during filming for Tenet",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnhkb3ZjcDltSjBIU0RraVZfLTVYZHF5MU9EV0NWc2t0UFZGLWZhRWhqQTdsOHhtY2taY3c4STZaNkZQZnNiX19lLWROblJOM2dra2RmQnRCb0VJRG0ySkNJTGdEZGVrNzQ2UDdqZkI3QjJFbjRrd3RSdTc2Ykd5dm5GdGFIS25ScG5fSDZ0WnFaNENPdDh1OUE2UQ?oc=5",
-   "source": "LADbible",
-   "published": "2022-12-12T08:00:00+00:00",
-   "edition": "US:en",
-   "new": true
-  },
-  {
    "title": "The mammoth task of keeping Boeing 747s flying",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QUWZQajBaTkVQV1pZQm1SNlNTYW5aU01YaWRCQUFjYlZ1Vnp6REV0RG9RbzlPZGF5NzdLcjZhQkZTZklQYW1IeUpXZkV2RmZlbmlQZXphVEE2X0Z3MW1uc3NFTXVfWC00MlhzalNEVGIwcGlLNUlZ?oc=5",
    "source": "Key Aero",
@@ -488,6 +472,22 @@
    "published": "2021-04-29T07:00:00+00:00",
    "edition": "US:en",
    "new": false
+  },
+  {
+   "title": "AeroTEC hopes to turn Moses Lake into jumbo jet repair center",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtWaHZRWm51Q3J0YS1qWWJEekwzclh2NWZISXJycl9jRW5GM0lIV1dRMXNTNVNzY2h0VkVHMDlmbDZXdnpUVlJFeTEzamtGQlF4Y2pYeDV1NldkdlhMdVN6Rkd4QWZpQW1HVVB4V2F3cFhEQnJqUUZ3MGs3VkY1YU9IZTZscGZGZzh0cXNwcHpWOW05bnBVVHE4YnY5U200aXc?oc=5",
+   "source": "Columbia Basin Herald",
+   "published": "2021-02-04T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
+  },
+  {
+   "title": "After 4 Months In Maintenance NASA's SOFIA 747 Returns To The Sky",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVWFadWZ2MjhaT2x6b0o0V2pqQXFPN3poSE5HVlNZYlotcHBUcmZQSV9yVElyVThNQnpnX2g5TVpZXzV2YlJoVjhKWG85dGhmM1dpVEZJX3RabDd4bWc?oc=5",
+   "source": "Simple Flying",
+   "published": "2021-02-01T08:00:00+00:00",
+   "edition": "US:en",
+   "new": true
   }
  ]
 }
